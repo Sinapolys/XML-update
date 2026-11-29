@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE yml_catalog SYSTEM "shops.dtd"> <yml_catalog date="2026-11-28 12:00">
+<!DOCTYPE yml_catalog SYSTEM "shops.dtd"> <yml_catalog date="2026-11-29 12:00">
 <shop>
 <url>https://knigovan.com/</url>
 <name>Книгован</name>
@@ -1681,7 +1681,7 @@
 <vendorCode>9789669396174</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/1-klas-1/nush-my-first-copy-book-torsinh-propysy-z-anhliiskoi-movy-universalni-kotyk/</url>
 <currencyId>UAH</currencyId>
-<categoryId>103</categoryId>
+<categoryId>8</categoryId>
 <price>54</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/24015/nush_my_first_copy_book_torsing_propisi_z_angliysko_movi_universalni_kotik.jpg</picture>
 <vendor>Торсінг</vendor>
@@ -1997,7 +1997,27 @@
 <param name="ISBN">9789660727236</param>
 <param name="Формат, розмір">А4 (210*300 мм)</param>
 <param name="Видавництво">Підручники і посібники</param></offer>
-
+<offer id="24046" available="true" in_stock="true" selling_type="r" >
+<name>Маски для дитячого свята. Прощавай, Букварику!</name>
+<vendorCode>2255555500101</vendorCode>
+<url>https://knigovan.com/pochatkova-shkola-nush/masky-dlia-dytiachoho-sviata-proshchavai-bukvaryku/</url>
+<currencyId>UAH</currencyId>
+<categoryId>8</categoryId>
+<price>215</price>
+<picture>https://knigovan.com/image/catalog/unixml/54/24046/maski_dlya_dityachogo_svyata_proshchavay_bukvariku.jpg</picture>
+<vendor>Пiдручники i посiбники</vendor>
+<description>
+<![CDATA[Маска для дитячого ранку обов'язковий атрибут будь-якого карнавального костюма. Дитячі маски для дитячого саду і для будь-якого свята в початковiй школi.     Маски для дитячого свята "Прощавай, Букварику!" : 33 маски літер; Маска «Букваря»; сценарій свята.]]></description>
+<quantity_in_stock>100</quantity_in_stock>
+<param name="Автор">Литвин Ю, Вознюк Л.</param>
+<param name="Мова">українська</param>
+<param name="Вік">начальная школа</param>
+<param name="Тип">маска</param>
+<param name="Серія">Оформление праздника</param>
+<param name="Кількість сторінок">34</param>
+<param name="Тип паперу">картон</param>
+<param name="ISBN">2255555500101</param>
+<param name="Видавництво">Підручники і посібники</param></offer>
 <offer id="24047" available="true" in_stock="true" selling_type="r" >
 <name>Жива граматика англійської мови (укр) Рівень 3 Юлія Іванова, Jim Whalen</name>
 <vendorCode>9789662654448, 9786177728398</vendorCode>
@@ -2161,7 +2181,7 @@
 <vendorCode>9789669462701, 9789669462718</vendorCode>
 <url>https://knigovan.com/serednia-ta-starsha-shkola-nush/atlasy-ta-konturni-karty/6-klas-2/nush-atlas-konturni-karti-zahalna-heohrafiia-6-klas-kartohrafiia/</url>
 <currencyId>UAH</currencyId>
-<categoryId>56</categoryId>
+<categoryId>48</categoryId>
 <price>305</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/24062/nush_atlas_konturni_karti_zagalna_geografiya_6_klas_kartografiya.jpg</picture>
 <vendor>Картографія</vendor>
@@ -2184,7 +2204,7 @@
 <vendorCode>9789669466273, 9789669466327</vendorCode>
 <url>https://knigovan.com/serednia-ta-starsha-shkola-nush/atlasy-ta-konturni-karty/7-klas-2/nush-atlas-konturni-karty-heohrafiia-materykiv-i-okeaniv-7-klas-kartohrafiia/</url>
 <currencyId>UAH</currencyId>
-<categoryId>57</categoryId>
+<categoryId>49</categoryId>
 <price>305</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/24063/nush_atlas_konturni_karti_geografiya_materikiv_i_okeaniv_7_klas_kartografiya.jpg</picture>
 <vendor>Картографія</vendor>
@@ -2209,7 +2229,7 @@
 <vendorCode>9789669465351, 9789669465368</vendorCode>
 <url>https://knigovan.com/serednia-ta-starsha-shkola-nush/atlasy-ta-konturni-karty/6-klas-2/nush-atlas-konturni-karty-istoriia-ukrainy-vsesvitnia-istoriia-intehrovanyi-kurs-6-klas-kartohrafiia/</url>
 <currencyId>UAH</currencyId>
-<categoryId>56</categoryId>
+<categoryId>48</categoryId>
 <price>236</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/24066/nush_atlas_konturni_karti_istoriya_ukra_ni_vsesvitnya_istoriya_integrovaniy_kurs_6_klas_kartografiya.jpg</picture>
 <vendor>Картографія</vendor>
@@ -2232,7 +2252,7 @@
 <vendorCode>9789669462824, 9789669462640</vendorCode>
 <url>https://knigovan.com/serednia-ta-starsha-shkola-nush/atlasy-ta-konturni-karty/7-klas-2/atlas-konturni-karty-istoriia-serednikh-vikiv-7-klas-kartohrafiia/</url>
 <currencyId>UAH</currencyId>
-<categoryId>57</categoryId>
+<categoryId>49</categoryId>
 <price>236</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/24067/atlas_konturni_karti_istoriya_serednih_vikiv_7_klas_kartografiya.jpg</picture>
 <vendor>Картографія</vendor>
@@ -2255,7 +2275,7 @@
 <vendorCode>978-966-946-327-2,978-966-946-322-7</vendorCode>
 <url>https://knigovan.com/serednia-ta-starsha-shkola-nush/atlasy-ta-konturni-karty/9-klas-2/atlas-konturni-karty-vsesvitnia-istoriia-novyi-chas-kinets-xviii-xx-st-9-klas-kartohrafiia/</url>
 <currencyId>UAH</currencyId>
-<categoryId>59</categoryId>
+<categoryId>51</categoryId>
 <price>236</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/24068/atlas_konturni_karti_vsesvitnya_istoriya_noviy_chas_kinets_xviii_xx_st_9_klas_kartografiya.jpg</picture>
 <vendor>Картографія</vendor>
@@ -2273,13 +2293,35 @@
 <param name="ISBN">978-966-946-327-2,978-966-946-322-7</param>
 <param name="Формат, розмір">22х28 см</param>
 <param name="Видавництво">Картографія</param></offer>
-
+<offer id="24069" available="true" in_stock="true" selling_type="r" >
+<name>Атлас + Контурні карти Новітня історія. 1914-1945 рр. 10 клас Картографія</name>
+<vendorCode>978-966-946-321-0,978-966-946-288-6</vendorCode>
+<url>https://knigovan.com/serednia-ta-starsha-shkola-nush/atlasy-ta-konturni-karty/10-klas-2/atlas-konturni-karty-novitnia-istoriia-1914-1945-rr-10-klas-kartohrafiia/</url>
+<currencyId>UAH</currencyId>
+<categoryId>52</categoryId>
+<price>236</price>
+<picture>https://knigovan.com/image/catalog/unixml/54/24069/atlas_konturni_karti_novitnya_istoriya_1914_1945_rr_10_klas_kartografiya.jpg</picture>
+<vendor>Картографія</vendor>
+<description>
+<![CDATA[Атлас + контурна карта. Новітня історія. 1914-1945 рр. 10 клас. Державне науково-виробниче підприємство "Картографія". Комплект включає в себе атлас і контурні карти для 10 класу. Атлас містить докладні карти з досліджуваних тем. Карти ілюструють і доповнюють текст будь-якого підручника по курсу. Контурні карти і завдання, що містяться в них, дозволяють поглибити і закріпити знання по досліджуваному курсу. Контрольні завдання дають можливість вчителю перевірити знання учня, а учневі - проявити свої знання і вміння творчо працювати з атласом і підручником. Видання має гриф Міністерства освіти і науки України та відповідає санітарному законодавству України.]]></description>
+<quantity_in_stock>100</quantity_in_stock>
+<param name="Мова">українська</param>
+<param name="Вік">10 класс</param>
+<param name="Тип">Атлас+Контурні карти</param>
+<param name="Серія">картография</param>
+<param name="Кількість сторінок">20+16</param>
+<param name="Рік видання">2020-2021</param>
+<param name="Тип паперу">офсет, кольорова</param>
+<param name="Тип обкладинки">м&apos;яка</param>
+<param name="ISBN">978-966-946-321-0,978-966-946-288-6</param>
+<param name="Формат, розмір">22х28 см</param>
+<param name="Видавництво">Картографія</param></offer>
 <offer id="24070" available="true" in_stock="true" selling_type="r" >
 <name>Атлас + Контурні карти Історія України 7 клас Картографія</name>
 <vendorCode>978-966-946-275-6,978-966-946-272-5</vendorCode>
 <url>https://knigovan.com/serednia-ta-starsha-shkola-nush/atlasy-ta-konturni-karty/7-klas-2/atlas-konturni-karty-istoriia-ukrainy-7-klas-kartohrafiia/</url>
 <currencyId>UAH</currencyId>
-<categoryId>57</categoryId>
+<categoryId>49</categoryId>
 <price>236</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/24070/atlas_konturni_karti_istoriya_ukra_ni_7_klas_kartografiya.jpg</picture>
 <vendor>Картографія</vendor>
@@ -2302,7 +2344,7 @@
 <vendorCode>9789669465887, 9789669463395</vendorCode>
 <url>https://knigovan.com/serednia-ta-starsha-shkola-nush/atlasy-ta-konturni-karty/9-klas-2/atlas-konturni-karty-istoriia-ukrainy-9-klas-kartohrafiia/</url>
 <currencyId>UAH</currencyId>
-<categoryId>59</categoryId>
+<categoryId>51</categoryId>
 <price>236</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/24071/atlas_konturni_karti_istoriya_ukra_ni_9_klas_kartografiya.jpg</picture>
 <vendor>Картографія</vendor>
@@ -2319,14 +2361,56 @@
 <param name="ISBN">978-966-946-588-7,978-966-946-339-5</param>
 <param name="Формат, розмір">22х28 см</param>
 <param name="Видавництво">Картографія</param></offer>
-
-
+<offer id="24072" available="true" in_stock="true" selling_type="r" >
+<name>Атлас + Контурні карти Історія України 10 клас Картографія</name>
+<vendorCode>9789669465931, 9789669462800</vendorCode>
+<url>https://knigovan.com/serednia-ta-starsha-shkola-nush/atlasy-ta-konturni-karty/10-klas-2/atlas-konturni-karty-istoriia-ukrainy-10-klas-kartohrafiia/</url>
+<currencyId>UAH</currencyId>
+<categoryId>52</categoryId>
+<price>236</price>
+<picture>https://knigovan.com/image/catalog/unixml/54/24072/atlas_konturni_karti_istoriya_ukra_ni_10_klas_kartografiya.jpg</picture>
+<vendor>Картографія</vendor>
+<description>
+<![CDATA[Атлас + контурна карта. Історія України 10 клас. Державне науково-виробниче підприємство "Картографія". Комплект включає в себе атлас і контурні карти для 10 класу. Атлас містить докладні карти з досліджуваних тем. Карти ілюструють і доповнюють текст будь-якого підручника по курсу. Контурні карти і завдання, що містяться в них, дозволяють поглибити і закріпити знання по досліджуваному курсу. Контрольні завдання дають можливість вчителю перевірити знання учня, а учневі - проявити свої знання і вміння творчо працювати з атласом і підручником.  Атлас ілюструє основні теми шкільного курсу історії України для 10 класу. Охоплює події, що відбувалися на території України в 1914-1945 роках.  Головну увагу приділено темі Української революції 1917 – 1920 років. Події в Україні подаються в контексті історії Центрально-Східної Європи. Докладно показано події на західноукраїнських землях у міжвоєнний період, зокрема пацифікацію та діяльність ОУН. Великої уваги надається змінам адміністративно-територіального устрою, а також подіям Першої Світової війни, сталінським репресіям, Голодомору, культурі та господарству. З-поміж новацій – карта «Західна Україна в 1941 – 1944 роках. Українська повстанська армія», карта «Суспільне та економічне життя на Галичині у 1930-х роках», карта Голокосту в Україні. Переосмислена подача теми Другої Світової війни. Розширено зміст карти повстанських рухів, приділено увагу державотворчим зусиллям кримських татар. Карти бойових дій супроводжуються датами здобуття населених пунктів тією чи іншою ворогуючою стороною. Атлас інформативний, карти мають відповідне до вікових особливостей учнів навантаження, разом з тим, інформація подана в доступній для учнів формі.   Видання має гриф Міністерства освіти і науки України та відповідає санітарному законодавству України.]]></description>
+<quantity_in_stock>100</quantity_in_stock>
+<param name="Мова">українська</param>
+<param name="Вік">10 класс</param>
+<param name="Тип">Атлас+Контурні карти</param>
+<param name="Серія">картография</param>
+<param name="Кількість сторінок">24+20</param>
+<param name="Тип паперу">офсет, кольорова</param>
+<param name="Тип обкладинки">м&apos;яка</param>
+<param name="ISBN">978-966-946-593-1,978-966-946-280-0</param>
+<param name="Формат, розмір">22х28 см</param>
+<param name="Видавництво">Картографія</param></offer>
+<offer id="24073" available="true" in_stock="true" selling_type="r" >
+<name>Атлас + Контурна карти Історія України 11 клас Картографія</name>
+<vendorCode>9789669462923, 9789669462862</vendorCode>
+<url>https://knigovan.com/serednia-ta-starsha-shkola-nush/atlasy-ta-konturni-karty/11-klas-2/atlas-konturna-karty-istoriia-ukrainy-11-klas-kartohrafiia/</url>
+<currencyId>UAH</currencyId>
+<categoryId>53</categoryId>
+<price>236</price>
+<picture>https://knigovan.com/image/catalog/unixml/54/24073/atlas_konturna_karti_istoriya_ukra_ni_11_klas_kartografiya.jpg</picture>
+<vendor>Картографія</vendor>
+<description>
+<![CDATA[Атлас + контурна карта. Історія України 11 клас. Державне науково-виробниче підприємство "Картографія". Комплект включає в себе атлас і контурні карти для 11 класу. Атлас містить докладні карти з досліджуваних тем. Карти ілюструють і доповнюють текст будь-якого підручника по курсу. Контурні карти і завдання, що містяться в них, дозволяють поглибити і закріпити знання по досліджуваному курсу. Контрольні завдання дають можливість вчителю перевірити знання учня, а учневі - проявити свої знання і вміння творчо працювати з атласом і підручником.  Атлас «Історія України. 11 кл.» – це видання 2023 року, яке розроблено відповідно до нової програми з історії (2022 р.).  Атлас поділяється на сім розділів, що розрізняються кольором декору сторінок: «Вступ», «Україна в повоєнний період», «Україна в умовах десталінізації», «Україна в період системної кризи СРСР», «Відновлення державної незалежності України, її роль у розпаді СРСР», «Розвиток України як незалежної держави», «Європейський вибір України. Російсько-українська війна».  Більшість карт атласу оригінальні й видані вперше:     карти, що показують положення України на політичній карті Європи в 1914, 1918, 1923 і 1940 роках; карти української діаспори в повоєнні часи і тепер; карти, що висвітлюють історію кримських татар – їхню депортацію та боротьбу за повернення в Крим; карта «Захід України в 1944–1950 рр.»; карта адміністративно-територіальних змін в Українській РСР; карта «Російщення України»; карти СРСР і пострадянського простору;    В атласі також показано національно-визвольний та дисидентський рух у радянській Україні. Щоб розширити панораму української історії останніх 80 років, приділено увагу національному складові населення та демографії, а також останнім подіям у церковному житті країни. Російсько-українська війна представлена в атласі на трьох картах: події 2014-2021 років, 2022 рік, російсько-українська війна і світ (події показано до грудня 2022 р.) Атлас схвалено для використання в освітньому процесі Міністерством освіти і науки України.]]></description>
+<quantity_in_stock>98</quantity_in_stock>
+<param name="Мова">українська</param>
+<param name="Вік">11 класс</param>
+<param name="Тип">Атлас+Контурні карти</param>
+<param name="Серія">картография</param>
+<param name="Кількість сторінок">16+16</param>
+<param name="Тип паперу">офсет, кольорова</param>
+<param name="Тип обкладинки">м&apos;яка</param>
+<param name="ISBN">978-966-946-292-3,978-966-946-286-2</param>
+<param name="Формат, розмір">22х28 см</param>
+<param name="Видавництво">Картографія</param></offer>
 <offer id="24074" available="true" in_stock="true" selling_type="r" >
 <name>НУШ. Атлас з контурними картами Вступ до історії. Історія України 5 клас Картографія</name>
 <vendorCode>9789669465733</vendorCode>
 <url>https://knigovan.com/serednia-ta-starsha-shkola-nush/atlasy-ta-konturni-karty/5-klas-2/nush-atlas-z-konturnymy-kartamy-vstup-do-istorii-istoriia-ukrainy-5-klas-kartohrafiia/</url>
 <currencyId>UAH</currencyId>
-<categoryId>55</categoryId>
+<categoryId>47</categoryId>
 <price>148</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/24074/nush_atlas_z_konturnimi_kartami_vstup_do_istori_istoriya_ukra_ni_5_klas_kartografiya.jpg</picture>
 <vendor>Картографія</vendor>
@@ -2349,7 +2433,7 @@
 <vendorCode>9789669464859</vendorCode>
 <url>https://knigovan.com/serednia-ta-starsha-shkola-nush/atlasy-ta-konturni-karty/5-klas-2/nush-atlas-z-konturnymy-kartamy-piznaiemo-pryrodu-5-6-klas-kartohrafiia/</url>
 <currencyId>UAH</currencyId>
-<categoryId>48</categoryId>
+<categoryId>47</categoryId>
 <price>150</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/24075/nush_atlas_z_konturnimi_kartami_pizna_mo_prirodu_5_6_klas_kartografiya.jpg</picture>
 <vendor>Картографія</vendor>
@@ -4198,7 +4282,7 @@
 <vendorCode>9789669393340</vendorCode>
 <url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/zbirka-kazok/vykhovannia-kazkoiu-bilchenia-khvalko/</url>
 <currencyId>UAH</currencyId>
-<categoryId>140</categoryId>
+<categoryId>138</categoryId>
 <price>69</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/24239/vihovannya_kazkoyu_bilchenya_hvalko.jpg</picture>
 <vendor>Торсінг</vendor>
@@ -4219,7 +4303,7 @@
 <vendorCode>9789669393333</vendorCode>
 <url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/zbirka-kazok/vykhovannia-kazkoiu-shchenia-na-imia-ne-dam/</url>
 <currencyId>UAH</currencyId>
-<categoryId>140</categoryId>
+<categoryId>138</categoryId>
 <price>69</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/24240/vihovannya_kazkoyu_shchenya_na_im_ya_ne_dam.jpg</picture>
 <vendor>Торсінг</vendor>
@@ -4242,7 +4326,7 @@
 <vendorCode>9789669392701</vendorCode>
 <url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/zbirka-kazok/vykhovannia-kazkoiu-khorobre-kotenia/</url>
 <currencyId>UAH</currencyId>
-<categoryId>140</categoryId>
+<categoryId>138</categoryId>
 <price>69</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/24243/vihovannya_kazkoyu_horobre_kotenya.jpg</picture>
 <vendor>Торсінг</vendor>
@@ -4262,7 +4346,7 @@
 <vendorCode>9789669392695</vendorCode>
 <url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/zbirka-kazok/vykhovannia-kazkoiu-kachenia-zabiiaka/</url>
 <currencyId>UAH</currencyId>
-<categoryId>140</categoryId>
+<categoryId>138</categoryId>
 <price>69</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/24244/vihovannya_kazkoyu_kachenya_zabiyaka.jpg</picture>
 <vendor>Торсінг</vendor>
@@ -4283,7 +4367,7 @@
 <vendorCode>9789669392275</vendorCode>
 <url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/zbirka-kazok/vykhovannia-kazkoiu-zhabenia-kvak/</url>
 <currencyId>UAH</currencyId>
-<categoryId>140</categoryId>
+<categoryId>138</categoryId>
 <price>69</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/24245/vihovannya_kazkoyu_zhabenya_kvak.jpg</picture>
 <vendor>Торсінг</vendor>
@@ -4856,7 +4940,7 @@
 <vendorCode>9789662844016</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/navchannia-hramoty-matematyka/trenazhery-ta-zoshyty/knyha-trenazher-rakhuiemo-v-mezhakh-10/</url>
 <currencyId>UAH</currencyId>
-<categoryId>126</categoryId>
+<categoryId>110</categoryId>
 <price>22</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/24282/kniga_trenazher_rahu_mo_v_mezhah_10.jpg</picture>
 <vendor>УЛА</vendor>
@@ -6866,7 +6950,7 @@
 <vendorCode>9789662843651</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-3-rokiv/ya-vchusia-z-nalipkamy-bukvy/</url>
 <currencyId>UAH</currencyId>
-<categoryId>128</categoryId>
+<categoryId>93</categoryId>
 <price>34</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/24405/ya_vchusya_z_nalipkami_bukvi.jpg</picture>
 <vendor>УЛА</vendor>
@@ -6887,7 +6971,7 @@
 <vendorCode>9789662843781</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-3-rokiv/ya-vchusia-z-nalipkamy-dopovny-maliunok/</url>
 <currencyId>UAH</currencyId>
-<categoryId>128</categoryId>
+<categoryId>93</categoryId>
 <price>34</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/24406/ya_vchusya_z_nalipkami_dopovni_malyunok.jpg</picture>
 <vendor>УЛА</vendor>
@@ -6908,7 +6992,7 @@
 <vendorCode>9789662843675</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-3-rokiv/ya-vchusia-z-nalipkamy-lohika/</url>
 <currencyId>UAH</currencyId>
-<categoryId>128</categoryId>
+<categoryId>93</categoryId>
 <price>34</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/24407/ya_vchusya_z_nalipkami_logika.jpg</picture>
 <vendor>УЛА</vendor>
@@ -6929,7 +7013,7 @@
 <vendorCode>9789662843798</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-3-rokiv/ya-vchusia-z-nalipkamy-kolory/</url>
 <currencyId>UAH</currencyId>
-<categoryId>128</categoryId>
+<categoryId>93</categoryId>
 <price>34</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/24408/ya_vchusya_z_nalipkami_kolori.jpg</picture>
 <vendor>УЛА</vendor>
@@ -6950,7 +7034,7 @@
 <vendorCode>9789662843668</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-3-rokiv/ya-vchusia-z-nalipkamy-lichba/</url>
 <currencyId>UAH</currencyId>
-<categoryId>128</categoryId>
+<categoryId>93</categoryId>
 <price>34</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/24409/ya_vchusya_z_nalipkami_lichba.jpg</picture>
 <vendor>УЛА</vendor>
@@ -6971,7 +7055,7 @@
 <vendorCode>9789662843682</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-3-rokiv/ya-vchusia-z-nalipkamy-mozaika/</url>
 <currencyId>UAH</currencyId>
-<categoryId>128</categoryId>
+<categoryId>93</categoryId>
 <price>34</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/24410/ya_vchusya_z_nalipkami_moza_ka.jpg</picture>
 <vendor>УЛА</vendor>
@@ -6992,7 +7076,7 @@
 <vendorCode>9789662843804</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-3-rokiv/ya-vchusia-z-nalipkamy-pam-iat-ta-uvaha/</url>
 <currencyId>UAH</currencyId>
-<categoryId>128</categoryId>
+<categoryId>93</categoryId>
 <price>34</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/24411/ya_vchusya_z_nalipkami_pam_yat_ta_uvaga.jpg</picture>
 <vendor>УЛА</vendor>
@@ -7013,7 +7097,7 @@
 <vendorCode>9789662843811</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-3-rokiv/ya-vchusia-z-nalipkamy-formy/</url>
 <currencyId>UAH</currencyId>
-<categoryId>128</categoryId>
+<categoryId>93</categoryId>
 <price>34</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/24412/ya_vchusya_z_nalipkami_formi.jpg</picture>
 <vendor>УЛА</vendor>
@@ -7078,7 +7162,7 @@
 <vendorCode>9786177576067</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/pam-iatka-molodshomu-shkoliaryku/</url>
 <currencyId>UAH</currencyId>
-<categoryId>9</categoryId>
+<categoryId>8</categoryId>
 <price>25</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/24418/pam_yatka_molodshomu_shkolyariku.jpg</picture>
 <vendor>УЛА</vendor>
@@ -7101,7 +7185,7 @@
 <vendorCode>9789662844566</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/navchannia-hramoty-matematyka/trenazhery-ta-zoshyty/knyha-trenazher-idemo-do-zooparku/</url>
 <currencyId>UAH</currencyId>
-<categoryId>126</categoryId>
+<categoryId>110</categoryId>
 <price>22</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/24422/kniga_trenazher_idemo_do_zooparku.jpg</picture>
 <vendor>УЛА</vendor>
@@ -7407,7 +7491,7 @@
 <vendorCode>9786175243435</vendorCode>
 <url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/zbirka-kazok/vykhovannia-kazkoiu-torsinh-zbirnyk-kazok-dlia-maliukiv-knyha-chervona/</url>
 <currencyId>UAH</currencyId>
-<categoryId>140</categoryId>
+<categoryId>138</categoryId>
 <price>350</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/24445/vihovannya_kazkoyu_torsing_zbirnik_kazok_dlya_malyukiv_kniga_chervona.jpg</picture>
 <vendor>Торсінг</vendor>
@@ -8338,7 +8422,7 @@
 <vendorCode>9786170025456</vendorCode>
 <url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/dlia-turbotlyvykh-batkiv/dlia-turbotlyvykh-batkiv-osnova-dytyna-narodylasia-m-malykhina/</url>
 <currencyId>UAH</currencyId>
-<categoryId>137</categoryId>
+<categoryId>143</categoryId>
 <price>350</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/24525/ditina_narodilasya_ukr.jpg</picture>
 <vendor>Основа</vendor>
@@ -8913,7 +8997,7 @@
 <vendorCode>9789660732049</vendorCode>
 <url>https://knigovan.com/serednia-ta-starsha-shkola-nush/inozemni-movy-5-11-klasy/polska-mova-tablytsi-ta-skhemy-pochatkovyi-i-serednii-rivni/</url>
 <currencyId>UAH</currencyId>
-<categoryId>73</categoryId>
+<categoryId>35</categoryId>
 <price>85</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/24581/polska_mova_tablitsi_ta_shemi_pochatkoviy_i_seredniy_rivni.jpg</picture>
 <vendor>Пiдручники i посiбники</vendor>
@@ -8957,7 +9041,7 @@
 <vendorCode>9789662844894</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/inozemna-mova/knyzhky-z-nalipkamy-1/naishvydshyi-sposib-vyvchyty-50-anhliiskykh-sliv/</url>
 <currencyId>UAH</currencyId>
-<categoryId>104</categoryId>
+<categoryId>103</categoryId>
 <price>24</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/24585/nayshvidshiy_sposib_vivchiti_50_angliyskih_sliv.jpg</picture>
 <vendor>УЛА</vendor>
@@ -8979,7 +9063,7 @@
 <vendorCode>9789662844917</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/inozemna-mova/knyzhky-z-nalipkamy-1/naishvydshyi-sposib-vyvchyty-anhliiskyi-alfavit/</url>
 <currencyId>UAH</currencyId>
-<categoryId>104</categoryId>
+<categoryId>103</categoryId>
 <price>24</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/24586/nayshvidshiy_sposib_vivchiti_angliyskiy_alfavit.jpg</picture>
 <vendor>УЛА</vendor>
@@ -9512,7 +9596,7 @@
 <vendorCode>9789662845082</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/3-klas-1/tekhnika-chytannia-chytaiemo-shvydko-y-analizuiemo-3-4-klasy/</url>
 <currencyId>UAH</currencyId>
-<categoryId>11</categoryId>
+<categoryId>10</categoryId>
 <price>40</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/24648/tehnika_chitannya_chita_mo_shvidko_y_analizu_mo_3_4_klasi.jpg</picture>
 <vendor>УЛА</vendor>
@@ -9534,7 +9618,7 @@
 <vendorCode>9789662845099</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/3-klas-1/tekhnika-chytannia-chytaiemo-shvydko-y-osmysleno-3-4-klasy/</url>
 <currencyId>UAH</currencyId>
-<categoryId>11</categoryId>
+<categoryId>10</categoryId>
 <price>40</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/24649/tehnika_chitannya_chita_mo_shvidko_y_osmisleno_3_4_klasi.jpg</picture>
 <vendor>УЛА</vendor>
@@ -11967,7 +12051,7 @@
 <vendorCode>9789662845471</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/inozemna-mova/knyzhky-z-nalipkamy-1/naishvydshyi-sposib-vyvchyty-tsyfry-formy-kolory-anhliiskoiu-movoiu/</url>
 <currencyId>UAH</currencyId>
-<categoryId>104</categoryId>
+<categoryId>103</categoryId>
 <price>24</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/24833/nayshvidshiy_sposib_vivchiti_tsifri_formi_kolori_angliyskoyu_movoyu.jpg</picture>
 <vendor>УЛА</vendor>
@@ -13988,7 +14072,7 @@
 <vendorCode>9786176569657</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/zymovi-zoshyty/2-klas-5/zymovi-kanikuly-2-klas-interaktyvnyi-zoshyt/</url>
 <currencyId>UAH</currencyId>
-<categoryId>29</categoryId>
+<categoryId>9</categoryId>
 <price>100</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/25014/zimovi_kanikuli_2_klas_interaktivniy_zoshit.jpg</picture>
 <vendor>Освіта-Центр</vendor>
@@ -14162,7 +14246,7 @@
 <vendorCode>9789660733718</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/konspekty-urokiv/1-klas/nush-ya-doslidzhuiu-svit-1-klas-robochyi-zoshyt-chastyna-2-do-pidruchnyka-bibik/</url>
 <currencyId>UAH</currencyId>
-<categoryId>8</categoryId>
+<categoryId>3</categoryId>
 <price>100</price>
 <picture>https://knigovan.com/image/catalog/products/25040/nush-robochiy-zoshit-pidruchniki-i-posibniki-ya-dosl-dzhuyu-sv-t-1-klas-chastina-2-do-p-druchnika-b-b-k-1.jpeg</picture>
 <vendor>Пiдручники i посiбники</vendor>
@@ -16208,7 +16292,7 @@
 <vendorCode>9786170951120</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/atlasy/2-klas-2/nush-atlas-iz-tvorchymy-zavdanniamy-ranok-ya-doslidzhuiu-svit-2-klas/</url>
 <currencyId>UAH</currencyId>
-<categoryId>14</categoryId>
+<categoryId>9</categoryId>
 <price>90</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/25267/nush_atlas_iz_tvorchimi_zavdannyami_ranok_ya_doslidzhuyu_svit_2_klas.jpg</picture>
 <vendor>Ранок</vendor>
@@ -17131,7 +17215,29 @@
 
 
 
-
+<offer id="25377" available="true" in_stock="true" selling_type="r" >
+<name>Атлас + Контурні карти Географічний простір Землі 11 клас Картографія</name>
+<vendorCode>978-966-946-283-1,978-966-946-284-8</vendorCode>
+<url>https://knigovan.com/serednia-ta-starsha-shkola-nush/atlasy-ta-konturni-karty/11-klas-2/atlas-konturni-karty-heohrafichnyi-prostir-zemli-11-klas-kartohrafiia/</url>
+<currencyId>UAH</currencyId>
+<categoryId>53</categoryId>
+<price>305</price>
+<picture>https://knigovan.com/image/catalog/unixml/54/25377/atlas_konturni_karti_geografichniy_prostir_zemli_11_klas_kartografiya.jpg</picture>
+<vendor>Картографія</vendor>
+<description>
+<![CDATA[Атлас + контурна карта. Географічний простір Землі 11 клас. Державне науково-виробниче підприємство "Картографія". Комплект включає в себе атлас і контурні карти для 11 класу. Атлас містить докладні карти з досліджуваних тем. Карти ілюструють і доповнюють текст будь-якого підручника по курсу. Контурні карти і завдання, що містяться в них, дозволяють поглибити і закріпити знання по досліджуваному курсу. Контрольні завдання дають можливість вчителю перевірити знання учня, а учневі - проявити свої знання і вміння творчо працювати з атласом і підручником. Видання має гриф Міністерства освіти і науки України та відповідає санітарному законодавству України.]]></description>
+<quantity_in_stock>81</quantity_in_stock>
+<param name="Мова">українська</param>
+<param name="Вік">11 клас</param>
+<param name="Тип">Атлас+Контурні карти</param>
+<param name="Серія">картография</param>
+<param name="Кількість сторінок">56+20</param>
+<param name="Рік видання">2020-2021</param>
+<param name="Тип паперу">офсет, кольорова</param>
+<param name="Тип обкладинки">м&apos;яка</param>
+<param name="ISBN">978-966-946-283-1,978-966-946-284-8</param>
+<param name="Формат, розмір">22х28 см</param>
+<param name="Видавництво">Картографія</param></offer>
 
 <offer id="25379" available="true" in_stock="true" selling_type="r" >
 <name>НУШ. Я досліджую світ 1 клас. Робочий зошит до підручника Гільберг</name>
@@ -17288,7 +17394,7 @@
 <vendorCode>9789662846652</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/inozemna-mova/iliustrovani-slovnyky-propysy/propysy-z-nalipkamy-5-ula-pyshu-anhliiski-drukovani-litery/</url>
 <currencyId>UAH</currencyId>
-<categoryId>103</categoryId>
+<categoryId>95</categoryId>
 <price>22</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/25387/propisi_z_nalipkami_5_ula_pishu_angliyski_drukovani_literi.jpg</picture>
 <vendor>УЛА</vendor>
@@ -18526,7 +18632,29 @@
 <param name="ISBN">9789660734463</param>
 <param name="Формат, розмір">А4 (210*300 мм)</param>
 <param name="Видавництво">Підручники і посібники</param></offer>
-
+<offer id="25504" available="true" in_stock="true" selling_type="r" >
+<name>Атлас + Контурні карти Новітня історія (середина ХХ-початок XXI ст.) 11 клас Картографія</name>
+<vendorCode>978-966-946-322-6,978-966-946-282-4</vendorCode>
+<url>https://knigovan.com/serednia-ta-starsha-shkola-nush/atlasy-ta-konturni-karty/11-klas-2/atlas-konturni-karty-novitnia-istoriia-seredyna-khkh-pochatok-xxi-st-11-klas-kartohrafiia/</url>
+<currencyId>UAH</currencyId>
+<categoryId>53</categoryId>
+<price>236</price>
+<picture>https://knigovan.com/image/catalog/unixml/54/25504/atlas_konturni_karti_novitnya_istoriya_seredina_hh_pochatok_xxi_st_11_klas_kartografiya.jpg</picture>
+<vendor>Картографія</vendor>
+<description>
+<![CDATA[Атлас + контурна карта. Новітня історія (середина ХХ-початок XXI ст.) 11 клас. Державне науково-виробниче підприємство "Картографія". Комплект включає в себе атлас і контурні карти для 11 класу. Атлас містить докладні карти з досліджуваних тем. Карти ілюструють і доповнюють текст будь-якого підручника по курсу. Контурні карти і завдання, що містяться в них, дозволяють поглибити і закріпити знання по досліджуваному курсу. Контрольні завдання дають можливість вчителю перевірити знання учня, а учневі - проявити свої знання і вміння творчо працювати з атласом і підручником. Видання має гриф Міністерства освіти і науки України та відповідає санітарному законодавству України.]]></description>
+<quantity_in_stock>98</quantity_in_stock>
+<param name="Мова">українська</param>
+<param name="Вік">11 класс</param>
+<param name="Тип">Атлас+Контурні карти</param>
+<param name="Серія">картография</param>
+<param name="Кількість сторінок">16+16</param>
+<param name="Рік видання">2020-2021</param>
+<param name="Тип паперу">офсет, кольорова</param>
+<param name="Тип обкладинки">м&apos;яка</param>
+<param name="ISBN">978-966-946-322-6,978-966-946-282-4</param>
+<param name="Формат, розмір">22х28 см</param>
+<param name="Видавництво">Картографія</param></offer>
 
 <offer id="25506" available="true" in_stock="true" selling_type="r" >
 <name>НУШ Робочий зошит Ранок Українська мова та читання 2 клас Частина 1 до підручника Большакової, Пристінської</name>
@@ -18850,7 +18978,7 @@
 <vendorCode>9789662846768</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/navchannia-hramoty-matematyka/trenazhery-ta-zoshyty/2-metry-zavdan-lohika-pryhody-v-dzhunhliakh/</url>
 <currencyId>UAH</currencyId>
-<categoryId>127</categoryId>
+<categoryId>110</categoryId>
 <price>30</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/25531/2_metri_zavdan_logika_prigodi_v_dzhunglyah.jpg</picture>
 <vendor>УЛА</vendor>
@@ -18872,7 +19000,7 @@
 <vendorCode>9789662846775</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/navchannia-hramoty-matematyka/trenazhery-ta-zoshyty/2-metry-zavdan-lohika-taiemnytsi-moriv/</url>
 <currencyId>UAH</currencyId>
-<categoryId>127</categoryId>
+<categoryId>110</categoryId>
 <price>30</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/25532/2_metri_zavdan_logika_ta_mnitsi_moriv.jpg</picture>
 <vendor>УЛА</vendor>
@@ -18894,7 +19022,7 @@
 <vendorCode>9789662846799</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/navchannia-hramoty-matematyka/trenazhery-ta-zoshyty/2-metry-zavdan-matematyka-u-zamku-pryntsesy/</url>
 <currencyId>UAH</currencyId>
-<categoryId>127</categoryId>
+<categoryId>110</categoryId>
 <price>30</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/25533/2_metri_zavdan_matematika_u_zamku_printsesi.jpg</picture>
 <vendor>УЛА</vendor>
@@ -18916,7 +19044,7 @@
 <vendorCode>9789662846782</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/navchannia-hramoty-matematyka/trenazhery-ta-zoshyty/2-metry-zavdan-matematyka-kosmichna-podorozh/</url>
 <currencyId>UAH</currencyId>
-<categoryId>127</categoryId>
+<categoryId>110</categoryId>
 <price>30</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/25534/2_metri_zavdan_matematika_kosmichna_podorozh.jpg</picture>
 <vendor>УЛА</vendor>
@@ -18938,7 +19066,7 @@
 <vendorCode>9789662846843</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/navchannia-hramoty-matematyka/chytaiemo-po-skladam/2-metry-zavdan-chytaiemo-po-skladakh-mandruiemo-z-piratamy/</url>
 <currencyId>UAH</currencyId>
-<categoryId>110</categoryId>
+<categoryId>107</categoryId>
 <price>30</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/25535/2_metri_zavdan_chita_mo_po_skladah_mandru_mo_z_piratami.jpg</picture>
 <vendor>УЛА</vendor>
@@ -18960,7 +19088,7 @@
 <vendorCode>9789662846850</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/navchannia-hramoty-matematyka/chytaiemo-po-skladam/2-metry-zavdan-chytaiemo-po-skladakh-u-charivnomu-sviti-fei/</url>
 <currencyId>UAH</currencyId>
-<categoryId>110</categoryId>
+<categoryId>107</categoryId>
 <price>30</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/25536/2_metri_zavdan_chita_mo_po_skladah_u_charivnomu_sviti_fey.jpg</picture>
 <vendor>УЛА</vendor>
@@ -19183,7 +19311,7 @@
 <vendorCode>9789662846867</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/inozemna-mova/iliustrovani-slovnyky-propysy/propysy-z-nalipkamy-3-ula-anhliiski-drukovani-litery/</url>
 <currencyId>UAH</currencyId>
-<categoryId>103</categoryId>
+<categoryId>93</categoryId>
 <price>22</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/25550/propisi_z_nalipkami_3_ula_angliyski_drukovani_literi.jpg</picture>
 <vendor>УЛА</vendor>
@@ -20808,7 +20936,7 @@
 <vendorCode>9786170962454</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/atlasy/3-klas-2/nush-atlas-iz-kartamy-i-zavdanniamy-ranok-ya-doslidzhuiu-svit-3-klas/</url>
 <currencyId>UAH</currencyId>
-<categoryId>15</categoryId>
+<categoryId>10</categoryId>
 <price>90</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/25776/nush_atlas_iz_kartami_i_zavdannyami_ranok_ya_doslidzhuyu_svit_3_klas.jpg</picture>
 <vendor>Ранок</vendor>
@@ -21141,7 +21269,7 @@
 <vendorCode>9789662846836</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/navchannia-hramoty-matematyka/trenazhery-ta-zoshyty/2-metry-zavdan-rozvyvaiemo-fantaziiu-u-sviti-lodovykiv/</url>
 <currencyId>UAH</currencyId>
-<categoryId>127</categoryId>
+<categoryId>110</categoryId>
 <price>30</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/25840/2_metri_zavdan_rozviva_mo_fantaziyu_u_sviti_lodovikiv.jpg</picture>
 <vendor>УЛА</vendor>
@@ -21163,7 +21291,7 @@
 <vendorCode>9789662846829</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/navchannia-hramoty-matematyka/trenazhery-ta-zoshyty/2-metry-zavdan-rozvyvaiemo-fantaziiu-afrykanski-pryhody/</url>
 <currencyId>UAH</currencyId>
-<categoryId>127</categoryId>
+<categoryId>110</categoryId>
 <price>30</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/25841/2_metri_zavdan_rozviva_mo_fantaziyu_afrikanski_prigodi.jpg</picture>
 <vendor>УЛА</vendor>
@@ -21185,7 +21313,7 @@
 <vendorCode>9789662846812</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/navchannia-hramoty-matematyka/trenazhery-ta-zoshyty/2-metry-zavdan-pam-iat-ta-uvaha-pryhody-na-fermi/</url>
 <currencyId>UAH</currencyId>
-<categoryId>127</categoryId>
+<categoryId>110</categoryId>
 <price>30</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/25842/2_metri_zavdan_pam_yat_ta_uvaga_prigodi_na_fermi.jpg</picture>
 <vendor>УЛА</vendor>
@@ -21207,7 +21335,7 @@
 <vendorCode>9789662846805</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/navchannia-hramoty-matematyka/trenazhery-ta-zoshyty/2-metry-zavdan-pam-iat-ta-uvaha-lisova-prohulianka/</url>
 <currencyId>UAH</currencyId>
-<categoryId>127</categoryId>
+<categoryId>110</categoryId>
 <price>30</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/25843/2_metri_zavdan_pam_yat_ta_uvaga_lisova_progulyanka.jpg</picture>
 <vendor>УЛА</vendor>
@@ -22002,7 +22130,7 @@
 <vendorCode>9789669397294</vendorCode>
 <url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/zbirka-kazok/vykhovannia-kazkoiu-lenyve-medvezha/</url>
 <currencyId>UAH</currencyId>
-<categoryId>140</categoryId>
+<categoryId>138</categoryId>
 <price>69</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/25884/vihovannya_kazkoyu_lenive_medvezha.jpg</picture>
 <vendor>Торсінг</vendor>
@@ -25920,7 +26048,7 @@
 <vendorCode>978-966-284-855-7</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/inozemna-mova/knyzhky-z-nalipkamy-1/propysy-dlia-maliat-ula-anhliiska-mova-vid-4-rokiv/</url>
 <currencyId>UAH</currencyId>
-<categoryId>94</categoryId>
+<categoryId>127</categoryId>
 <price>45</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/26123/propisi_dlya_malyat_ula_angliyska_mova_vid_4_rokiv.jpg</picture>
 <vendor>УЛА</vendor>
@@ -31109,7 +31237,7 @@
 <vendorCode>9789662849905</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/richnyi-kurs-zavdan-z-navchannia-dytyny/3-4-roky/malenkyi-rozumnyk-ula-uchymo-bukvy-3/</url>
 <currencyId>UAH</currencyId>
-<categoryId>108</categoryId>
+<categoryId>93</categoryId>
 <price>110</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/26460/malenkiy_rozumnik_ula_uchimo_bukvi_3.jpg</picture>
 <vendor>УЛА</vendor>
@@ -31133,7 +31261,7 @@
 <vendorCode>9789662849912</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/richnyi-kurs-zavdan-z-navchannia-dytyny/4-5-rokiv/malenkyi-rozumnyk-ula-chytaiemo-sklady-4/</url>
 <currencyId>UAH</currencyId>
-<categoryId>107</categoryId>
+<categoryId>94</categoryId>
 <price>110</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/26461/malenkiy_rozumnik_ula_chita_mo_skladi_4.jpg</picture>
 <vendor>УЛА</vendor>
@@ -31157,7 +31285,7 @@
 <vendorCode>9789662849929</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/navchannia-hramoty-matematyka/chytannia/malenkyi-rozumnyk-ula-chytaiemo-slova-5/</url>
 <currencyId>UAH</currencyId>
-<categoryId>107</categoryId>
+<categoryId>95</categoryId>
 <price>110</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/26462/malenkiy_rozumnik_ula_chita_mo_slova_5.jpg</picture>
 <vendor>УЛА</vendor>
@@ -31999,7 +32127,7 @@
 <vendorCode>9789669399182</vendorCode>
 <url>https://knigovan.com/serednia-ta-starsha-shkola-nush/inozemni-movy-5-11-klasy/bez-repetytora-torsinh-anhliiska-mova-5-6-klas-chytannia-ta-audiiuvannia/</url>
 <currencyId>UAH</currencyId>
-<categoryId>48</categoryId>
+<categoryId>47</categoryId>
 <price>60</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/26501/bez_repetitora_torsing_angliyska_mova_5_6_klas_chitannya_ta_audiyuvannya.jpg</picture>
 <vendor>Торсінг</vendor>
@@ -35072,7 +35200,7 @@
 <vendorCode>9786170970008</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/atlasy/4-klas-2/nush-atlas-ranok-ya-doslidzhuiu-svit-4-klas-karty-zavdannia-prezentatsii/</url>
 <currencyId>UAH</currencyId>
-<categoryId>16</categoryId>
+<categoryId>11</categoryId>
 <price>90</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/26707/nush_atlas_ranok_ya_doslidzhuyu_svit_4_klas_karti_zavdannya_prezentatsi.jpg</picture>
 <vendor>Ранок</vendor>
@@ -36856,7 +36984,7 @@
 <vendorCode>9786175440117</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/1-klas-1/kompleksni-propysy-ula-dlia-shkoliarykiv-55-nalipok/</url>
 <currencyId>UAH</currencyId>
-<categoryId>117</categoryId>
+<categoryId>8</categoryId>
 <price>90</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/26841/kompleksni_propisi_ula_dlya_shkolyarikiv_55_nalipok.jpg</picture>
 <vendor>УЛА</vendor>
@@ -39009,7 +39137,7 @@
 <vendorCode>9789664296318</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/navchannia-hramoty-matematyka/chytannia/krok-do-shkoly-shkola-vchymos-chytaty-bez-problem-robochyi-zoshyt-5-vasyl-fediienko/</url>
 <currencyId>UAH</currencyId>
-<categoryId>108</categoryId>
+<categoryId>95</categoryId>
 <price>80</price>
 <picture>https://knigovan.com/image/catalog/products/27086/krok-do-shkoli-shkola-vchimos-chitati-bez-problem-robochiy-zoshit-5-vasil-fed-nko-1.jpeg</picture>
 <vendor>Школа</vendor>
@@ -40003,7 +40131,7 @@
 <vendorCode>978-966-429-687-5</vendorCode>
 <url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/zbirka-virshykiv-opovidan/veseli-virshi-shkola-naikrashchi-virshi-dlia-ditei-3-chubach/</url>
 <currencyId>UAH</currencyId>
-<categoryId>139</categoryId>
+<categoryId>138</categoryId>
 <price>300</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/27156/veseli_virshi_shkola_naykrashchi_virshi_dlya_ditey_3_chubach.jpg</picture>
 <vendor>Школа</vendor>
@@ -40262,10 +40390,102 @@
 <param name="ISBN">978-617-686-690-9</param>
 <param name="Формат, розмір">165×208 мм.</param>
 <param name="Видавництво">Весна</param></offer>
-
-
-
-
+<offer id="27167" available="true" in_stock="true" selling_type="r" >
+<name>НУШ Журнал спостережень за навчальною діяльністю учнів та результатами їхнього навчання Весна 2 клас</name>
+<vendorCode>978-617-686-695-4</vendorCode>
+<url>https://knigovan.com/pochatkova-shkola-nush/konspekty-urokiv/2-klas/nush-zhurnal-sposterezhen-za-navchalnoiu-diialnistiu-uchniv-ta-rezultatamy-yikhnoho-navchannia-vesna-2-klas/</url>
+<currencyId>UAH</currencyId>
+<categoryId>4</categoryId>
+<price>70</price>
+<picture>https://knigovan.com/image/catalog/unixml/54/27167/nush_zhurnal_sposterezhen_za_navchalnoyu_diyalnistyu_uchniv_ta_rezultatami_hnogo_navchannya_vesna_2_klas.jpg</picture>
+<vendor>Весна</vendor>
+<description>
+<![CDATA["Журнал спостережень за навчальною діяльністю учнів та результатами їхнього навчання 2 клас НУШ" - допомагає вчителю здійснювати та фіксувати рівень розвитку учнів, динаміку формування певних навичок та особистих досягнень учнів 2 класу.   Журнал допоможе:    вчасно виявити проблеми учня й запобігти їхньому нашаруванню; побачити, коли дитина вже досягла визначеному результату; здійсніти корегування освітнього процессу на різних етапах; порівняти досягнення учня з попередніми його результатами; надати батькам більш певну картину опису навчальних досягнень учнів; оперативно заповнити “Свідоцтва досягнень”  Фіксувати рівень досягнень кожного учня учитель може в довільній формі. Учитель може фіксувати результати кілька разів на місяць,або рідше одного разу на місяць.]]></description>
+<quantity_in_stock>100</quantity_in_stock>
+<param name="Автор">Гребенькова Л.О.</param>
+<param name="Мова">українська</param>
+<param name="Вік">2 клас</param>
+<param name="Тип">Посiбник для вчителя</param>
+<param name="Серія">Шкільна документація НУШ</param>
+<param name="Кількість сторінок">64</param>
+<param name="Рік видання">2021</param>
+<param name="Тип паперу">офсет</param>
+<param name="Тип обкладинки">м&apos;яка</param>
+<param name="ISBN">978-617-686-695-4</param>
+<param name="Формат, розмір">200х260 мм</param>
+<param name="Видавництво">Весна</param></offer>
+<offer id="27168" available="true" in_stock="true" selling_type="r" >
+<name>НУШ Журнал спостережень за навчальною діяльністю учнів та результатами їхнього навчання Весна 4 клас</name>
+<vendorCode>978-617-686-697-8</vendorCode>
+<url>https://knigovan.com/pochatkova-shkola-nush/konspekty-urokiv/4-klas/nush-zhurnal-sposterezhen-za-navchalnoiu-diialnistiu-uchniv-ta-rezultatamy-yikhnoho-navchannia-vesna-4-klas/</url>
+<currencyId>UAH</currencyId>
+<categoryId>6</categoryId>
+<price>70</price>
+<picture>https://knigovan.com/image/catalog/unixml/54/27168/nush_zhurnal_sposterezhen_za_navchalnoyu_diyalnistyu_uchniv_ta_rezultatami_hnogo_navchannya_vesna_4_klas.jpg</picture>
+<vendor>Весна</vendor>
+<description>
+<![CDATA["Журнал спостережень за навчальною діяльністю учнів та результатами їхнього навчання 4 клас НУШ" - допомагає вчителю здійснювати та фіксувати рівень розвитку учнів, динаміку формування певних навичок та особистих досягнень учнів 2 класу.   Журнал допоможе:    вчасно виявити проблеми учня й запобігти їхньому нашаруванню; побачити, коли дитина вже досягла визначеному результату; здійсніти корегування освітнього процессу на різних етапах; порівняти досягнення учня з попередніми його результатами; надати батькам більш певну картину опису навчальних досягнень учнів; оперативно заповнити “Свідоцтва досягнень”  Фіксувати рівень досягнень кожного учня учитель може в довільній формі.  Учитель може фіксувати результати кілька разів на місяць,або рідше одного разу на місяць.]]></description>
+<quantity_in_stock>100</quantity_in_stock>
+<param name="Автор">Гребенькова Л.О.</param>
+<param name="Мова">українська</param>
+<param name="Вік">4 клас</param>
+<param name="Тип">Посiбник для вчителя</param>
+<param name="Серія">Шкільна документація НУШ</param>
+<param name="Кількість сторінок">80</param>
+<param name="Рік видання">2021</param>
+<param name="Тип паперу">офсет</param>
+<param name="Тип обкладинки">м&apos;яка</param>
+<param name="ISBN">978-617-686-697-8</param>
+<param name="Формат, розмір">200х260 мм</param>
+<param name="Видавництво">Весна</param></offer>
+<offer id="27169" available="true" in_stock="true" selling_type="r" >
+<name>НУШ Журнал спостережень за навчальною діяльністю учнів та результатами їхнього навчання Весна 3 клас</name>
+<vendorCode>978-617-686-696-1</vendorCode>
+<url>https://knigovan.com/pochatkova-shkola-nush/konspekty-urokiv/3-klas/nush-zhurnal-sposterezhen-za-navchalnoiu-diialnistiu-uchniv-ta-rezultatamy-yikhnoho-navchannia-vesna-3-klas/</url>
+<currencyId>UAH</currencyId>
+<categoryId>5</categoryId>
+<price>70</price>
+<picture>https://knigovan.com/image/catalog/unixml/54/27169/nush_zhurnal_sposterezhen_za_navchalnoyu_diyalnistyu_uchniv_ta_rezultatami_hnogo_navchannya_vesna_3_klas.jpg</picture>
+<vendor>Весна</vendor>
+<description>
+<![CDATA["Журнал спостережень за навчальною діяльністю учнів та результатами їхнього навчання 3 клас. НУШ." допомагає вчителю здійснювати та фіксувати рівень розвитку учнів, динаміку формування певних навичок та особистих досягнень учнів 3 класу.   Журнал допоможе:    вчасно виявити проблеми учня й запобігти їхньому нашаруванню; побачити, коли дитина вже досягла визначеному результату; здійсніти корегування освітнього процессу на різних етапах; порівняти досягнення учня з попередніми його результатами; надати батькам більш певну картину опису навчальних досягнень учнів; оперативно заповнити “Свідоцтва досягнень”  Фіксувати рівень досягнень кожного учня учитель може в довільній формі. Учитель може фіксувати результати кілька разів на місяць,або рідше одного разу на місяць.]]></description>
+<quantity_in_stock>100</quantity_in_stock>
+<param name="Автор">Гребенькова Л.О.</param>
+<param name="Мова">українська</param>
+<param name="Вік">3 клас</param>
+<param name="Тип">Посiбник для вчителя</param>
+<param name="Серія">Шкільна документація НУШ</param>
+<param name="Кількість сторінок">80</param>
+<param name="Рік видання">2021</param>
+<param name="Тип паперу">офсет</param>
+<param name="Тип обкладинки">м&apos;яка</param>
+<param name="ISBN">978-617-686-696-1</param>
+<param name="Формат, розмір">200х260 мм</param>
+<param name="Видавництво">Весна</param></offer>
+<offer id="27170" available="true" in_stock="true" selling_type="r" >
+<name>НУШ Журнал спостережень за навчальною діяльністю учнів та результатами їхнього навчання Весна 1 клас</name>
+<vendorCode>978-617-686-694-7</vendorCode>
+<url>https://knigovan.com/pochatkova-shkola-nush/konspekty-urokiv/1-klas/nush-zhurnal-sposterezhen-za-navchalnoiu-diialnistiu-uchniv-ta-rezultatamy-yikhnoho-navchannia-vesna-1-klas/</url>
+<currencyId>UAH</currencyId>
+<categoryId>3</categoryId>
+<price>70</price>
+<picture>https://knigovan.com/image/catalog/unixml/54/27170/nush_zhurnal_sposterezhen_za_navchalnoyu_diyalnistyu_uchniv_ta_rezultatami_hnogo_navchannya_vesna_1_klas.jpg</picture>
+<vendor>Весна</vendor>
+<description>
+<![CDATA["Журнал спостережень за навчальною діяльністю учнів та результатами їхнього навчання 1 клас НУШ" - допомагає вчителю здійснювати та фіксувати рівень розвитку учнів, динаміку формування певних навичок та особистих досягнень учнів 1 класу.   Журнал допоможе:    вчасно виявити проблеми учня й запобігти їхньому нашаруванню; побачити, коли дитина вже досягла визначеному результату; здійсніти корегування освітнього процессу на різних етапах; порівняти досягнення учня з попередніми його результатами; надати батькам більш певну картину опису навчальних досягнень учнів; оперативно заповнити “Свідоцтва досягнень”.  Фіксувати рівень досягнень кожного учня учитель може в довільній формі.  Учитель може фіксувати результати кілька разів на місяць,або рідше одного разу на місяць.]]></description>
+<quantity_in_stock>100</quantity_in_stock>
+<param name="Автор">Гребенькова Л.О.</param>
+<param name="Мова">українська</param>
+<param name="Вік">1 клас</param>
+<param name="Тип">Посiбник для вчителя</param>
+<param name="Серія">Шкільна документація НУШ</param>
+<param name="Кількість сторінок">64</param>
+<param name="Рік видання">2021</param>
+<param name="Тип паперу">офсет</param>
+<param name="Тип обкладинки">м&apos;яка</param>
+<param name="ISBN">978-617-686-694-7</param>
+<param name="Формат, розмір">200х260 мм</param>
+<param name="Видавництво">Весна</param></offer>
 <offer id="27171" available="true" in_stock="true" selling_type="r" >
 <name>НУШ Інтегрований cловник-довідник Весна Українська мова Початкова школа 2025</name>
 <vendorCode>978-617-686-747-0</vendorCode>
@@ -44092,7 +44312,7 @@
 <vendorCode>9786175240267</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/litni-zoshyty/3-klas-4/tsikave-dozvillia-torsinh-kanikuly-z-korystiu-3-klas/</url>
 <currencyId>UAH</currencyId>
-<categoryId>25</categoryId>
+<categoryId>10</categoryId>
 <price>56</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/27425/tsikave_dozvillya_torsing_kanikuli_z_koristyu_3_klas.jpg</picture>
 <vendor>Торсінг</vendor>
@@ -44116,7 +44336,7 @@
 <vendorCode>9786175240274</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/litni-zoshyty/4-klas-4/tsikave-dozvillia-torsinh-kanikuly-z-korystiu-4-klas/</url>
 <currencyId>UAH</currencyId>
-<categoryId>26</categoryId>
+<categoryId>11</categoryId>
 <price>56</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/27426/tsikave_dozvillya_torsing_kanikuli_z_koristyu_4_klas.jpg</picture>
 <vendor>Торсінг</vendor>
@@ -44389,7 +44609,7 @@
 <vendorCode>9786175441183</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/inozemna-mova/iliustrovani-slovnyky-propysy/abetka-z-propysamy-ta-zavdanniamy-ula-anhliiski-bukvy-y-tsyfry-32-nalipky/</url>
 <currencyId>UAH</currencyId>
-<categoryId>104</categoryId>
+<categoryId>103</categoryId>
 <price>75</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/27452/abetka_z_propisami_ta_zavdannyami_ula_angliyski_bukvi_y_tsifri_32_nalipki.jpg</picture>
 <vendor>УЛА</vendor>
@@ -48585,29 +48805,7 @@
 <param name="Формат, розмір">130х200 мм.</param>
 <param name="Видавництво">Арій</param></offer>
 
-<offer id="27824" available="true" in_stock="true" selling_type="r" >
-<name>Словник Польсько-український, українсько-польський 35 тис. слів. Арій Андрущенко І. В.</name>
-<vendorCode>9789664984444</vendorCode>
-<url>https://knigovan.com/serednia-ta-starsha-shkola-nush/slovnyky-1/slovnyk-polsko-ukrainskyi-ukrainsko-polskyi-35-tys-sliv-arii-andrushchenko-i-v/</url>
-<currencyId>UAH</currencyId>
-<categoryId>76</categoryId>
-<price>100</price>
-<picture>https://knigovan.com/image/catalog/unixml/54/27824/slovnik_polsko_ukra_nskiy_ukra_nsko_polskiy_35_tis_sliv_ariy_andrushchenko_i_v.jpg</picture>
-<vendor>АРІЙ</vendor>
-<description>
-<![CDATA[Польсько-український, українсько-польський словник. 35 тис. слів. Андрущенко І. В.    Словник призначений для всіх, хто вивчає польську мову, виконує польсько-українські та українсько-польські переклади. Він розрахований на широке коло читачів. Словником можуть користуватися школярі, студенти та всі, хто у своїй роботі має справу з перекладами.  Поряд із загальновживаними словами літературної та розмовної мови це видання також містить терміни, які найчастіше вживаються в різних галузях науки і техніки.]]></description>
-<quantity_in_stock>100</quantity_in_stock>
-<param name="Автор">Андрущенко І. В.</param>
-<param name="Мова">українська, польська</param>
-<param name="Вік">Старша школа</param>
-<param name="Тип">Словник</param>
-<param name="Кількість сторінок">544</param>
-<param name="Рік видання">2020</param>
-<param name="Тип паперу">офсет</param>
-<param name="Тип обкладинки">тверда</param>
-<param name="ISBN">9789664984444</param>
-<param name="Формат, розмір">100x140 мм</param>
-<param name="Видавництво">Арій</param></offer>
+
 
 
 
@@ -50037,7 +50235,7 @@
 <vendorCode>9786175441268</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/kalihrafiia-dlia-vidminnyka-ula-chystopysannia/</url>
 <currencyId>UAH</currencyId>
-<categoryId>9</categoryId>
+<categoryId>8</categoryId>
 <price>44</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/27919/kaligrafiya_dlya_vidminnika_ula_chistopisannya.jpg</picture>
 <vendor>УЛА</vendor>
@@ -50060,7 +50258,7 @@
 <vendorCode>9786175441251</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/kalihrafiia-dlia-vidminnyka-ula-propysy-dlia-livshi/</url>
 <currencyId>UAH</currencyId>
-<categoryId>9</categoryId>
+<categoryId>8</categoryId>
 <price>44</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/27920/kaligrafiya_dlya_vidminnika_ula_propisi_dlya_livshi.jpg</picture>
 <vendor>УЛА</vendor>
@@ -50083,7 +50281,7 @@
 <vendorCode>9786175441244</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/kalihrafiia-dlia-vidminnyka-ula-matematychni-propysy/</url>
 <currencyId>UAH</currencyId>
-<categoryId>9</categoryId>
+<categoryId>8</categoryId>
 <price>44</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/27921/kaligrafiya_dlya_vidminnika_ula_matematichni_propisi.jpg</picture>
 <vendor>УЛА</vendor>
@@ -50106,7 +50304,7 @@
 <vendorCode>9786175441237</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/kalihrafiia-dlia-vidminnyka-ula-vypravlennia-pocherku/</url>
 <currencyId>UAH</currencyId>
-<categoryId>9</categoryId>
+<categoryId>8</categoryId>
 <price>44</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/27922/kaligrafiya_dlya_vidminnika_ula_vipravlennya_pocherku.jpg</picture>
 <vendor>УЛА</vendor>
@@ -55896,7 +56094,7 @@
 <vendorCode>978-966-429-879-4</vendorCode>
 <url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/literatura-vid-6-rokiv/dyvovyzhni-pryhody-v-lisovii-shkoli-shkola-sontse-sered-noch-velykyi-shryft-i-kazkova-povist-vsevolod-nestaiko/</url>
 <currencyId>UAH</currencyId>
-<categoryId>141</categoryId>
+<categoryId>138</categoryId>
 <price>350</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/28364/divovizhni_prigodi_v_lisoviy_shkoli_shkola_sontse_sered_noch_velikiy_shrift_i_kazkova_povist_vsevolod_nestayko.jpg</picture>
 <vendor>Школа</vendor>
@@ -57789,8 +57987,56 @@
 <param name="ISBN">9786170982599</param>
 <param name="Формат, розмір">200х290 мм</param>
 <param name="Видавництво">Ранок</param></offer>
-
-
+<offer id="28508" available="true" in_stock="true" selling_type="r" >
+<name>НУШ-2  Навчальний посібник Ранок Математика 1 клас Частина 2 Скворцова</name>
+<vendorCode>9786170982582</vendorCode>
+<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/1-klas-1/nush-2-navchalnyi-posibnyk-ranok-matematyka-1-klas-chastyna-2-skvortsova/</url>
+<currencyId>UAH</currencyId>
+<categoryId>8</categoryId>
+<price>150</price>
+<picture>https://knigovan.com/image/catalog/unixml/54/28508/nush_2_navchalniy_posibnik_ranok_matematika_1_klas_chastina_2_skvortsova.jpg</picture>
+<vendor>Ранок</vendor>
+<description>
+<![CDATA[Математика. Навчальний посібник для 1 класу ЗЗСО (3 частини). Частина 2 (Скворцова С.О. Онопрієнко О.В.)  Навчальний посібник створений за Типовою освітньою програмою, розробленою під керівництвом О. Я. Савченко. Посібник містить теоретичні відомості; візуальні опори у вигляді пам’яток, схем, зразків міркувань; системи завдань на актуалізацію опорних знань, створення проблемної ситуації та її розв’язання, первинне закріплення, формування вмінь і навичок, неперервне повторення.]]></description>
+<quantity_in_stock>99</quantity_in_stock>
+<param name="Автор">Скворцова С.О. Онопрієнко О.В.</param>
+<param name="Предмет">Математика</param>
+<param name="Мова">українська</param>
+<param name="Вік">1 клас</param>
+<param name="Тип">Посiбник для вчителя та учня</param>
+<param name="Серія">Нова українська школа (НУШ)</param>
+<param name="Кількість сторінок">112</param>
+<param name="Рік видання">2023</param>
+<param name="Тип паперу">офсет, кольорова</param>
+<param name="Тип обкладинки">м&apos;яка</param>
+<param name="ISBN">9786170982582</param>
+<param name="Формат, розмір">200х290 мм</param>
+<param name="Видавництво">Ранок</param></offer>
+<offer id="28509" available="true" in_stock="true" selling_type="r" >
+<name>НУШ-2  Навчальний посібник Ранок Математика 1 клас Частина 1 Скворцова</name>
+<vendorCode>9786170982575</vendorCode>
+<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/1-klas-1/nush-2-navchalnyi-posibnyk-ranok-matematyka-1-klas-chastyna-1-skvortsova/</url>
+<currencyId>UAH</currencyId>
+<categoryId>8</categoryId>
+<price>150</price>
+<picture>https://knigovan.com/image/catalog/unixml/54/28509/nush_2_navchalniy_posibnik_ranok_matematika_1_klas_chastina_1_skvortsova.jpg</picture>
+<vendor>Ранок</vendor>
+<description>
+<![CDATA[Математика. Навчальний посібник для 1 класу ЗЗСО (3 частини). Частина 1 (Скворцова С.О. Онопрієнко О.В.)  Навчальний посібник створений за Типовою освітньою програмою, розробленою під керівництвом О. Я. Савченко. Посібник містить теоретичні відомості; візуальні опори у вигляді пам’яток, схем, зразків міркувань; системи завдань на актуалізацію опорних знань, створення проблемної ситуації та її розв’язання, первинне закріплення, формування вмінь і навичок, неперервне повторення.]]></description>
+<quantity_in_stock>99</quantity_in_stock>
+<param name="Автор">Скворцова С.О. Онопрієнко О.В.</param>
+<param name="Предмет">Математика</param>
+<param name="Мова">українська</param>
+<param name="Вік">1 клас</param>
+<param name="Тип">Посiбник для вчителя та учня</param>
+<param name="Серія">Нова українська школа (НУШ)</param>
+<param name="Кількість сторінок">112</param>
+<param name="Рік видання">2023</param>
+<param name="Тип паперу">офсет, кольорова</param>
+<param name="Тип обкладинки">м&apos;яка</param>
+<param name="ISBN">9786170982575</param>
+<param name="Формат, розмір">200х290 мм</param>
+<param name="Видавництво">Ранок</param></offer>
 
 
 
@@ -59605,7 +59851,7 @@
 <vendorCode>9786177877508</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-5-rokiv/trenazher-dlia-mozku-maliuiemo-dvoma-rukamy-5-7-rokiv-assa-nova-shkola-dlia-maliat/</url>
 <currencyId>UAH</currencyId>
-<categoryId>95</categoryId>
+<categoryId>8</categoryId>
 <price>80</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/28768/trenazher_dlya_mozku_malyu_mo_dvoma_rukami_5_7_rokiv_assa_nova_shkola_dlya_malyat.jpg</picture>
 <vendor>АССА</vendor>
@@ -60771,7 +61017,29 @@
 
 
 
-
+<offer id="28958" available="true" in_stock="true" selling_type="r" >
+<name>Ігрові лабіринти. Для посидючих і непосидьків Ранок Коваль Н.М.</name>
+<vendorCode>9786170973269</vendorCode>
+<url>https://knigovan.com/dozvillia-ihry/holovolomky-krosvordy-labirynty/ihrovi-labirynty-dlia-posydiuchykh-i-neposydkiv-ranok-koval-n-m/</url>
+<currencyId>UAH</currencyId>
+<categoryId>135</categoryId>
+<price>120</price>
+<picture>https://knigovan.com/image/catalog/unixml/54/28958/igrovi_labirinti_dlya_posidyuchih_i_neposidkiv_ranok_koval_n_m.jpg</picture>
+<vendor>Ранок</vendor>
+<description>
+<![CDATA[Ігрові лабіринти. Для посидючих і непосидьків. Коваль Н.М.  Для святкових зимових вечорів презентуємо збірник «Ігрові лабіринти». Казкові герої, яскраві картинки, лабіринти на будь-який смак для посидюк та непосидьків. Кожен вечір буде зайнятий, адже у збірнику 64 сторінки завдань для кмітливих: лабіринти-намисто, сюжетні лабіринти, лабіринти на знаходження виходу, плутанки, кольорові судоку, навіть картинки-розфарбовки. І як бонус — відрізний календар очікування улюбленого свята: щодень діти розфарбовуватимуть дату у колір за бажанням. Нудно точно не буде!]]></description>
+<quantity_in_stock>1</quantity_in_stock>
+<param name="Автор">Коваль Н.М.</param>
+<param name="Мова">українська</param>
+<param name="Вік">4-7 років</param>
+<param name="Тип">Ігри для дітей</param>
+<param name="Кількість сторінок">64</param>
+<param name="Рік видання">2021</param>
+<param name="Тип паперу">кольорова</param>
+<param name="Тип обкладинки">м&apos;яка</param>
+<param name="ISBN">9786170973269</param>
+<param name="Формат, розмір">200х260 мм</param>
+<param name="Видавництво">Ранок</param></offer>
 <offer id="28959" available="true" in_stock="true" selling_type="r" >
 <name>Читаємо по складах. Хитрий сніг. Рівень 2 Ранок Ірина Сонечко</name>
 <vendorCode>9789667506933</vendorCode>
@@ -60944,7 +61212,7 @@
 <vendorCode>9786170041791</vendorCode>
 <url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/zbirka-kazok/charosvit-osnova-kazkovyi-svit-ukrainy-chabanova-o-o/</url>
 <currencyId>UAH</currencyId>
-<categoryId>140</categoryId>
+<categoryId>138</categoryId>
 <price>450</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/28966/charosvit_osnova_kazkoviy_svit_ukra_ni_chabanova_o_o.jpg</picture>
 <vendor>Основа</vendor>
@@ -60993,7 +61261,7 @@
 <vendorCode>9786175405888</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/robochyi-zoshyt-ranok-prominchyky-znan-4-intehrovani-zaniattia-dib-l-m/</url>
 <currencyId>UAH</currencyId>
-<categoryId>110</categoryId>
+<categoryId>94</categoryId>
 <price>90</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/28971/robochiy_zoshit_ranok_prominchiki_znan_4_integrovani_zanyattya_dib_l_m.jpg</picture>
 <vendor>Ранок</vendor>
@@ -61016,7 +61284,7 @@
 <vendorCode>9786175405895</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/robochyi-zoshyt-ranok-prominchyky-znan-5-intehrovani-zaniattia-dib-l-m/</url>
 <currencyId>UAH</currencyId>
-<categoryId>110</categoryId>
+<categoryId>95</categoryId>
 <price>90</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/28972/robochiy_zoshit_ranok_prominchiki_znan_5_integrovani_zanyattya_dib_l_m.jpg</picture>
 <vendor>Ранок</vendor>
@@ -64199,7 +64467,7 @@
 <vendorCode>9786170042071</vendorCode>
 <url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/zbirka-kazok/charosvit-osnova-kazkovyi-svit-yevropy-ta-azii-chabanova/</url>
 <currencyId>UAH</currencyId>
-<categoryId>140</categoryId>
+<categoryId>138</categoryId>
 <price>450</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/29385/charosvit_osnova_kazkoviy_svit_vropi_ta_azi_chabanova.jpg</picture>
 <vendor>Основа</vendor>
@@ -65843,7 +66111,7 @@
 <vendorCode>9789669463487</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/atlasy/3-klas-2/nush-atlas-z-konturnymy-kartamy-kartohrafiia-ya-doslidzhuiu-svit-pryroda-3-4-klas/</url>
 <currencyId>UAH</currencyId>
-<categoryId>11</categoryId>
+<categoryId>10</categoryId>
 <price>115</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/29639/nush_atlas_z_konturnimi_kartami_kartografiya_ya_doslidzhuyu_svit_priroda_3_4_klas.jpg</picture>
 <vendor>Картографія</vendor>
@@ -68331,18 +68599,282 @@
 <param name="ISBN">9789667514310</param>
 <param name="Формат, розмір">180х160 мм</param>
 <param name="Видавництво">Ранок</param></offer>
-
-
-
-
-
-
-
-
-
-
-
-
+<offer id="29786" available="true" in_stock="true" selling_type="r" >
+<name>Відгадай-но Фігури Ранок Ірина Сонечко</name>
+<vendorCode>9789667454753</vendorCode>
+<url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/knyzhky-dlia-maliukiv/vidhadai-no-fihury-ranok-iryna-sonechko/</url>
+<currencyId>UAH</currencyId>
+<categoryId>138</categoryId>
+<price>90</price>
+<picture>https://knigovan.com/image/catalog/unixml/54/29786/vidgaday_no_figuri_ranok_irina_sonechko.jpg</picture>
+<vendor>Ранок</vendor>
+<description>
+<![CDATA[Відгадай-но. Фігури. Ірина Сонечко  Серія "Відгадай-но" створена спеціально для найменших. Кожна сторінка книжки – це цупка фігурка у формі машинки, фрукта, звіра… Розв’яжіть шнурок і Ви отримаєте чудові картки для гри у слова і знайомства малюка з оточуючим світом! До того-ж, на оберті кожної сторінки Ви знайдете загадки-доскладанки, які допоможуть розвинути мову та уяву малюка!]]></description>
+<quantity_in_stock>1</quantity_in_stock>
+<param name="Автор">Ірина Сонечко</param>
+<param name="Мова">українська</param>
+<param name="Вік">2-4 роки</param>
+<param name="Тип">Книжка-іграшка</param>
+<param name="Серія">Відгадай-но</param>
+<param name="Кількість сторінок">7</param>
+<param name="Тип паперу">картон, кольорова</param>
+<param name="Тип обкладинки">тверда</param>
+<param name="ISBN">9789667454753</param>
+<param name="Формат, розмір">110х110 мм</param>
+<param name="Видавництво">Ранок</param></offer>
+<offer id="29787" available="true" in_stock="true" selling_type="r" >
+<name>Відгадай-но Милі крихітки Ранок Ірина Сонечко</name>
+<vendorCode>9789667465995</vendorCode>
+<url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/knyzhky-dlia-maliukiv/vidhadai-no-myli-krykhitky-ranok-iryna-sonechko/</url>
+<currencyId>UAH</currencyId>
+<categoryId>138</categoryId>
+<price>90</price>
+<picture>https://knigovan.com/image/catalog/unixml/54/29787/vidgaday_no_mili_krihitki_ranok_irina_sonechko.jpg</picture>
+<vendor>Ранок</vendor>
+<description>
+<![CDATA[Відгадай-но. Милі крихітки. Ірина Сонечко  Серія "Відгадай-но" створена спеціально для найменших. Кожна сторінка книжки - це цупка фігурка у формі машинки, фрукта, звіра… Розв’яжіть шнурок і Ви отримаєте чудові картки для гри у слова і знайомства малюка з оточуючим світом! До того-ж, на оберті кожної сторінки Ви знайдете кумедні загадки-доскладанки, які допоможуть розвинути мову та уяві малюка.]]></description>
+<quantity_in_stock>1</quantity_in_stock>
+<param name="Автор">Ірина Сонечко</param>
+<param name="Мова">українська</param>
+<param name="Вік">2-4 роки</param>
+<param name="Тип">Книжка-іграшка</param>
+<param name="Серія">Відгадай-но</param>
+<param name="Кількість сторінок">7</param>
+<param name="Тип паперу">картон, кольорова</param>
+<param name="Тип обкладинки">тверда</param>
+<param name="ISBN">9789667465995</param>
+<param name="Формат, розмір">110х110 мм</param>
+<param name="Видавництво">Ранок</param></offer>
+<offer id="29788" available="true" in_stock="true" selling_type="r" >
+<name>Відгадай-но Кольори Ранок Ірина Сонечко</name>
+<vendorCode>9789667454708</vendorCode>
+<url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/knyzhky-dlia-maliukiv/vidhadai-no-kolory-ranok-iryna-sonechko/</url>
+<currencyId>UAH</currencyId>
+<categoryId>138</categoryId>
+<price>90</price>
+<picture>https://knigovan.com/image/catalog/unixml/54/29788/vidgaday_no_kolori_ranok_irina_sonechko.jpg</picture>
+<vendor>Ранок</vendor>
+<description>
+<![CDATA[Відгадай-но. Кольори. Ірина Сонечко  Серія "Відгадай-но" створена спеціально для найменших. Кожна сторінка книжки - це цупка фігурка у формі машинки, фрукта, звіра… Розв’яжіть шнурок і Ви отримаєте чудові картки для гри у слова і знайомства малюка з оточуючим світом! До того-ж, на оберті кожної сторінки Ви знайдете кумедні загадки-доскладанки, які допоможуть розвинути мову та уяві малюка.]]></description>
+<quantity_in_stock>1</quantity_in_stock>
+<param name="Автор">Ірина Сонечко</param>
+<param name="Мова">українська</param>
+<param name="Вік">2-4 роки</param>
+<param name="Тип">Книжка-іграшка</param>
+<param name="Серія">Відгадай-но</param>
+<param name="Кількість сторінок">7</param>
+<param name="Тип паперу">картон, кольорова</param>
+<param name="Тип обкладинки">тверда</param>
+<param name="ISBN">9789667454708</param>
+<param name="Формат, розмір">110х110 мм</param>
+<param name="Видавництво">Ранок</param></offer>
+<offer id="29789" available="true" in_stock="true" selling_type="r" >
+<name>Відгадай-но У морі Ранок Ірина Сонечко</name>
+<vendorCode>9789667463892</vendorCode>
+<url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/knyzhky-dlia-maliukiv/vidhadai-no-u-mori-ranok-iryna-sonechko/</url>
+<currencyId>UAH</currencyId>
+<categoryId>138</categoryId>
+<price>90</price>
+<picture>https://knigovan.com/image/catalog/unixml/54/29789/vidgaday_no_u_mori_ranok_irina_sonechko.jpg</picture>
+<vendor>Ранок</vendor>
+<description>
+<![CDATA[Відгадай-но. У морі. Ірина Сонечко  Серія "Відгадай-но" створена спеціально для найменших. Кожна сторінка книжки - це цупка фігурка у формі машинки, фрукта, звіра… Розв’яжіть шнурок і Ви отримаєте чудові картки для гри у слова і знайомства малюка з оточуючим світом! До того-ж, на оберті кожної сторінки Ви знайдете кумедні загадки-доскладанки, які допоможуть розвинути мову та уяві малюка.]]></description>
+<quantity_in_stock>1</quantity_in_stock>
+<param name="Автор">Ірина Сонечко</param>
+<param name="Мова">українська</param>
+<param name="Вік">2-4 роки</param>
+<param name="Тип">Книжка-іграшка</param>
+<param name="Серія">Відгадай-но</param>
+<param name="Кількість сторінок">7</param>
+<param name="Тип паперу">картон, кольорова</param>
+<param name="Тип обкладинки">тверда</param>
+<param name="ISBN">9789667463892</param>
+<param name="Формат, розмір">110х110 мм</param>
+<param name="Видавництво">Ранок</param></offer>
+<offer id="29790" available="true" in_stock="true" selling_type="r" >
+<name>Відгадай-но У лісі Ранок Ірина Сонечко</name>
+<vendorCode>9789667463915</vendorCode>
+<url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/knyzhky-dlia-maliukiv/vidhadai-no-u-lisi-ranok-iryna-sonechko/</url>
+<currencyId>UAH</currencyId>
+<categoryId>138</categoryId>
+<price>90</price>
+<picture>https://knigovan.com/image/catalog/unixml/54/29790/vidgaday_no_u_lisi_ranok_irina_sonechko.jpg</picture>
+<vendor>Ранок</vendor>
+<description>
+<![CDATA[Відгадай-но. У лісі. Ірина Сонечко  Серія "Відгадай-но" створена спеціально для найменших. Кожна сторінка книжки - це цупка фігурка у формі машинки, фрукта, звіра… Розв’яжіть шнурок і Ви отримаєте чудові картки для гри у слова і знайомства малюка з оточуючим світом! До того-ж, на оберті кожної сторінки Ви знайдете кумедні загадки-доскладанки, які допоможуть розвинути мову та уяві малюка.]]></description>
+<quantity_in_stock>1</quantity_in_stock>
+<param name="Автор">Ірина Сонечко</param>
+<param name="Мова">українська</param>
+<param name="Вік">2-4 роки</param>
+<param name="Тип">Книжка-іграшка</param>
+<param name="Серія">Відгадай-но</param>
+<param name="Кількість сторінок">7</param>
+<param name="Тип паперу">картон, кольорова</param>
+<param name="Тип обкладинки">тверда</param>
+<param name="ISBN">9789667463915</param>
+<param name="Формат, розмір">110х110 мм</param>
+<param name="Видавництво">Ранок</param></offer>
+<offer id="29791" available="true" in_stock="true" selling_type="r" >
+<name>Відгадай-но Машинки Ранок Ірина Сонечко</name>
+<vendorCode>9789663133638</vendorCode>
+<url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/knyzhky-dlia-maliukiv/vidhadai-no-mashynky-ranok-iryna-sonechko/</url>
+<currencyId>UAH</currencyId>
+<categoryId>138</categoryId>
+<price>90</price>
+<picture>https://knigovan.com/image/catalog/unixml/54/29791/vidgaday_no_mashinki_ranok_irina_sonechko.jpg</picture>
+<vendor>Ранок</vendor>
+<description>
+<![CDATA[Відгадай-но. Машинки. Ірина Сонечко  Серія "Відгадай-но" створена спеціально для найменших. Кожна сторінка книжки - це цупка фігурка у формі машинки, фрукта, звіра… Розв’яжіть шнурок і Ви отримаєте чудові картки для гри у слова і знайомства малюка з оточуючим світом! До того-ж, на оберті кожної сторінки Ви знайдете кумедні загадки-доскладанки, які допоможуть розвинути мову та уяві малюка.]]></description>
+<quantity_in_stock>1</quantity_in_stock>
+<param name="Автор">Ірина Сонечко</param>
+<param name="Мова">українська</param>
+<param name="Вік">2-4 роки</param>
+<param name="Тип">Книжка-іграшка</param>
+<param name="Серія">Відгадай-но</param>
+<param name="Кількість сторінок">7</param>
+<param name="Тип паперу">картон, кольорова</param>
+<param name="Тип обкладинки">тверда</param>
+<param name="ISBN">9789663133638</param>
+<param name="Формат, розмір">110х110 мм</param>
+<param name="Видавництво">Ранок</param></offer>
+<offer id="29792" available="true" in_stock="true" selling_type="r" >
+<name>Відгадай-но Мої іграшки Ранок Ірина Сонечко</name>
+<vendorCode>9789663133744</vendorCode>
+<url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/knyzhky-dlia-maliukiv/vidhadai-no-moi-ihrashky-ranok-iryna-sonechko/</url>
+<currencyId>UAH</currencyId>
+<categoryId>138</categoryId>
+<price>90</price>
+<picture>https://knigovan.com/image/catalog/unixml/54/29792/vidgaday_no_mo_igrashki_ranok_irina_sonechko.jpg</picture>
+<vendor>Ранок</vendor>
+<description>
+<![CDATA[Відгадай-но. Мої іграшки. Ірина Сонечко  Серія "Відгадай-но" створена спеціально для найменших. Кожна сторінка книжки - це цупка фігурка у формі машинки, фрукта, звіра… Розв’яжіть шнурок і Ви отримаєте чудові картки для гри у слова і знайомства малюка з оточуючим світом! До того-ж, на оберті кожної сторінки Ви знайдете кумедні загадки-доскладанки, які допоможуть розвинути мову та уяві малюка.]]></description>
+<quantity_in_stock>1</quantity_in_stock>
+<param name="Автор">Ірина Сонечко</param>
+<param name="Мова">українська</param>
+<param name="Вік">2-4 роки</param>
+<param name="Тип">Книжка-іграшка</param>
+<param name="Серія">Відгадай-но</param>
+<param name="Кількість сторінок">7</param>
+<param name="Тип паперу">картон, кольорова</param>
+<param name="Тип обкладинки">тверда</param>
+<param name="ISBN">9789663133744</param>
+<param name="Формат, розмір">110х110 мм</param>
+<param name="Видавництво">Ранок</param></offer>
+<offer id="29793" available="true" in_stock="true" selling_type="r" >
+<name>Відгадай-но Наші улюбленці Ранок Ірина Сонечко</name>
+<vendorCode>9789663133713</vendorCode>
+<url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/knyzhky-dlia-maliukiv/vidhadai-no-nashi-uliublentsi-ranok-iryna-sonechko/</url>
+<currencyId>UAH</currencyId>
+<categoryId>138</categoryId>
+<price>90</price>
+<picture>https://knigovan.com/image/catalog/unixml/54/29793/vidgaday_no_nashi_ulyublentsi_ranok_irina_sonechko.jpg</picture>
+<vendor>Ранок</vendor>
+<description>
+<![CDATA[Відгадай-но. Наші улюбленці. Ірина Сонечко  Серія "Відгадай-но" створена спеціально для найменших. Кожна сторінка книжки - це цупка фігурка у формі машинки, фрукта, звіра… Розв’яжіть шнурок і Ви отримаєте чудові картки для гри у слова і знайомства малюка з оточуючим світом! До того-ж, на оберті кожної сторінки Ви знайдете кумедні загадки-доскладанки, які допоможуть розвинути мову та уяві малюка.]]></description>
+<quantity_in_stock>1</quantity_in_stock>
+<param name="Автор">Ірина Сонечко</param>
+<param name="Мова">українська</param>
+<param name="Вік">2-4 роки</param>
+<param name="Тип">Книжка-іграшка</param>
+<param name="Серія">Відгадай-но</param>
+<param name="Кількість сторінок">7</param>
+<param name="Тип паперу">картон, кольорова</param>
+<param name="Тип обкладинки">тверда</param>
+<param name="ISBN">9789663133713</param>
+<param name="Формат, розмір">110х110 мм</param>
+<param name="Видавництво">Ранок</param></offer>
+<offer id="29794" available="true" in_stock="true" selling_type="r" >
+<name>Відгадай-но В селi Ранок Ірина Сонечко</name>
+<vendorCode>9789667454739</vendorCode>
+<url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/knyzhky-dlia-maliukiv/vidhadai-no-v-seli-ranok-iryna-sonechko/</url>
+<currencyId>UAH</currencyId>
+<categoryId>138</categoryId>
+<price>90</price>
+<picture>https://knigovan.com/image/catalog/unixml/54/29794/vidgaday_no_v_seli_ranok_irina_sonechko.jpg</picture>
+<vendor>Ранок</vendor>
+<description>
+<![CDATA[Відгадай-но. В селi. Ірина Сонечко  Серія "Відгадай-но" створена спеціально для найменших. Кожна сторінка книжки - це цупка фігурка у формі машинки, фрукта, звіра… Розв’яжіть шнурок і Ви отримаєте чудові картки для гри у слова і знайомства малюка з оточуючим світом! До того-ж, на оберті кожної сторінки Ви знайдете кумедні загадки-доскладанки, які допоможуть розвинути мову та уяві малюка.]]></description>
+<quantity_in_stock>1</quantity_in_stock>
+<param name="Автор">Ірина Сонечко</param>
+<param name="Мова">українська</param>
+<param name="Вік">2-4 роки</param>
+<param name="Тип">Книжка-іграшка</param>
+<param name="Серія">Відгадай-но</param>
+<param name="Кількість сторінок">7</param>
+<param name="Тип паперу">картон, кольорова</param>
+<param name="Тип обкладинки">тверда</param>
+<param name="ISBN">9789667454739</param>
+<param name="Формат, розмір">110х110 мм</param>
+<param name="Видавництво">Ранок</param></offer>
+<offer id="29795" available="true" in_stock="true" selling_type="r" >
+<name>Відгадай-но Наш сад Ранок Ірина Сонечко</name>
+<vendorCode>9789663133706</vendorCode>
+<url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/knyzhky-dlia-maliukiv/vidhadai-no-nash-sad-ranok-iryna-sonechko/</url>
+<currencyId>UAH</currencyId>
+<categoryId>138</categoryId>
+<price>90</price>
+<picture>https://knigovan.com/image/catalog/unixml/54/29795/vidgaday_no_nash_sad_ranok_irina_sonechko.jpg</picture>
+<vendor>Ранок</vendor>
+<description>
+<![CDATA[Відгадай-но. Наш сад. Ірина Сонечко  Серія "Відгадай-но" створена спеціально для найменших. Кожна сторінка книжки - це цупка фігурка у формі машинки, фрукта, звіра… Розв’яжіть шнурок і Ви отримаєте чудові картки для гри у слова і знайомства малюка з оточуючим світом! До того-ж, на оберті кожної сторінки Ви знайдете кумедні загадки-доскладанки, які допоможуть розвинути мову та уяві малюка.]]></description>
+<quantity_in_stock>1</quantity_in_stock>
+<param name="Автор">Ірина Сонечко</param>
+<param name="Мова">українська</param>
+<param name="Вік">2-4 роки</param>
+<param name="Тип">Книжка-іграшка</param>
+<param name="Серія">Відгадай-но</param>
+<param name="Кількість сторінок">7</param>
+<param name="Тип паперу">картон, кольорова</param>
+<param name="Тип обкладинки">тверда</param>
+<param name="ISBN">9789663133706</param>
+<param name="Формат, розмір">110х110 мм</param>
+<param name="Видавництво">Ранок</param></offer>
+<offer id="29796" available="true" in_stock="true" selling_type="r" >
+<name>Відгадай-но Тропічні фрукти Ранок Ірина Сонечко</name>
+<vendorCode>9789663133683</vendorCode>
+<url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/knyzhky-dlia-maliukiv/vidhadai-no-tropichni-frukty-ranok-iryna-sonechko/</url>
+<currencyId>UAH</currencyId>
+<categoryId>138</categoryId>
+<price>90</price>
+<picture>https://knigovan.com/image/catalog/unixml/54/29796/vidgaday_no_tropichni_frukti_ranok_irina_sonechko.jpg</picture>
+<vendor>Ранок</vendor>
+<description>
+<![CDATA[Відгадай-но. Тропічні фрукти. Ірина Сонечко  Серія "Відгадай-но" створена спеціально для найменших. Кожна сторінка книжки - це цупка фігурка у формі машинки, фрукта, звіра… Розв’яжіть шнурок і Ви отримаєте чудові картки для гри у слова і знайомства малюка з оточуючим світом! До того-ж, на оберті кожної сторінки Ви знайдете кумедні загадки-доскладанки, які допоможуть розвинути мову та уяві малюка.]]></description>
+<quantity_in_stock>1</quantity_in_stock>
+<param name="Автор">Ірина Сонечко</param>
+<param name="Мова">українська</param>
+<param name="Вік">2-4 роки</param>
+<param name="Тип">Книжка-іграшка</param>
+<param name="Серія">Відгадай-но</param>
+<param name="Кількість сторінок">7</param>
+<param name="Тип паперу">картон, кольорова</param>
+<param name="Тип обкладинки">тверда</param>
+<param name="ISBN">9789663133683</param>
+<param name="Формат, розмір">110х110 мм</param>
+<param name="Видавництво">Ранок</param></offer>
+<offer id="29797" available="true" in_stock="true" selling_type="r" >
+<name>Відгадай-но Наш город Ранок Ірина Сонечко</name>
+<vendorCode>9789663133652</vendorCode>
+<url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/knyzhky-dlia-maliukiv/vidhadai-no-nash-horod-ranok-iryna-sonechko/</url>
+<currencyId>UAH</currencyId>
+<categoryId>138</categoryId>
+<price>90</price>
+<picture>https://knigovan.com/image/catalog/unixml/54/29797/vidgaday_no_nash_gorod_ranok_irina_sonechko.jpg</picture>
+<vendor>Ранок</vendor>
+<description>
+<![CDATA[Відгадай-но. Наш город. Ірина Сонечко  Серія "Відгадай-но" створена спеціально для найменших. Кожна сторінка книжки - це цупка фігурка у формі машинки, фрукта, звіра… Розв’яжіть шнурок і Ви отримаєте чудові картки для гри у слова і знайомства малюка з оточуючим світом! До того-ж, на оберті кожної сторінки Ви знайдете кумедні загадки-доскладанки, які допоможуть розвинути мову та уяві малюка.]]></description>
+<quantity_in_stock>1</quantity_in_stock>
+<param name="Автор">Ірина Сонечко</param>
+<param name="Мова">українська</param>
+<param name="Вік">2-4 роки</param>
+<param name="Тип">Книжка-іграшка</param>
+<param name="Серія">Відгадай-но</param>
+<param name="Кількість сторінок">7</param>
+<param name="Тип паперу">картон, кольорова</param>
+<param name="Тип обкладинки">тверда</param>
+<param name="ISBN">9789663133652</param>
+<param name="Формат, розмір">110х110 мм</param>
+<param name="Видавництво">Ранок</param></offer>
 <offer id="29798" available="true" in_stock="true" selling_type="r" >
 <name>ЗНО НМТ  Експрес-підготовка АССА Англійська мова Національний Мультипредметний Тест Ільченко</name>
 <vendorCode>9786178229849</vendorCode>
@@ -69168,7 +69700,7 @@
 <vendorCode>9789669462695</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/atlasy/1-klas-2/nush-atlas-z-konturnymy-kartamy-kartohrafiia-ya-doslidzhuiu-svit-pryrodoznavstvo-1-2-klas/</url>
 <currencyId>UAH</currencyId>
-<categoryId>9</categoryId>
+<categoryId>8</categoryId>
 <price>115</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/29859/nush_atlas_z_konturnimi_kartami_kartografiya_ya_doslidzhuyu_svit_prirodoznavstvo_1_2_klas.jpg</picture>
 <vendor>Картографія</vendor>
@@ -69190,7 +69722,7 @@
 <vendorCode>1210088</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/atlasy/3-klas-2/nush-atlas-z-konturnymy-kartamy-kartohrafiia-ya-doslidzhuiu-svit-suspilstvo-istoriia-kultura-3-4-klas/</url>
 <currencyId>UAH</currencyId>
-<categoryId>11</categoryId>
+<categoryId>10</categoryId>
 <price>201</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/29860/nush_atlas_z_konturnimi_kartami_kartografiya_ya_doslidzhuyu_svit_suspilstvo_istoriya_kultura_3_4_klas.jpg</picture>
 <vendor>Картографія</vendor>
@@ -69236,7 +69768,7 @@
 <vendorCode>9789669462879</vendorCode>
 <url>https://knigovan.com/serednia-ta-starsha-shkola-nush/robochi-zoshyty-ta-posibnyky/6-klas-1/atlas-ukrainoznavstvo-5-6-klas-kartohrafiia/</url>
 <currencyId>UAH</currencyId>
-<categoryId>48</categoryId>
+<categoryId>47</categoryId>
 <price>148</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/29862/atlas_ukra_noznavstvo_5_6_klas_kartografiya.jpg</picture>
 <vendor>Картографія</vendor>
@@ -69258,7 +69790,7 @@
 <vendorCode>9789669463449</vendorCode>
 <url>https://knigovan.com/serednia-ta-starsha-shkola-nush/atlasy-ta-konturni-karty/7-klas-2/atlas-ukrainoznavstvo-7-8-klas-kartohrafiia/</url>
 <currencyId>UAH</currencyId>
-<categoryId>50</categoryId>
+<categoryId>49</categoryId>
 <price>148</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/29863/atlas_ukra_noznavstvo_7_8_klas_kartografiya.jpg</picture>
 <vendor>Картографія</vendor>
@@ -69299,7 +69831,7 @@
 <vendorCode>9786170041388</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/richnyi-kurs-zavdan-z-navchannia-dytyny/pidhotovka-do-shkoly/hotuiemos-do-shkoly-osnova-56-rokiv-pidhotovka-do-pysma-iurchenko-osnovy-hramoty-matematyka-pryroda/</url>
 <currencyId>UAH</currencyId>
-<categoryId>110</categoryId>
+<categoryId>95</categoryId>
 <price>170</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/29883/gotu_mos_do_shkoli_osnova_5_6_rokiv_pidgotovka_do_pisma_yurchenko_osnovi_gramoti_matematika_priroda.jpg</picture>
 <vendor>Основа</vendor>
@@ -70781,7 +71313,7 @@
 <vendorCode>9786170042262</vendorCode>
 <url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/zbirka-kazok/charosvit-osnova-kazky-ukrainskykh-pysmennykiv-chabanova/</url>
 <currencyId>UAH</currencyId>
-<categoryId>140</categoryId>
+<categoryId>138</categoryId>
 <price>450</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/30003/charosvit_osnova_kazki_ukra_nskih_pismennikiv_chabanova.jpg</picture>
 <vendor>Основа</vendor>
@@ -74902,7 +75434,7 @@
 <vendorCode>9786175443286</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/2-klas-1/nush-kreatyvna-matematyka-ula-tablytsia-mnozhennia-60-nalipok/</url>
 <currencyId>UAH</currencyId>
-<categoryId>10</categoryId>
+<categoryId>9</categoryId>
 <price>75</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/30288/nush_kreativna_matematika_ula_tablitsya_mnozhennya_60_nalipok.jpg</picture>
 <vendor>УЛА</vendor>
@@ -74927,7 +75459,7 @@
 <vendorCode>9786175443279</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/2-klas-1/nush-kreatyvna-matematyka-ula-mnozhennia-i-dilennia-60-nalipok/</url>
 <currencyId>UAH</currencyId>
-<categoryId>10</categoryId>
+<categoryId>9</categoryId>
 <price>75</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/30289/nush_kreativna_matematika_ula_mnozhennya_i_dilennya_60_nalipok.jpg</picture>
 <vendor>УЛА</vendor>
@@ -74952,7 +75484,7 @@
 <vendorCode>9786175443262</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/1-klas-1/nush-kreatyvna-matematyka-ula-zavdannia-i-testy-60-nalipok/</url>
 <currencyId>UAH</currencyId>
-<categoryId>9</categoryId>
+<categoryId>8</categoryId>
 <price>75</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/30290/nush_kreativna_matematika_ula_zavdannya_i_testi_60_nalipok.jpg</picture>
 <vendor>УЛА</vendor>
@@ -74977,7 +75509,7 @@
 <vendorCode>9786175443255</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/1-klas-1/nush-kreatyvna-matematyka-ula-slozhenye-y-v-chytanye-v-predelakh-100-60-nalipok/</url>
 <currencyId>UAH</currencyId>
-<categoryId>9</categoryId>
+<categoryId>8</categoryId>
 <price>75</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/30291/nush_kreativna_matematika_ula_slozhenie_i_vychitanie_v_predelah_100_60_nalipok.jpg</picture>
 <vendor>УЛА</vendor>
@@ -75736,29 +76268,7 @@
 <param name="ISBN">978-617-524-238-4</param>
 <param name="Формат, розмір">200х210 мм.</param></offer>
 
-<offer id="30357" available="true" in_stock="true" selling_type="r" >
-<name>Знайомся: цифри! Підручники і посібники Багаторазові картки для вивчення цифр 0-9 та знаків арифметичних дій</name>
-<vendorCode>2255555503591</vendorCode>
-<url>https://knigovan.com/doshkilne-navchannia-nush/navchannia-hramoty-matematyka/nabory-kartok-dlia-navchannia/znaiomsia-tsyfry-pidruchnyky-i-posibnyky-bahatorazovi-kartky-dlia-vyvchennia-tsyfr-0-9-ta-znakiv-aryfmetychnykh-dii/</url>
-<currencyId>UAH</currencyId>
-<categoryId>111</categoryId>
-<price>105</price>
-<picture>https://knigovan.com/image/catalog/unixml/54/30357/znayomsya_tsifri_pidruchniki_i_posibniki_bagatorazovi_kartki_dlya_vivchennya_tsifr_0_9_ta_znakiv_arifmetichnih_diy.jpg</picture>
-<vendor>Пiдручники i посiбники</vendor>
-<description>
-<![CDATA[Знайомся: цифри! Багаторазові картки для вивчення цифр 0-9 та знаків арифметичних дій  Картки призначені для першого етапу вивчення цифр 0-9 та знаків арифметичних дій. Матеріал спрямований на формування елементарних математичних уявлень: склад числа в межах 10, порівняння суміжних чисел — «числа-сусіди», додавання і віднімання в межах 10, просторове розміщення предметів — ліворуч, праворуч. Поєднання різних видів памʼяті — зорової та слухової – сприятиме кращому опануванню матеріалу, а цікаві ігрові завдання розвинуть логічне й образне мислення.    Для дітей 3-6 років, вихователів закладів дошкільної освіти, батьків.]]></description>
-<quantity_in_stock>1</quantity_in_stock>
-<param name="Автор">Без автора</param>
-<param name="Мова">українська</param>
-<param name="Тип">Комплект плакатів</param>
-<param name="Серія">Оформленння примiщень</param>
-<param name="Кількість сторінок">3</param>
-<param name="Рік видання">2024</param>
-<param name="Тип паперу">кольорова</param>
-<param name="Тип обкладинки">м&apos;яка</param>
-<param name="ISBN">2255555503591</param>
-<param name="Формат, розмір">340х980 мм</param>
-<param name="Видавництво">Підручники і посібники</param></offer>
+
 
 
 
@@ -76380,7 +76890,7 @@
 <vendorCode>9786175241660</vendorCode>
 <url>https://knigovan.com/serednia-ta-starsha-shkola-nush/inozemni-movy-5-11-klasy/bez-repetytora-torsinh-anhliiska-mova-nepravylni-diieslova-z-10-ty-rokiv/</url>
 <currencyId>UAH</currencyId>
-<categoryId>48</categoryId>
+<categoryId>47</categoryId>
 <price>60</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/30395/bez_repetitora_torsing_angliyska_mova_nepravilni_di_slova_z_10_ti_rokiv.jpg</picture>
 <vendor>Торсінг</vendor>
@@ -83736,7 +84246,7 @@
 <vendorCode>9786175243466</vendorCode>
 <url>https://knigovan.com/novorichni-sviata/vykhovannia-kazkoiu-torsinh-zbirnyk-kazok-dlia-maliukiv-knyha-synia/</url>
 <currencyId>UAH</currencyId>
-<categoryId>140</categoryId>
+<categoryId>138</categoryId>
 <price>350</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/30976/vihovannya_kazkoyu_torsing_zbirnik_kazok_dlya_malyukiv_kniga_sinya.jpg</picture>
 <vendor>Торсінг</vendor>
@@ -84031,7 +84541,7 @@
 <vendorCode>9786175443750</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/kalihrafichnyi-trenazher-ula-rozvyvaiemo-navychky-pysma-propysy-zavdannia-nalipky/</url>
 <currencyId>UAH</currencyId>
-<categoryId>9</categoryId>
+<categoryId>8</categoryId>
 <price>46</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/30990/kaligrafichniy_trenazher_ula_rozviva_mo_navichki_pisma_propisi_zavdannya_nalipki.jpg</picture>
 <vendor>УЛА</vendor>
@@ -84054,7 +84564,7 @@
 <vendorCode>9786175443743</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/kalihrafichnyi-trenazher-ula-vpravy-dlia-harnoho-pocherku-propysy-zavdannia-nalipky/</url>
 <currencyId>UAH</currencyId>
-<categoryId>9</categoryId>
+<categoryId>8</categoryId>
 <price>46</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/30991/kaligrafichniy_trenazher_ula_vpravi_dlya_garnogo_pocherku_propisi_zavdannya_nalipki.jpg</picture>
 <vendor>УЛА</vendor>
@@ -84077,7 +84587,7 @@
 <vendorCode>9786175443736</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/kalihrafichnyi-trenazher-ula-pyshemo-tsyfry-y-obchysliuiemo-propysy-zavdannia-nalipky/</url>
 <currencyId>UAH</currencyId>
-<categoryId>9</categoryId>
+<categoryId>8</categoryId>
 <price>46</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/30992/kaligrafichniy_trenazher_ula_pishemo_tsifri_y_obchislyu_mo_propisi_zavdannya_nalipki.jpg</picture>
 <vendor>УЛА</vendor>
@@ -84100,7 +84610,7 @@
 <vendorCode>9786175443729</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/kalihrafichnyi-trenazher-ula-pyshemo-bukvy-y-slova-propysy-zavdannia-nalipky/</url>
 <currencyId>UAH</currencyId>
-<categoryId>9</categoryId>
+<categoryId>8</categoryId>
 <price>46</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/30993/kaligrafichniy_trenazher_ula_pishemo_bukvi_y_slova_propisi_zavdannya_nalipki.jpg</picture>
 <vendor>УЛА</vendor>
@@ -84123,7 +84633,7 @@
 <vendorCode>9786175444146</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/litni-zoshyty/4-klas-4/nush-litnii-trenazher-ula-ukrainska-mova-ya-ydu-v-5-klas-tsarenko-budianska/</url>
 <currencyId>UAH</currencyId>
-<categoryId>26</categoryId>
+<categoryId>11</categoryId>
 <price>44</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/30994/nush_litniy_trenazher_ula_ukra_nska_mova_ya_ydu_v_5_klas_tsarenko_budyanska.jpg</picture>
 <vendor>УЛА</vendor>
@@ -84147,7 +84657,7 @@
 <vendorCode>9786175444139</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/litni-zoshyty/3-klas-4/nush-litnii-trenazher-ula-ukrainska-mova-ya-ydu-v-4-klas-tsarenko-budianska/</url>
 <currencyId>UAH</currencyId>
-<categoryId>25</categoryId>
+<categoryId>10</categoryId>
 <price>44</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/30995/nush_litniy_trenazher_ula_ukra_nska_mova_ya_ydu_v_4_klas_tsarenko_budyanska.jpg</picture>
 <vendor>УЛА</vendor>
@@ -84171,7 +84681,7 @@
 <vendorCode>9786175444122</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/litni-zoshyty/2-klas-4/nush-litnii-trenazher-ula-ukrainska-mova-ya-ydu-v-3-klas-tsarenko/</url>
 <currencyId>UAH</currencyId>
-<categoryId>24</categoryId>
+<categoryId>9</categoryId>
 <price>44</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/30996/nush_litniy_trenazher_ula_ukra_nska_mova_ya_ydu_v_3_klas_tsarenko.jpg</picture>
 <vendor>УЛА</vendor>
@@ -84195,7 +84705,7 @@
 <vendorCode>9786175444115</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/litni-zoshyty/1-klas-4/nush-litnii-trenazher-ula-ukrainska-mova-ya-ydu-v-2-klas-tsarenko/</url>
 <currencyId>UAH</currencyId>
-<categoryId>23</categoryId>
+<categoryId>8</categoryId>
 <price>44</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/30997/nush_litniy_trenazher_ula_ukra_nska_mova_ya_ydu_v_2_klas_tsarenko.jpg</picture>
 <vendor>УЛА</vendor>
@@ -86903,7 +87413,7 @@
 <vendorCode>9786178387440</vendorCode>
 <url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/finansova-hramotnist-dlia-ditei/tvoi-hroshi-pershi-kroky-do-finansovoi-nezalezhnosti-assa-zhak-zhab-ie/</url>
 <currencyId>UAH</currencyId>
-<categoryId>144</categoryId>
+<categoryId>145</categoryId>
 <price>310</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/31195/tvo_groshi_pershi_kroki_do_finansovo_nezalezhnosti_assa_zhak_zhab.jpg</picture>
 <vendor>АССА</vendor>
@@ -87357,7 +87867,7 @@
 <vendorCode>9786175243336</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/3-klas-1/tsikavyi-trenazher-torsinh-zadachi-3-4-klasy-allina/</url>
 <currencyId>UAH</currencyId>
-<categoryId>11</categoryId>
+<categoryId>10</categoryId>
 <price>49</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/31221/tsikaviy_trenazher_torsing_zadachi_3_4_klasi_allina.jpg</picture>
 <vendor>Торсінг</vendor>
@@ -88764,7 +89274,7 @@
 <vendorCode>9786175444290</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/navchannia-hramoty-matematyka/chytannia/ya-vchusia-chytaty-4-ula-hraius-i-rozvyvaius-100-nalipok-silich-s-o/</url>
 <currencyId>UAH</currencyId>
-<categoryId>127</categoryId>
+<categoryId>108</categoryId>
 <price>40</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/31291/ya_vchusya_chitati_4_ula_grayus_i_rozvivayus_100_nalipok_silich_s_o.jpg</picture>
 <vendor>УЛА</vendor>
@@ -88788,7 +89298,7 @@
 <vendorCode>9786175444306</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/navchannia-hramoty-matematyka/chytannia/ya-vchusia-chytaty-5-ula-hraius-i-rozvyvaius-100-nalipok-silich-s-o/</url>
 <currencyId>UAH</currencyId>
-<categoryId>108</categoryId>
+<categoryId>95</categoryId>
 <price>40</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/31292/ya_vchusya_chitati_5_ula_grayus_i_rozvivayus_100_nalipok_silich_s_o.jpg</picture>
 <vendor>УЛА</vendor>
@@ -88812,7 +89322,7 @@
 <vendorCode>9786175444313</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/navchannia-hramoty-matematyka/chytannia/ya-vchusia-chytaty-6-ula-hraius-i-rozvyvaius-100-nalipok-silich-s-o/</url>
 <currencyId>UAH</currencyId>
-<categoryId>107</categoryId>
+<categoryId>95</categoryId>
 <price>40</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/31293/ya_vchusya_chitati_6_ula_grayus_i_rozvivayus_100_nalipok_silich_s_o.jpg</picture>
 <vendor>УЛА</vendor>
@@ -88836,7 +89346,7 @@
 <vendorCode>9786175444375</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/litni-zoshyty/1-klas-4/nush-litnii-trenazher-ula-matematyka-ya-ydu-v-2-klas-klimishena-sobchuk/</url>
 <currencyId>UAH</currencyId>
-<categoryId>23</categoryId>
+<categoryId>8</categoryId>
 <price>44</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/31294/nush_litniy_trenazher_ula_matematika_ya_ydu_v_2_klas_klimishena_sobchuk.jpg</picture>
 <vendor>УЛА</vendor>
@@ -88861,7 +89371,7 @@
 <vendorCode>9786175444382</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/litni-zoshyty/2-klas-4/nush-litnii-trenazher-ula-matematyka-ya-ydu-v-3-klas-klimishena-sobchuk/</url>
 <currencyId>UAH</currencyId>
-<categoryId>24</categoryId>
+<categoryId>9</categoryId>
 <price>44</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/31295/nush_litniy_trenazher_ula_matematika_ya_ydu_v_3_klas_klimishena_sobchuk.jpg</picture>
 <vendor>УЛА</vendor>
@@ -88886,7 +89396,7 @@
 <vendorCode>9786175444399</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/litni-zoshyty/3-klas-4/nush-litnii-trenazher-ula-matematyka-ya-ydu-v-4-klas-klimishena-sobchuk/</url>
 <currencyId>UAH</currencyId>
-<categoryId>25</categoryId>
+<categoryId>10</categoryId>
 <price>44</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/31296/nush_litniy_trenazher_ula_matematika_ya_ydu_v_4_klas_klimishena_sobchuk.jpg</picture>
 <vendor>УЛА</vendor>
@@ -88911,7 +89421,7 @@
 <vendorCode>9786175444405</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/litni-zoshyty/4-klas-4/nush-litnii-trenazher-ula-matematyka-ya-ydu-v-5-klas-klimishena-sobchuk/</url>
 <currencyId>UAH</currencyId>
-<categoryId>26</categoryId>
+<categoryId>11</categoryId>
 <price>44</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/31297/nush_litniy_trenazher_ula_matematika_ya_ydu_v_5_klas_klimishena_sobchuk.jpg</picture>
 <vendor>УЛА</vendor>
@@ -90451,7 +90961,31 @@
 <param name="ISBN">9786170983565, 9786170983572</param>
 <param name="Формат, розмір">200х260 мм</param>
 <param name="Видавництво">Ранок</param></offer>
-
+<offer id="31478" available="true" in_stock="true" selling_type="r" >
+<name>НУШ-2 Навчальний посібник Основа Математика 1 клас (Богданович, Назаренко) КОМПЛЕКТ із 3-х частин</name>
+<vendorCode>1210119</vendorCode>
+<url>https://knigovan.com/pochatkova-shkola-nush/pidruchnyky/1-klas-3/nush-2-navchalnyi-posibnyk-osnova-matematyka-1-klas-bohdanovych-nazarenko-komplekt-iz-3-kh-chastyn/</url>
+<currencyId>UAH</currencyId>
+<categoryId>8</categoryId>
+<price>390</price>
+<picture>https://knigovan.com/image/catalog/unixml/54/31478/nush_2_navchalniy_posibnik_osnova_matematika_1_klas_bogdanovich_nazarenko_komplekt_iz_3_h_chastin.jpg</picture>
+<vendor>Основа</vendor>
+<description>
+<![CDATA[«Математика» навчальний посібник для 1 класу (Богданович, Назаренко) КОМПЛЕКТ із 3-х частин Навчальний посібник «Математика» для 1 класу ЗЗСО створено відповідно до Типової освітньої програми, розробленої під керівництвом О. Я Савченко у 3-х частинах. Це сучасне навчальне видання, яке органічно поєднує функції підручника і робочого зошита. Програмовий математичний матеріал посібника спрямовано на формування математичної й інших ключових компетентностей, на всебічний розвиток особистості дитини та її світоглядних орієнтацій засобами математичної діяльності. Сучасне художнє оформлення навчального посібника, відповідає віковій категорії першокласників/першокласниць, зацікавлює, привертає увагу, доповнює математичну інформацію.    Для учнів/учениць 1 класу закладів загальної середньої освіти, а також для вчителів/учительок, методистів/методисток і батьків.]]></description>
+<quantity_in_stock>1</quantity_in_stock>
+<param name="Автор">Богданович І.В. Назаренко А.А.</param>
+<param name="Предмет">Математика</param>
+<param name="Мова">українська</param>
+<param name="Вік">1 клас</param>
+<param name="Тип">Робочий зошит</param>
+<param name="Серія">Новая украинская школа (НУШ)</param>
+<param name="Кількість сторінок">96+96+96</param>
+<param name="Рік видання">2023</param>
+<param name="Тип паперу">офсет, кольорова</param>
+<param name="Тип обкладинки">м&apos;яка</param>
+<param name="ISBN">9786170042019, 9786170041999, 9786170042002</param>
+<param name="Формат, розмір">200х260 мм</param>
+<param name="Видавництво">Основа</param></offer>
 
 <offer id="31480" available="true" in_stock="true" selling_type="r" >
 <name>НУШ Зошит-практикум Алатон Я досліджую світ 1 клас (Воронцова) КОМПЛЕКТ у 4 частинах</name>
@@ -91432,7 +91966,7 @@
 <vendorCode>9789669467102, 9789669467072</vendorCode>
 <url>https://knigovan.com/serednia-ta-starsha-shkola-nush/atlasy-ta-konturni-karty/8-klas-2/nush-atlas-konturni-karty-istoriia-ukrainy-8-klas-kartohrafiia-2025-rik/</url>
 <currencyId>UAH</currencyId>
-<categoryId>58</categoryId>
+<categoryId>50</categoryId>
 <price>236</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/31528/nush_atlas_konturni_karti_istoriya_ukra_ni_8_klas_kartografiya_2025_rik.jpg</picture>
 <vendor>Картографія</vendor>
@@ -91455,7 +91989,7 @@
 <vendorCode>9789669467188, 9786176703401</vendorCode>
 <url>https://knigovan.com/serednia-ta-starsha-shkola-nush/atlasy-ta-konturni-karty/8-klas-2/nush-atlas-konturni-karty-ukraina-u-sviti-pryroda-naselennia-8-klas-kartohrafiia-2025-rik/</url>
 <currencyId>UAH</currencyId>
-<categoryId>58</categoryId>
+<categoryId>50</categoryId>
 <price>305</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/31529/nush_atlas_konturni_karti_ukra_na_u_sviti_priroda_naselennya_8_klas_kartografiya_2025_rik.jpg</picture>
 <vendor>Картографія</vendor>
@@ -91478,7 +92012,7 @@
 <vendorCode>9789669467164, 9789669467065</vendorCode>
 <url>https://knigovan.com/serednia-ta-starsha-shkola-nush/atlasy-ta-konturni-karty/8-klas-2/nush-atlas-konturni-karty-vsesvitnia-istoriia-novyi-chas-xv-xviii-st-8-klas-kartohrafiia-2025-rik/</url>
 <currencyId>UAH</currencyId>
-<categoryId>58</categoryId>
+<categoryId>50</categoryId>
 <price>236</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/31530/nush_atlas_konturni_karti_vsesvitnya_istoriya_noviy_chas_xv_xviii_st_8_klas_kartografiya_2025_rik.jpg</picture>
 <vendor>Картографія</vendor>
@@ -92349,7 +92883,7 @@
 <vendorCode>9786175444733</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/velykyi-trenazher-ula-zadachi-1-2-klas-shvydka-avtomatyzatsiia-navychok-z-nalipkamy-sobchuk/</url>
 <currencyId>UAH</currencyId>
-<categoryId>9</categoryId>
+<categoryId>8</categoryId>
 <price>80</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/31573/velikiy_trenazher_ula_zadachi_1_2_klas_shvidka_avtomatizatsiya_navichok_z_nalipkami_sobchuk.jpg</picture>
 <vendor>УЛА</vendor>
@@ -92373,7 +92907,7 @@
 <vendorCode>9786175444740</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/velykyi-trenazher-ula-tablytsia-mnozhennia-i-dilennia-2-3-klas-shvydka-avtomatyzatsiia-navychok-z-nalipkamy-sobchuk/</url>
 <currencyId>UAH</currencyId>
-<categoryId>10</categoryId>
+<categoryId>9</categoryId>
 <price>80</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/31574/velikiy_trenazher_ula_tablitsya_mnozhennya_i_dilennya_2_3_klas_shvidka_avtomatizatsiya_navichok_z_nalipkami_sobchuk.jpg</picture>
 <vendor>УЛА</vendor>
@@ -92397,7 +92931,7 @@
 <vendorCode>9786175444764</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/velykyi-trenazher-ula-orfohrafichni-zavdannia-2-3-klasy-shvydka-avtomatyzatsiia-navychok-z-nalipkamy-sobchuk/</url>
 <currencyId>UAH</currencyId>
-<categoryId>10</categoryId>
+<categoryId>9</categoryId>
 <price>80</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/31575/velikiy_trenazher_ula_orfografichni_zavdannya_2_3_klasi_shvidka_avtomatizatsiya_navichok_z_nalipkami_sobchuk.jpg</picture>
 <vendor>УЛА</vendor>
@@ -92421,7 +92955,7 @@
 <vendorCode>9786175444757</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/velykyi-trenazher-ula-leksyka-ta-vidminiuvannia-3-4-klasy-shvydka-avtomatyzatsiia-navychok-z-nalipkamy-sobchuk/</url>
 <currencyId>UAH</currencyId>
-<categoryId>11</categoryId>
+<categoryId>10</categoryId>
 <price>80</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/31576/velikiy_trenazher_ula_leksika_ta_vidminyuvannya_3_4_klasi_shvidka_avtomatizatsiya_navichok_z_nalipkami_sobchuk.jpg</picture>
 <vendor>УЛА</vendor>
@@ -92445,7 +92979,7 @@
 <vendorCode>9786175444771</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/velykyi-trenazher-ula-chastyny-movy-3-4-klasy-shvydka-avtomatyzatsiia-navychok-z-nalipkamy-sobchuk/</url>
 <currencyId>UAH</currencyId>
-<categoryId>11</categoryId>
+<categoryId>10</categoryId>
 <price>80</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/31577/velikiy_trenazher_ula_chastini_movi_3_4_klasi_shvidka_avtomatizatsiya_navichok_z_nalipkami_sobchuk.jpg</picture>
 <vendor>УЛА</vendor>
@@ -92469,7 +93003,7 @@
 <vendorCode>9786175444726</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/velykyi-trenazher-ula-dodavannia-i-vidnimannia-bahatotsyfrovykh-chysel-3-4-klas-shvydka-avtomatyzatsiia-navychok-z-nalipkamy-sobchuk/</url>
 <currencyId>UAH</currencyId>
-<categoryId>11</categoryId>
+<categoryId>10</categoryId>
 <price>80</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/31578/velikiy_trenazher_ula_dodavannya_i_vidnimannya_bagatotsifrovih_chisel_3_4_klas_shvidka_avtomatizatsiya_navichok_z_nalipkami_sobchuk.jpg</picture>
 <vendor>УЛА</vendor>
@@ -92493,7 +93027,7 @@
 <vendorCode>9786175444634</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/1-klas-1/nush-zoshyt-repetytor-ula-zoshyt-repetytor-iz-matematyky-dodavannia-i-vidnimannia-v-mezhakh-100-1-2-klas-silich/</url>
 <currencyId>UAH</currencyId>
-<categoryId>9</categoryId>
+<categoryId>8</categoryId>
 <price>34</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/31579/nush_zoshit_repetitor_ula_zoshit_repetitor_iz_matematiki_dodavannya_i_vidnimannya_v_mezhah_100_1_2_klas_silich.jpg</picture>
 <vendor>УЛА</vendor>
@@ -92517,7 +93051,7 @@
 <vendorCode>9786175444665</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/2-klas-1/nush-zoshyt-repetytor-ula-zoshyt-repetytor-iz-matematyky-tablytsia-mnozhennia-2-3-klasy-silich/</url>
 <currencyId>UAH</currencyId>
-<categoryId>10</categoryId>
+<categoryId>9</categoryId>
 <price>34</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/31580/nush_zoshit_repetitor_ula_zoshit_repetitor_iz_matematiki_tablitsya_mnozhennya_2_3_klasi_silich.jpg</picture>
 <vendor>УЛА</vendor>
@@ -92541,7 +93075,7 @@
 <vendorCode>9786175444641</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/dodatkova-literatura-1-4-klas/nush-zoshyt-repetytor-ula-zoshyt-repetytor-iz-matematyky-dodavannia-i-vidnimannia-v-mezhakh-miliona-3-4-klas-silich/</url>
 <currencyId>UAH</currencyId>
-<categoryId>11</categoryId>
+<categoryId>10</categoryId>
 <price>34</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/31581/nush_zoshit_repetitor_ula_zoshit_repetitor_iz_matematiki_dodavannya_i_vidnimannya_v_mezhah_milyona_3_4_klas_silich.jpg</picture>
 <vendor>УЛА</vendor>
@@ -92565,7 +93099,7 @@
 <vendorCode>9786175444658</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/dodatkova-literatura-1-4-klas/nush-zoshyt-repetytor-ula-zoshyt-repetytor-iz-matematyky-pysmove-mnozhennia-i-dilennia-3-4-klasy-silich/</url>
 <currencyId>UAH</currencyId>
-<categoryId>11</categoryId>
+<categoryId>10</categoryId>
 <price>34</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/31582/nush_zoshit_repetitor_ula_zoshit_repetitor_iz_matematiki_pismove_mnozhennya_i_dilennya_3_4_klasi_silich.jpg</picture>
 <vendor>УЛА</vendor>
@@ -92589,7 +93123,7 @@
 <vendorCode>9786175444696</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/1-klas-1/nush-zoshyt-repetytor-ula-zoshyt-repetytor-z-ukrainskoi-movy-slovnykovi-ihry-y-holovolomky-1-2-klas-silich/</url>
 <currencyId>UAH</currencyId>
-<categoryId>9</categoryId>
+<categoryId>8</categoryId>
 <price>34</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/31583/nush_zoshit_repetitor_ula_zoshit_repetitor_z_ukra_nsko_movi_slovnikovi_igri_y_golovolomki_1_2_klas_silich.jpg</picture>
 <vendor>УЛА</vendor>
@@ -92613,7 +93147,7 @@
 <vendorCode>9786175444702</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/1-klas-1/nush-zoshyt-repetytor-ula-zoshyt-repetytor-z-ukrainskoi-movy-slovnykovi-slova-propysy-1-2-klas-silich/</url>
 <currencyId>UAH</currencyId>
-<categoryId>9</categoryId>
+<categoryId>8</categoryId>
 <price>34</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/31584/nush_zoshit_repetitor_ula_zoshit_repetitor_z_ukra_nsko_movi_slovnikovi_slova_propisi_1_2_klas_silich.jpg</picture>
 <vendor>УЛА</vendor>
@@ -92637,7 +93171,7 @@
 <vendorCode>9786175444672</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/dodatkova-literatura-1-4-klas/nush-zoshyt-repetytor-ula-zoshyt-repetytor-z-ukrainskoi-movy-hramatychni-ihry-ta-zavdannia-3-4-klas-silich/</url>
 <currencyId>UAH</currencyId>
-<categoryId>11</categoryId>
+<categoryId>10</categoryId>
 <price>34</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/31585/nush_zoshit_repetitor_ula_zoshit_repetitor_z_ukra_nsko_movi_gramatichni_igri_ta_zavdannya_3_4_klas_silich.jpg</picture>
 <vendor>УЛА</vendor>
@@ -92661,7 +93195,7 @@
 <vendorCode>9786175444689</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/dodatkova-literatura-1-4-klas/nush-zoshyt-repetytor-ula-zoshyt-repetytor-z-ukrainskoi-movy-pravyla-pravopysu-3-4-klas-silich/</url>
 <currencyId>UAH</currencyId>
-<categoryId>11</categoryId>
+<categoryId>10</categoryId>
 <price>34</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/31586/nush_zoshit_repetitor_ula_zoshit_repetitor_z_ukra_nsko_movi_pravila_pravopisu_3_4_klas_silich.jpg</picture>
 <vendor>УЛА</vendor>
@@ -93835,7 +94369,7 @@
 <vendorCode>1210149</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/dodatkova-literatura-1-4-klas/komplekt-velykyi-trenazher-ula-ukrainska-mova-2-4-klasy-orfohrafichni-zavdannia-leksyka-ta-vidminiuvannia-chastyny-movy/</url>
 <currencyId>UAH</currencyId>
-<categoryId>10</categoryId>
+<categoryId>9</categoryId>
 <price>240</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/31651/komplekt_velikiy_trenazher_ula_ukra_nska_mova_2_4_klasi_orfografichni_zavdannya_leksika_ta_vidminyuvannya_chastini_movi.jpg</picture>
 <vendor>УЛА</vendor>
@@ -93860,7 +94394,7 @@
 <vendorCode>1210150</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/dodatkova-literatura-1-4-klas/komplekt-velykyi-trenazher-ula-matematyka-1-4-klasy-zadachi-tablytsia-mnozhennia-i-dilennia-dodavannia-i-vidnimannia-bahatotsyfrovykh-chysel/</url>
 <currencyId>UAH</currencyId>
-<categoryId>9</categoryId>
+<categoryId>8</categoryId>
 <price>240</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/31652/komplekt_velikiy_trenazher_ula_matematika_1_4_klasi_zadachi_tablitsya_mnozhennya_i_dilennya_dodavannya_i_vidnimannya_bagatotsifrovih_chisel.jpg</picture>
 <vendor>УЛА</vendor>
@@ -93885,7 +94419,7 @@
 <vendorCode>9786175444641, 9786175444658</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/dodatkova-literatura-1-4-klas/komplekt-nush-zoshyt-repetytor-iz-matematyky-ula-dodavannia-i-vidnimannia-v-mezhakh-miliona-pysmove-mnozhennia-i-dilennia-3-4-klas/</url>
 <currencyId>UAH</currencyId>
-<categoryId>11</categoryId>
+<categoryId>10</categoryId>
 <price>68</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/31653/komplekt_nush_zoshit_repetitor_iz_matematiki_ula_dodavannya_i_vidnimannya_v_mezhah_milyona_pismove_mnozhennya_i_dilennya_3_4_klas.jpg</picture>
 <vendor>УЛА</vendor>
@@ -93909,7 +94443,7 @@
 <vendorCode>9786175444634, 9786175444665</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/dodatkova-literatura-1-4-klas/komplekt-nush-zoshyt-repetytor-iz-matematyky-ula-dodavannia-i-vidnimannia-v-mezhakh-100-1-2-klas-tablytsia-mnozhennia-2-3-klas/</url>
 <currencyId>UAH</currencyId>
-<categoryId>9</categoryId>
+<categoryId>8</categoryId>
 <price>68</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/31654/komplekt_nush_zoshit_repetitor_iz_matematiki_ula_dodavannya_i_vidnimannya_v_mezhah_100_1_2_klas_tablitsya_mnozhennya_2_3_klas.jpg</picture>
 <vendor>УЛА</vendor>
@@ -93933,7 +94467,7 @@
 <vendorCode>9786175444689, 9786175444672</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/dodatkova-literatura-1-4-klas/komplekt-nush-zoshyt-repetytor-z-ukrainskoi-movy-ula-pravyla-pravopysu-hramatychni-ihry-ta-zavdannia-3-4-klas/</url>
 <currencyId>UAH</currencyId>
-<categoryId>11</categoryId>
+<categoryId>10</categoryId>
 <price>68</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/31655/komplekt_nush_zoshit_repetitor_z_ukra_nsko_movi_ula_pravila_pravopisu_gramatichni_igri_ta_zavdannya_3_4_klas.jpg</picture>
 <vendor>УЛА</vendor>
@@ -93957,7 +94491,7 @@
 <vendorCode>9786175444702, 9786175444696</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/dodatkova-literatura-1-4-klas/komplekt-nush-zoshyt-repetytor-z-ukrainskoi-movy-ula-slovnykovi-slova-propysy-slovnykovi-ihry-y-holovolomky-1-2-klas/</url>
 <currencyId>UAH</currencyId>
-<categoryId>9</categoryId>
+<categoryId>8</categoryId>
 <price>68</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/31656/komplekt_nush_zoshit_repetitor_z_ukra_nsko_movi_ula_slovnikovi_slova_propisi_slovnikovi_igri_y_golovolomki_1_2_klas.jpg</picture>
 <vendor>УЛА</vendor>
@@ -94274,7 +94808,7 @@
 <vendorCode>9786170042217, 9786170042996</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/richnyi-kurs-zavdan-z-navchannia-dytyny/pidhotovka-do-shkoly/komplekt-rik-do-shkoly-5-6-rokiv-hotuiemos-do-shkoly-pidhotovka-do-pysma-osnovy-hramoty-matematyka-pryroda-vchusia-chytaty/</url>
 <currencyId>UAH</currencyId>
-<categoryId>110</categoryId>
+<categoryId>95</categoryId>
 <price>320</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/31677/komplekt_rik_do_shkoli_5_6_rokiv_gotu_mos_do_shkoli_pidgotovka_do_pisma_osnovi_gramoti_matematika_priroda_vchusya_chitati.jpg</picture>
 <vendor>Основа</vendor>
@@ -100964,7 +101498,30 @@
 <param name="Видавництво">Основа</param></offer>
 
 
-
+<offer id="32066" available="true" in_stock="true" selling_type="r" >
+<name>Зимові оповідки 3+ Основа Дитяча художня література (Анна Пашкевич)</name>
+<vendorCode>9786170043986</vendorCode>
+<url>https://knigovan.com/novorichni-sviata/zymovi-opovidky-3-osnova-dytiacha-khudozhnia-literatura-anna-pashkevych/</url>
+<currencyId>UAH</currencyId>
+<categoryId>139</categoryId>
+<price>390</price>
+<picture>https://knigovan.com/image/catalog/unixml/54/32066/zimovi_opovidki_3_osnova_dityacha_hudozhnya_literatura_anna_pashkevich.jpg</picture>
+<vendor>Основа</vendor>
+<description>
+<![CDATA[Зимові оповідки. Анна Пашкевич. Серія: Дитяча художня література  У зимовому лісі діється магія! Дружня компанія лісових тварин разом вирушає на пошуки їжі, улаштовує ігри на снігу, робить добрі справи. Цікаві пригоди допомагають тваринам дізнатися, наскільки важливі співпраця та взаємна турбота. А ще вони готуються до майбутніх різдвяних й новорічних свят. Спільними зусиллями лісові мешканці знаходять найкрасивішу ялинку, прикрашають ліс, щоб оточити себе чарівною святковою атмосферою. Книжка сповнена гумору, доброти та важливих уроків для маленьких читачів про взаємодопомогу, взаємопідтримку та справжню дружбу.]]></description>
+<quantity_in_stock>2</quantity_in_stock>
+<param name="Автор">Анна Пашкевич</param>
+<param name="Мова">українська</param>
+<param name="Вік">3+</param>
+<param name="Тип">книга</param>
+<param name="Серія">Дитяча художня література</param>
+<param name="Кількість сторінок">80</param>
+<param name="Рік видання">2025</param>
+<param name="Тип паперу">офсет, кольорова</param>
+<param name="Тип обкладинки">тверда</param>
+<param name="ISBN">9786170043986</param>
+<param name="Формат, розмір">А-5</param>
+<param name="Видавництво">Основа</param></offer>
 <offer id="32067" available="true" in_stock="true" selling_type="r" >
 <name>Мімі Цукроперлинка і чарівна пекарня: чарівний вибух тістечок. 7+ Основа Дитяча художня література (Сандра Грімм)</name>
 <vendorCode>9786170044037</vendorCode>
@@ -104190,16 +104747,170 @@
 <param name="Тип обкладинки">тверда</param>
 <param name="ISBN">9786170043962</param>
 <param name="Видавництво">Основа</param></offer>
+<offer id="32249" available="true" in_stock="true" selling_type="r" >
+<name>Перші кроки Прогулянка Ранок Юлія Каспарова</name>
+<vendorCode>9786170963161</vendorCode>
+<url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/knyzhky-dlia-maliukiv/pershi-kroky-prohulianka-ranok-yuliia-kasparova/</url>
+<currencyId>UAH</currencyId>
+<categoryId>138</categoryId>
+<price>180</price>
+<picture>https://knigovan.com/image/catalog/unixml/54/32249/pershi_kroki_progulyanka_ranok_yuliya_kasparova.jpg</picture>
+<vendor>Ранок</vendor>
+<description>
+<![CDATA[Прогулянка. Перші кроки Картонки серії мають цікавий незвичайний формат: з обкладинки на вас «дивляться» всі герої, які визирають зі сторінок. Добрі вірші, яскраві ілюстрації, оригінальний формат обов’язково захоплять вашого малюка. Нехай дитина пізнає світ із «Першими кроками»!    Видання призначене для дітей молодшого дошкільного віку.]]></description>
+<quantity_in_stock>1</quantity_in_stock>
+<param name="Автор">Юлія Каспарова</param>
+<param name="Мова">українська</param>
+<param name="Вік">2-4 роки</param>
+<param name="Тип">Книжка</param>
+<param name="Серія">Перші кроки</param>
+<param name="Кількість сторінок">26</param>
+<param name="Тип паперу">картон, кольорова</param>
+<param name="Тип обкладинки">тверда, на спіралі</param>
+<param name="ISBN">9786170963161</param>
+<param name="Формат, розмір">135х210 мм</param>
+<param name="Видавництво">Ранок</param></offer>
+<offer id="32250" available="true" in_stock="true" selling_type="r" >
+<name>Перші кроки Машинки Ранок Володимир Верховень</name>
+<vendorCode>9786170963161</vendorCode>
+<url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/knyzhky-dlia-maliukiv/pershi-kroky-mashynky-ranok-volodymyr-verkhoven/</url>
+<currencyId>UAH</currencyId>
+<categoryId>138</categoryId>
+<price>180</price>
+<picture>https://knigovan.com/image/catalog/unixml/54/32250/pershi_kroki_mashinki_ranok_volodimir_verhoven.jpg</picture>
+<vendor>Ранок</vendor>
+<description>
+<![CDATA[Машинки. Перші кроки Лише погляньте, який незвичайний формат у цієї книжки: завдяки фігурно обрізаним сторінкам автівки ніби визирають одна з-за одної. На додачу у книжці є ритмічні й добрі вірші Володимира Верховеня, милі малюнки Наталії Бендус-Петровської. Малюк неодмінно буде в захваті! Книжка «Машинки» подарує чудовий настрій вам і дитині. Зберіть усю колекцію «Перших кроків»!:    чудова книжка для розвитку малюка; оригінальний формат з фігурно обрізаними сторінками; чудовий настрій завдяки добрим віршам.]]></description>
+<quantity_in_stock>1</quantity_in_stock>
+<param name="Автор">Володимир Верховень</param>
+<param name="Мова">українська</param>
+<param name="Вік">2-4 роки</param>
+<param name="Тип">Книжка</param>
+<param name="Серія">Перші кроки</param>
+<param name="Кількість сторінок">26</param>
+<param name="Тип паперу">картон, кольорова</param>
+<param name="Тип обкладинки">тверда, на спіралі</param>
+<param name="ISBN">9786170992710</param>
+<param name="Формат, розмір">135х210 мм</param>
+<param name="Видавництво">Ранок</param></offer>
+<offer id="32251" available="true" in_stock="true" selling_type="r" >
+<name>Перші кроки Кольори Ранок Юлія Каспарова</name>
+<vendorCode>9789667462406</vendorCode>
+<url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/knyzhky-dlia-maliukiv/pershi-kroky-kolory-ranok-yuliia-kasparova/</url>
+<currencyId>UAH</currencyId>
+<categoryId>138</categoryId>
+<price>180</price>
+<picture>https://knigovan.com/image/catalog/unixml/54/32251/pershi_kroki_kolori_ranok_yuliya_kasparova.jpg</picture>
+<vendor>Ранок</vendor>
+<description>
+<![CDATA[Кольори. Перші кроки Картонки серії мають цікавий незвичайний формат: з обкладинки на вас «дивляться» всі герої, які визирають зі сторінок. Добрі вірші, яскраві ілюстрації, оригінальний формат обов’язково захоплять вашого малюка. Нехай дитина пізнає світ із «Першими кроками»!    Видання призначене для дітей молодшого дошкільного віку.]]></description>
+<quantity_in_stock>1</quantity_in_stock>
+<param name="Автор">Юлія Каспарова</param>
+<param name="Мова">українська</param>
+<param name="Вік">молодший дошкільний</param>
+<param name="Тип">Книжка</param>
+<param name="Серія">Перші кроки</param>
+<param name="Кількість сторінок">26</param>
+<param name="Тип паперу">картон, кольорова</param>
+<param name="Тип обкладинки">тверда, на спіралі</param>
+<param name="ISBN">9789667462406</param>
+<param name="Формат, розмір">135х210 мм</param>
+<param name="Видавництво">Ранок</param></offer>
 
 
+<offer id="32254" available="true" in_stock="true" selling_type="r" >
+<name>Перші кроки Різдво Ранок Ольга Муренець</name>
+<vendorCode>9786170984159</vendorCode>
+<url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/pershi-kroky-rizdvo-ranok-olha-murenets/</url>
+<currencyId>UAH</currencyId>
+<categoryId>138</categoryId>
+<price>180</price>
+<picture>https://knigovan.com/image/catalog/unixml/54/32254/pershi_kroki_rizdvo_ranok_olga_murenets.jpg</picture>
+<vendor>Ранок</vendor>
+<description>
+<![CDATA[Різдво. Перші кроки Ця книжка має незвичайний формат: завдяки фігурно обрізаним сторінкам святкові герої та предмети ніби визирають один з-за одного. Добрі вірші, яскраві ілюстрації, оригінальний формат обов’язково захоплять вашого малюка. Книжка «Різдво» подарує святковий настрій, а віршики з неї можна вивчити й потім розповісти Миколаю! Нехай дитина пізнає світ із «Першими кроками»!]]></description>
+<quantity_in_stock>1</quantity_in_stock>
+<param name="Автор">Ольга Муренець</param>
+<param name="Мова">українська</param>
+<param name="Вік">молодший дошкільний</param>
+<param name="Тип">Книжка</param>
+<param name="Серія">Перші кроки</param>
+<param name="Кількість сторінок">26</param>
+<param name="Тип паперу">картон, кольорова</param>
+<param name="Тип обкладинки">тверда, на спіралі</param>
+<param name="ISBN">9786170984159</param>
+<param name="Формат, розмір">135х210 мм</param>
+<param name="Видавництво">Ранок</param></offer>
+<offer id="32255" available="true" in_stock="true" selling_type="r" >
+<name>Перші кроки На фермі Ранок Юлія Каспарова</name>
+<vendorCode>9789667462444</vendorCode>
+<url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/knyzhky-dlia-maliukiv/pershi-kroky-na-fermi-ranok-yuliia-kasparova/</url>
+<currencyId>UAH</currencyId>
+<categoryId>138</categoryId>
+<price>180</price>
+<picture>https://knigovan.com/image/catalog/unixml/54/32255/pershi_kroki_na_fermi_ranok_yuliya_kasparova.jpg</picture>
+<vendor>Ранок</vendor>
+<description>
+<![CDATA[На фермі. Перші кроки Картонки серії мають цікавий незвичайний формат: з обкладинки на вас «дивляться» всі герої, які визирають зі сторінок. Добрі вірші, яскраві ілюстрації, оригінальний формат обов’язково захоплять вашого малюка. Нехай дитина пізнає світ із «Першими кроками»!    Видання призначене для дітей молодшого дошкільного віку.]]></description>
+<quantity_in_stock>1</quantity_in_stock>
+<param name="Автор">Юлія Каспарова</param>
+<param name="Мова">українська</param>
+<param name="Вік">молодший дошкільний</param>
+<param name="Тип">Книжка</param>
+<param name="Серія">Перші кроки</param>
+<param name="Кількість сторінок">26</param>
+<param name="Тип паперу">картон, кольорова</param>
+<param name="Тип обкладинки">тверда, на спіралі</param>
+<param name="ISBN">9789667462444</param>
+<param name="Формат, розмір">135х210 мм</param>
+<param name="Видавництво">Ранок</param></offer>
 
-
-
-
-
-
-
-
+<offer id="32257" available="true" in_stock="true" selling_type="r" >
+<name>Перші кроки Абетка Ранок Юлія Каспарова</name>
+<vendorCode>9789667462383</vendorCode>
+<url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/knyzhky-dlia-maliukiv/pershi-kroky-abetka-ranok-yuliia-kasparova/</url>
+<currencyId>UAH</currencyId>
+<categoryId>138</categoryId>
+<price>180</price>
+<picture>https://knigovan.com/image/catalog/unixml/54/32257/pershi_kroki_abetka_ranok_yuliya_kasparova.jpg</picture>
+<vendor>Ранок</vendor>
+<description>
+<![CDATA[Абетка. Перші кроки Картонки серії мають цікавий незвичайний формат: з обкладинки на вас «дивляться» всі герої, які визирають зі сторінок. Добрі вірші, яскраві ілюстрації, оригінальний формат обов’язково захоплять вашого малюка. Нехай дитина пізнає світ із «Першими кроками»!    Видання призначене для дітей молодшого дошкільного віку.]]></description>
+<quantity_in_stock>1</quantity_in_stock>
+<param name="Автор">Юлія Каспарова</param>
+<param name="Мова">українська</param>
+<param name="Вік">молодший дошкільний</param>
+<param name="Тип">Книжка</param>
+<param name="Серія">Перші кроки</param>
+<param name="Кількість сторінок">26</param>
+<param name="Тип паперу">картон, кольорова</param>
+<param name="Тип обкладинки">тверда, на спіралі</param>
+<param name="ISBN">9789667462383</param>
+<param name="Формат, розмір">135х210 мм</param>
+<param name="Видавництво">Ранок</param></offer>
+<offer id="32258" available="true" in_stock="true" selling_type="r" >
+<name>Перші кроки У зоопарку Ранок Юлія Каспарова</name>
+<vendorCode>9786170963147</vendorCode>
+<url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/knyzhky-dlia-maliukiv/pershi-kroky-u-zooparku-ranok-yuliia-kasparova/</url>
+<currencyId>UAH</currencyId>
+<categoryId>138</categoryId>
+<price>180</price>
+<picture>https://knigovan.com/image/catalog/unixml/54/32258/pershi_kroki_u_zooparku_ranok_yuliya_kasparova.jpg</picture>
+<vendor>Ранок</vendor>
+<description>
+<![CDATA[У зоопарку. Перші кроки Картонки серії мають цікавий незвичайний формат: з обкладинки на вас «дивляться» всі герої, які визирають зі сторінок. Добрі вірші, яскраві ілюстрації, оригінальний формат обов’язково захоплять вашого малюка. Нехай дитина пізнає світ із «Першими кроками»!    Видання призначене для дітей молодшого дошкільного віку.]]></description>
+<quantity_in_stock>1</quantity_in_stock>
+<param name="Автор">Юлія Каспарова</param>
+<param name="Мова">українська</param>
+<param name="Вік">молодший дошкільний</param>
+<param name="Тип">Книжка</param>
+<param name="Серія">Перші кроки</param>
+<param name="Кількість сторінок">26</param>
+<param name="Тип паперу">картон, кольорова</param>
+<param name="Тип обкладинки">тверда, на спіралі</param>
+<param name="ISBN">9786170963147</param>
+<param name="Формат, розмір">135х210 мм</param>
+<param name="Видавництво">Ранок</param></offer>
 
 
 
@@ -105273,12 +105984,127 @@
 
 
 
+<offer id="32351" available="true" in_stock="true" selling_type="r" >
+<name>Все про цуценятко Ранок Серія: Все про всіх (Ірина Сонечко)</name>
+<vendorCode>9789667508517</vendorCode>
+<url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/knyzhky-dlia-maliukiv/vse-pro-tsutseniatko-ranok-seriia-vse-pro-vsikh-iryna-sonechko/</url>
+<currencyId>UAH</currencyId>
+<categoryId>138</categoryId>
+<price>80</price>
+<picture>https://knigovan.com/image/catalog/unixml/54/32351/vse_pro_tsutsenyatko_ranok_seriya_vse_pro_vsih_irina_sonechko.jpg</picture>
+<vendor>Ранок</vendor>
+<description>
+<![CDATA[Все про цуценятко. Серія: Все про всіх Книжки серії «Все про всіх» розкажуть малюку все про гарненьких малих тваринок. Дитина дізнається, з ким вони дружать, що їдять, де живуть і чим полюбляють займатися. Кумедна форма книжки, добрі вірші та яскраві малюнки дозволять дитині дізнаватися нове легко й весело.    Звантажте аудіобонус за QR-кодом на зворотному боку обкладинці та слухайте 10 кумедних віршиків Ірини Сонечко про цуценятко.]]></description>
+<quantity_in_stock>1</quantity_in_stock>
+<param name="Автор">Ірина Сонечко</param>
+<param name="Мова">українська</param>
+<param name="Вік">1-3 роки</param>
+<param name="Тип">Книжка</param>
+<param name="Серія">Все про всіх</param>
+<param name="Кількість сторінок">10</param>
+<param name="Рік видання">2022</param>
+<param name="Тип паперу">кольорова</param>
+<param name="Тип обкладинки">тверда</param>
+<param name="ISBN">9789667508517</param>
+<param name="Формат, розмір">160х160 мм</param>
+<param name="Видавництво">Ранок</param></offer>
+<offer id="32352" available="true" in_stock="true" selling_type="r" >
+<name>Все про ведмежатко Ранок Серія: Все про всіх (Ірина Сонечко)</name>
+<vendorCode>9789667508494</vendorCode>
+<url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/knyzhky-dlia-maliukiv/vse-pro-vedmezhatko-ranok-seriia-vse-pro-vsikh-iryna-sonechko/</url>
+<currencyId>UAH</currencyId>
+<categoryId>138</categoryId>
+<price>80</price>
+<picture>https://knigovan.com/image/catalog/unixml/54/32352/vse_pro_vedmezhatko_ranok_seriya_vse_pro_vsih_irina_sonechko.jpg</picture>
+<vendor>Ранок</vendor>
+<description>
+<![CDATA[Все про ведмежатко. Серія: Все про всіх Книжки серії «Все про всіх» розкажуть малюку все про гарненьких малих тваринок. Дитина дізнається, з ким вони дружать, що їдять, де живуть і чим полюбляють займатися. Кумедна форма книжки, добрі вірші та яскраві малюнки дозволять дитині дізнаватися нове легко й весело. Звантажуйте аудіобонус за QR-кодом на зворотному боку обкладинці та слухайте 10 кумедних віршиків Ірини Сонечко про ведмежатко.]]></description>
+<quantity_in_stock>1</quantity_in_stock>
+<param name="Автор">Ірина Сонечко</param>
+<param name="Мова">українська</param>
+<param name="Вік">1-3 роки</param>
+<param name="Тип">Книжка</param>
+<param name="Серія">Все про всіх</param>
+<param name="Кількість сторінок">10</param>
+<param name="Рік видання">2022</param>
+<param name="Тип паперу">кольорова</param>
+<param name="Тип обкладинки">тверда</param>
+<param name="ISBN">9789667508494</param>
+<param name="Формат, розмір">160х160 мм</param>
+<param name="Видавництво">Ранок</param></offer>
+<offer id="32353" available="true" in_stock="true" selling_type="r" >
+<name>Все про кошенятко Ранок Серія: Все про всіх (Ірина Сонечко)</name>
+<vendorCode>9789667508500</vendorCode>
+<url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/knyzhky-dlia-maliukiv/vse-pro-kosheniatko-ranok-seriia-vse-pro-vsikh-iryna-sonechko/</url>
+<currencyId>UAH</currencyId>
+<categoryId>138</categoryId>
+<price>80</price>
+<picture>https://knigovan.com/image/catalog/unixml/54/32353/vse_pro_koshenyatko_ranok_seriya_vse_pro_vsih_irina_sonechko.jpg</picture>
+<vendor>Ранок</vendor>
+<description>
+<![CDATA[Все про кошенятко. Серія: Все про всіх Книжки серії «Все про всіх» розкажуть малюку все про гарненьких малих тваринок. Дитина дізнається, з ким вони дружать, що їдять, де живуть і чим полюбляють займатися. Кумедна форма книжки, добрі вірші та яскраві малюнки дозволять дитині дізнаватися нове легко й весело. Звантажуйте аудіобонус за QR-кодом на зворотному боку обкладинці та слухайте 10 кумедних віршиків Ірини Сонечко про кошенятко.]]></description>
+<quantity_in_stock>1</quantity_in_stock>
+<param name="Автор">Ірина Сонечко</param>
+<param name="Мова">українська</param>
+<param name="Вік">1-3 роки</param>
+<param name="Тип">Книжка</param>
+<param name="Серія">Все про всіх</param>
+<param name="Кількість сторінок">10</param>
+<param name="Рік видання">2022</param>
+<param name="Тип паперу">кольорова</param>
+<param name="Тип обкладинки">тверда</param>
+<param name="ISBN">9789667508500</param>
+<param name="Формат, розмір">160х160 мм</param>
+<param name="Видавництво">Ранок</param></offer>
 
-
-
-
-
-
+<offer id="32355" available="true" in_stock="true" selling_type="r" >
+<name>Все про каченятко Ранок Серія: Все про всіх (Ірина Сонечко)</name>
+<vendorCode>9789667508531</vendorCode>
+<url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/knyzhky-dlia-maliukiv/vse-pro-kacheniatko-ranok-seriia-vse-pro-vsikh-iryna-sonechko/</url>
+<currencyId>UAH</currencyId>
+<categoryId>138</categoryId>
+<price>80</price>
+<picture>https://knigovan.com/image/catalog/unixml/54/32355/vse_pro_kachenyatko_ranok_seriya_vse_pro_vsih_irina_sonechko.jpg</picture>
+<vendor>Ранок</vendor>
+<description>
+<![CDATA[Все про каченятко. Серія: Все про всіх Книжки серії «Все про всіх» розкажуть малюку все про гарненьких малих тваринок. Дитина дізнається, з ким вони дружать, що їдять, де живуть і чим полюбляють займатися. Кумедна форма книжки, добрі вірші та яскраві малюнки дозволять дитині дізнаватися нове легко й весело. Звантажуйте аудіобонус за QR-кодом на зворотному боку обкладинці та слухайте 10 кумедних віршиків Ірини Сонечко про каченятко.]]></description>
+<quantity_in_stock>1</quantity_in_stock>
+<param name="Автор">Ірина Сонечко</param>
+<param name="Мова">українська</param>
+<param name="Вік">1-3 роки</param>
+<param name="Тип">Книжка</param>
+<param name="Серія">Все про всіх</param>
+<param name="Кількість сторінок">10</param>
+<param name="Рік видання">2022</param>
+<param name="Тип паперу">кольорова</param>
+<param name="Тип обкладинки">тверда</param>
+<param name="ISBN">9789667508531</param>
+<param name="Формат, розмір">160х160 мм</param>
+<param name="Видавництво">Ранок</param></offer>
+<offer id="32356" available="true" in_stock="true" selling_type="r" >
+<name>Все про телятко Ранок Серія: Все про всіх (Ірина Сонечко)</name>
+<vendorCode>9789667508524</vendorCode>
+<url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/knyzhky-dlia-maliukiv/vse-pro-teliatko-ranok-seriia-vse-pro-vsikh-iryna-sonechko/</url>
+<currencyId>UAH</currencyId>
+<categoryId>138</categoryId>
+<price>80</price>
+<picture>https://knigovan.com/image/catalog/unixml/54/32356/vse_pro_telyatko_ranok_seriya_vse_pro_vsih_irina_sonechko.jpg</picture>
+<vendor>Ранок</vendor>
+<description>
+<![CDATA[Все про телятко. Серія: Все про всіх Книжки серії «Все про всіх» розкажуть малюку все про гарненьких малих тваринок. Дитина дізнається, з ким вони дружать, що їдять, де живуть і чим полюбляють займатися. Кумедна форма книжки, добрі вірші та яскраві малюнки дозволять дитині дізнаватися нове легко й весело. Звантажуйте аудіобонус за QR-кодом на зворотному боку обкладинці та слухайте 10 кумедних віршиків Ірини Сонечко про телятко.]]></description>
+<quantity_in_stock>1</quantity_in_stock>
+<param name="Автор">Ірина Сонечко</param>
+<param name="Мова">українська</param>
+<param name="Вік">1-3 роки</param>
+<param name="Тип">Книжка</param>
+<param name="Серія">Все про всіх</param>
+<param name="Кількість сторінок">10</param>
+<param name="Рік видання">2022</param>
+<param name="Тип паперу">кольорова</param>
+<param name="Тип обкладинки">тверда</param>
+<param name="ISBN">9789667508524</param>
+<param name="Формат, розмір">160х160 мм</param>
+<param name="Видавництво">Ранок</param></offer>
 <offer id="32357" available="true" in_stock="true" selling_type="r" >
 <name>НУШ КОМПЛЕКТ Робочий зошит Основа Математика 3 клас у 2-х частинах до підручника Богдановича та ін. (2025 рік)</name>
 <vendorCode>9786170044150, 9786170044297</vendorCode>
@@ -105305,10 +106131,79 @@
 <param name="Формат, розмір">165х210 мм</param>
 <param name="Видавництво">Основа</param></offer>
 
+<offer id="32360" available="true" in_stock="true" selling_type="r" >
+<name>Диво-машини. Рухомі картинки Ранок Ірина Сонечко</name>
+<vendorCode>9789667495534</vendorCode>
+<url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/knyzhky-dlia-maliukiv/dyvo-mashyny-rukhomi-kartynky-ranok-iryna-sonechko/</url>
+<currencyId>UAH</currencyId>
+<categoryId>138</categoryId>
+<price>400</price>
+<picture>https://knigovan.com/image/catalog/unixml/54/32360/divo_mashini_ruhomi_kartinki_ranok_irina_sonechko.jpg</picture>
+<vendor>Ранок</vendor>
+<description>
+<![CDATA[Диво-машини. Рухомі картинки Ця яскрава книжка великого формату – чудовий подарунок малюкові. Адже в ній є незвичайні рухомі картинки. Машини на них оживають! Бульдозер розрівнює майданчик, самоскид розвантажує пісок, а підйомний кран підіймає вантажі. Дитинко, побудуй дім разом із машинами! Тобі сподобається!]]></description>
+<quantity_in_stock>1</quantity_in_stock>
+<param name="Автор">Ірина Сонечко</param>
+<param name="Мова">українська</param>
+<param name="Вік">3-4 роки</param>
+<param name="Тип">Книжка</param>
+<param name="Серія">Рухомі картинки</param>
+<param name="Кількість сторінок">10</param>
+<param name="Рік видання">2021</param>
+<param name="Тип паперу">кольорова</param>
+<param name="Тип обкладинки">тверда</param>
+<param name="ISBN">9789667495534</param>
+<param name="Формат, розмір">240х215 мм</param>
+<param name="Видавництво">Ранок</param></offer>
 
-
-
-
+<offer id="32362" available="true" in_stock="true" selling_type="r" >
+<name>Диво-джунглі. Рухомі картинки Ранок Ірина Сонечко</name>
+<vendorCode>9789667495497</vendorCode>
+<url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/knyzhky-dlia-maliukiv/dyvo-dzhunhli-rukhomi-kartynky-ranok-iryna-sonechko/</url>
+<currencyId>UAH</currencyId>
+<categoryId>138</categoryId>
+<price>400</price>
+<picture>https://knigovan.com/image/catalog/unixml/54/32362/divo_dzhungli_ruhomi_kartinki_ranok_irina_sonechko.jpg</picture>
+<vendor>Ранок</vendor>
+<description>
+<![CDATA[Диво-джунглі Рухомі картинки Ця яскрава книжка великого формату – чудовий подарунок малюкові. Адже в ній є 5 незвичайних 3D картинок. Тварини на них оживають! Лінивець гойдається на гілці, бегемот розкриває свою пащу, а гордий гриф шугає в небі, махаючи крилами. Пограйся з ними! Тобі сподобається!]]></description>
+<quantity_in_stock>1</quantity_in_stock>
+<param name="Автор">Ірина Сонечко</param>
+<param name="Мова">українська</param>
+<param name="Вік">3-4 роки</param>
+<param name="Тип">Книжка</param>
+<param name="Серія">Рухомі картинки</param>
+<param name="Кількість сторінок">10</param>
+<param name="Рік видання">2021</param>
+<param name="Тип паперу">кольорова</param>
+<param name="Тип обкладинки">тверда</param>
+<param name="ISBN">9789667495497</param>
+<param name="Формат, розмір">240х215 мм</param>
+<param name="Видавництво">Ранок</param></offer>
+<offer id="32363" available="true" in_stock="true" selling_type="r" >
+<name>Диво-страусеня. Рухомі картинки Ранок Ірина Сонечко</name>
+<vendorCode>9789667495473</vendorCode>
+<url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/dyvo-dzhunhli-rukhomi-kartynky-ranok-iryna-sonechko-1/</url>
+<currencyId>UAH</currencyId>
+<categoryId>138</categoryId>
+<price>400</price>
+<picture>https://knigovan.com/image/catalog/unixml/54/32363/divo_dzhungli_ruhomi_kartinki_ranok_irina_sonechko.jpg</picture>
+<vendor>Ранок</vendor>
+<description>
+<![CDATA[Диво-страусеня. Рухомі картинки Ця яскрава книжка великого формату – чудовий подарунок малюкові. Адже в ній є незвичайні рухомі картинки. Страусенятко на них оживає! Воно вилуплюється з яйця, махає крильцями і швидко тікає від лютої левиці. Дитинко, пограй зі страусенятком! Тобі сподобається!]]></description>
+<quantity_in_stock>1</quantity_in_stock>
+<param name="Автор">Ірина Сонечко</param>
+<param name="Мова">українська</param>
+<param name="Вік">3-4 роки</param>
+<param name="Тип">Книжка</param>
+<param name="Серія">Рухомі картинки</param>
+<param name="Кількість сторінок">10</param>
+<param name="Рік видання">2021</param>
+<param name="Тип паперу">кольорова</param>
+<param name="Тип обкладинки">тверда</param>
+<param name="ISBN">9789667495473</param>
+<param name="Формат, розмір">240х215 мм</param>
+<param name="Видавництво">Ранок</param></offer>
 
 <offer id="32365" available="true" in_stock="true" selling_type="r" >
 <name>Етноказки Різдвяне світло Пiдручники i посiбники Олена Ходюк</name>
@@ -107361,7 +108256,7 @@
 <offer id="32457" available="true" in_stock="true" selling_type="r" >
 <name>Велика книга нейроігор. 4-6 років. Основа Серія: Корисні навички (Олена Одінцова, Юлія Бардакова)</name>
 <vendorCode>9786170044167</vendorCode>
-<url>https://knigovan.com/dozvillia-ihry/pazly-ihry-navchalni-kartky/velyka-knyha-neiroihor-4-6-rokiv-osnova-seriia-korysni-navychky-olena-odintsova-yuliia-bardakova/</url>
+<url>https://knigovan.com/dozvillia-ihry/velyka-knyha-neiroihor-4-6-rokiv-osnova-seriia-korysni-navychky-olena-odintsova-yuliia-bardakova/</url>
 <currencyId>UAH</currencyId>
 <categoryId>132</categoryId>
 <price>350</price>
@@ -107369,7 +108264,7 @@
 <vendor>Основа</vendor>
 <description>
 <![CDATA[Велика книга нейроігор. 4-6 років. Серія: Корисні навички 40 + нейроігор для дітей віком 4–6 років! Виконання ігрових завдань за підказками та інструкціями героїв — розумних нейрончиків Юджина й Олівії — сприятиме розвитку нових нейрозв’язків, взаємодії півкуль мозку, а отже, інтелекту дитини, поліпшенню довільної уваги, розвитку мовлення, удосконаленню дрібної моторики тощо.  Видання містить три типи нейроігор:     пальчикові класики, бродилки, ігри на встановлення відповідності, нейродоріжки; ігри, спрямовані на розвиток активної уваги як необхідної умови успішного розв’язання будь-якого завдання; ігри з дворучного малювання: пальчиками, олівцями, фарбами, ватяними паличками.    Нейроігри — це веселий і цікавий спосіб інтелектуального розвитку дитини та її підготовки до навчання в школі. Тож грайте, зростайте, розвивайтеся і навчайтеся залюбки!]]></description>
-<quantity_in_stock>3</quantity_in_stock>
+<quantity_in_stock>1</quantity_in_stock>
 <param name="Автор">Олена Одінцова, Юлія Бардакова</param>
 <param name="Мова">українська</param>
 <param name="Вік">4-6 рокiв</param>
@@ -111366,7 +112261,7 @@
 <vendorCode>9786175444115, 9786175444375</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/litni-zoshyty/1-klas-4/nush-komplekt-zoshytiv-ya-ydu-v-2-klas-litnii-trenazher-ula-ukrainska-mova-matematyka/</url>
 <currencyId>UAH</currencyId>
-<categoryId>23</categoryId>
+<categoryId>8</categoryId>
 <price>88</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/32663/nush_komplekt_zoshitiv_ya_ydu_v_2_klas_litniy_trenazher_ula_ukra_nska_mova_matematika.jpg</picture>
 <vendor>УЛА</vendor>
@@ -111391,7 +112286,7 @@
 <vendorCode>9786175444122, 9786175444382</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/litni-zoshyty/2-klas-4/nush-komplekt-zoshytiv-ya-ydu-v-3-klas-litnii-trenazher-ula-ukrainska-mova-matematyka/</url>
 <currencyId>UAH</currencyId>
-<categoryId>24</categoryId>
+<categoryId>9</categoryId>
 <price>88</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/32664/nush_komplekt_zoshitiv_ya_ydu_v_3_klas_litniy_trenazher_ula_ukra_nska_mova_matematika.jpg</picture>
 <vendor>УЛА</vendor>
@@ -111416,7 +112311,7 @@
 <vendorCode>9786175444139, 9786175444399</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/litni-zoshyty/3-klas-4/nush-komplekt-zoshytiv-ya-ydu-v-4-klas-litnii-trenazher-ula-ukrainska-mova-matematyka/</url>
 <currencyId>UAH</currencyId>
-<categoryId>25</categoryId>
+<categoryId>10</categoryId>
 <price>88</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/32665/nush_komplekt_zoshitiv_ya_ydu_v_4_klas_litniy_trenazher_ula_ukra_nska_mova_matematika.jpg</picture>
 <vendor>УЛА</vendor>
@@ -111441,7 +112336,7 @@
 <vendorCode>9786175444146, 9786175444405</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/litni-zoshyty/4-klas-4/nush-komplekt-zoshytiv-ya-ydu-v-5-klas-litnii-trenazher-ula-ukrainska-mova-matematyka/</url>
 <currencyId>UAH</currencyId>
-<categoryId>26</categoryId>
+<categoryId>11</categoryId>
 <price>88</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/32666/nush_komplekt_zoshitiv_ya_ydu_v_5_klas_litniy_trenazher_ula_ukra_nska_mova_matematika.jpg</picture>
 <vendor>УЛА</vendor>
@@ -111601,7 +112496,7 @@
 <vendorCode>9789669394903</vendorCode>
 <url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/zbirka-kazok/vykhovannia-kazkoiu-leopardyk-iabeda/</url>
 <currencyId>UAH</currencyId>
-<categoryId>140</categoryId>
+<categoryId>138</categoryId>
 <price>69</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/32689/vihovannya_kazkoyu_leopardik_yabeda.jpg</picture>
 <vendor>Торсінг</vendor>
@@ -111919,7 +112814,7 @@
 <vendorCode>9786170044365</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/litni-zoshyty/1-klas-4/nush-litnii-zoshyt-osnova-nezvychaini-matematychni-pryhody-1-klas/</url>
 <currencyId>UAH</currencyId>
-<categoryId>23</categoryId>
+<categoryId>8</categoryId>
 <price>120</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/32811/nush_litniy_zoshit_osnova_nezvichayni_matematichni_prigodi_1_klas.jpg</picture>
 <vendor>Основа</vendor>
@@ -111943,7 +112838,7 @@
 <vendorCode>9786170044495</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/litni-zoshyty/2-klas-4/nush-litnii-zoshyt-osnova-nezvychaini-matematychni-pryhody-2-klas/</url>
 <currencyId>UAH</currencyId>
-<categoryId>24</categoryId>
+<categoryId>9</categoryId>
 <price>120</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/32812/nush_litniy_zoshit_osnova_nezvichayni_matematichni_prigodi_2_klas.jpg</picture>
 <vendor>Основа</vendor>
@@ -111967,7 +112862,7 @@
 <vendorCode>9786170038975</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/litni-zoshyty/3-klas-4/nush-litnii-zoshyt-osnova-nezvychaini-matematychni-pryhody-3-klas/</url>
 <currencyId>UAH</currencyId>
-<categoryId>25</categoryId>
+<categoryId>10</categoryId>
 <price>120</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/32813/nush_litniy_zoshit_osnova_nezvichayni_matematichni_prigodi_3_klas.jpg</picture>
 <vendor>Основа</vendor>
@@ -113946,7 +114841,7 @@
 <vendorCode>9786170037541</vendorCode>
 <url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/dlia-turbotlyvykh-batkiv/dlia-turbotlyvykh-batkiv-osnova-zrozumii-mene-sekrety-rozshyfrovuvannia-dytiachoi-povedinky-anna-hres/</url>
 <currencyId>UAH</currencyId>
-<categoryId>137</categoryId>
+<categoryId>143</categoryId>
 <price>250</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/32941/dlya_turbotlivih_batkiv_osnova_zrozumiy_mene_sekreti_rozshifrovuvannya_dityacho_povedinki_anna_gres.jpg</picture>
 <vendor>Основа</vendor>
@@ -113969,7 +114864,7 @@
 <vendorCode>9786170039408</vendorCode>
 <url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/dlia-turbotlyvykh-batkiv/dlia-turbotlyvykh-batkiv-osnova-ihry-na-shchoden-chym-rozvazhyty-dytynu-2-6-rokiv-l-v-turishcheva/</url>
 <currencyId>UAH</currencyId>
-<categoryId>137</categoryId>
+<categoryId>143</categoryId>
 <price>300</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/32942/dlya_turbotlivih_batkiv_osnova_igri_na_shchoden_chim_rozvazhiti_ditinu_2_6_rokiv_l_v_turishcheva.jpg</picture>
 <vendor>Основа</vendor>
@@ -115164,7 +116059,7 @@
 <vendorCode>9786170044549</vendorCode>
 <url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/dlia-turbotlyvykh-batkiv/dlia-turbotlyvykh-batkiv-osnova-zdorovia-mamy-i-maliuka-pershyi-rik-zhyttia-rik-nizhnosti-liubovi-y-turboty/</url>
 <currencyId>UAH</currencyId>
-<categoryId>137</categoryId>
+<categoryId>143</categoryId>
 <price>350</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/33039/dlya_turbotlivih_batkiv_osnova_zdorov_ya_mami_i_malyuka_pershiy_rik_zhittya_rik_nizhnosti_lyubovi_y_turboti.jpg</picture>
 <vendor>Основа</vendor>
@@ -117567,7 +118462,7 @@
 <vendorCode>9786176868316</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/1-klas-1/nush-vyvchaiemo-tablytsiu-mnozhennia-i-dilennia-tsikavo-vesna/</url>
 <currencyId>UAH</currencyId>
-<categoryId>9</categoryId>
+<categoryId>8</categoryId>
 <price>80</price>
 <picture>https://knigovan.com/image/catalog/products/33179/nush-shemi-tablits-vesna-matematika-pochatkova-shkola-1-4-klas-s-v-barishpol-1.jpg</picture>
 <vendor>Весна</vendor>
@@ -119339,7 +120234,7 @@
 <vendorCode>9789669467935, 9789669467942</vendorCode>
 <url>https://knigovan.com/serednia-ta-starsha-shkola-nush/atlasy-ta-konturni-karty/9-klas-2/nush-atlas-konturni-karty-istoriia-ukrainy-9-klas-kartohrafiia-2026-rik/</url>
 <currencyId>UAH</currencyId>
-<categoryId>59</categoryId>
+<categoryId>51</categoryId>
 <price>236</price>
 <picture>https://knigovan.com/image/catalog/products/33286/nush-atlas-konturn-karti-stor-ya-ukra-ni-8-klas-kartograf-ya-2025-r-k-1.jpg</picture>
 <vendor>Картографія</vendor>
@@ -119363,7 +120258,7 @@
 <vendorCode>9789669467959, 9789669467966</vendorCode>
 <url>https://knigovan.com/serednia-ta-starsha-shkola-nush/atlasy-ta-konturni-karty/9-klas-2/nush-atlas-konturni-karty-vsesvitnia-istoriia-novyi-chas-kinets-xviii-pochatok-xx-st-9-klas-kartohrafiia-2026-rik/</url>
 <currencyId>UAH</currencyId>
-<categoryId>59</categoryId>
+<categoryId>51</categoryId>
 <price>236</price>
 <picture>https://knigovan.com/image/catalog/products/33287/nush-atlas-konturn-karti-vsesv-tnya-stor-ya-noviy-chas-xv-xviii-st-8-klas-kartograf-ya-2025-r-k-1.jpg</picture>
 <vendor>Картографія</vendor>
@@ -119387,7 +120282,7 @@
 <vendorCode>9789669467973, 9789669467980</vendorCode>
 <url>https://knigovan.com/serednia-ta-starsha-shkola-nush/atlasy-ta-konturni-karty/9-klas-2/nush-atlas-konturni-karty-ukraina-i-svitove-hospodarstvo-9-klas-kartohrafiia-2026-rik/</url>
 <currencyId>UAH</currencyId>
-<categoryId>59</categoryId>
+<categoryId>51</categoryId>
 <price>305</price>
 <picture>https://knigovan.com/image/catalog/products/33288/nush-atlas-konturn-karti-ukra-na-u-sv-t-priroda-naselennya-8-klas-kartograf-ya-2025-r-k-1.jpg</picture>
 <vendor>Картографія</vendor>
@@ -121740,7 +122635,7 @@
 <vendorCode>9786175445952</vendorCode>
 <url>https://knigovan.com/novorichni-sviata/zymovi-nalipky-rozmalovky/albom-zymovykh-nalipok-ula-sanchata-z-podarunkamy/</url>
 <currencyId>UAH</currencyId>
-<categoryId>127</categoryId>
+<categoryId>126</categoryId>
 <price>45</price>
 <picture>https://knigovan.com/image/catalog/products/33421/zimov-kan-kuli-ula-vesel-prigodi-zv-ryat-kniga-z-nal-pkami-1.jpg</picture>
 <vendor>УЛА</vendor>
@@ -121763,7 +122658,7 @@
 <vendorCode>9786175445969</vendorCode>
 <url>https://knigovan.com/novorichni-sviata/zymovi-nalipky-rozmalovky/albom-zymovykh-nalipok-ula-sviatkovyi-khorovod/</url>
 <currencyId>UAH</currencyId>
-<categoryId>127</categoryId>
+<categoryId>126</categoryId>
 <price>45</price>
 <picture>https://knigovan.com/image/catalog/products/33422/albom-zimovih-nal-pok-ula-sanchata-z-podarunkami-1.jpg</picture>
 <vendor>УЛА</vendor>
@@ -125100,7 +125995,7 @@
 <vendorCode>9786170045065</vendorCode>
 <url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/dlia-turbotlyvykh-batkiv/dlia-turbotlyvykh-batkiv-osnova-entsyklopediia-bezpeky-dytyny-4-6-rokiv-anna-vasyltsova-viktoriia-iefimenko/</url>
 <currencyId>UAH</currencyId>
-<categoryId>143</categoryId>
+<categoryId>144</categoryId>
 <price>350</price>
 <picture>https://knigovan.com/image/catalog/products/33608/dlya-turbotlivih-batk-v-osnova-gri-na-shchoden-chim-rozvazhiti-ditinu-2-6-rok-v-l-v-tur-shcheva-2.jpg</picture>
 <vendor>Основа</vendor>
@@ -126197,6 +127092,30 @@
 <param name="ISBN">9786170045034</param>
 <param name="Видавництво">Основа / MAMAS</param></offer>
 
+<offer id="33702" available="true" in_stock="true" selling_type="r" >
+<name>Наші свята. Путівник для найменших АССА Альона Пуляєва</name>
+<vendorCode>9786178510053</vendorCode>
+<url>https://knigovan.com/dozvillia-ihry/patriotychni-knyzhky/nashi-sviata-putivnyk-dlia-naimenshykh-assa-alona-puliaieva/</url>
+<currencyId>UAH</currencyId>
+<categoryId>144</categoryId>
+<price>380</price>
+<picture>https://knigovan.com/image/catalog/products/33702/spravzhn-svyata-put-vnik-dlya-naymenshih-assa-alona-pulya-va-1.jpg</picture>
+<vendor>АССА</vendor>
+<description>
+<![CDATA[Наші свята. Путівник для найменших | Альона Пуляєва У КНИЗІ ПОДАНО ІНФОРМАЦІЮ ПРО СВЯТА, ЯКІ ВІДЗНАЧАЮТЬСЯ ВПРОДОВЖ УСЬОГО РОКУ! Пориньте у святковий світ України разом із книгою «Наші свята. Путівник для найменших»! Разом із цією книжкою маленькі читачі вирушать у подорож українським календарем, щоб дізнатися, звідки прийшли до нас улюблені свята: Різдво, Маланка, Великдень, Трійця, Івана Купала й багато інших.  Які традиційні страви готували наші предки сотні років тому?   Про що насправді співається в колядках, щедрівках і веснянках? Чому до Зелених свят оселі прикрашають клечанням, а на Святвечір ставлять дідуха? Які таємниці приховують писанки й купальські вогнища? І чому деякі свята тепер мають інші дати? Пориньте у світ давніх українських традицій, що єднають покоління!   Чому варто прочитати:  Головне призначення книги — закохати дітлахів у багату культурну спадщину нашого народу та познайомити їх зі справжніми традиціями відзначення українських свят. Уся інформація, уміщена в книзі, ґрунтується на першоджерелах — етнографічних працях відомих українських дослідників минувшини: Олекси Воропая, Василя Скуратівського, Степана Макарчука.  Авторка:  Альона Пуляєва — авторка понад 100 видань для навчання й розвитку дітей, філологиня української мови та літератури. Основне джерело її натхнення — маленька донечка Ася, яка і є першою читачкою та рецензенткою маминих рукописів. ]]></description>
+<quantity_in_stock>10</quantity_in_stock>
+<param name="Автор">Альона Пуляєва</param>
+<param name="Мова">українська</param>
+<param name="Вік">6+</param>
+<param name="Тип">Книга</param>
+<param name="Серія">Путівник для найменших</param>
+<param name="Кількість сторінок">32</param>
+<param name="Рік видання">2026</param>
+<param name="Тип паперу">кольорова</param>
+<param name="Тип обкладинки">тверда</param>
+<param name="ISBN">978-617-8510-05-3</param>
+<param name="Формат, розмір">200х280 мм</param>
+<param name="Видавництво">АССА</param></offer>
 
 
 
@@ -126205,6 +127124,80 @@
 
 
 
+
+
+
+
+<offer id="33715" available="true" in_stock="true" selling_type="r" >
+<name>Дитяча художня література Основа А Габрись сказав.... Малгожата Корбель</name>
+<vendorCode>9786170045287</vendorCode>
+<url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/knyzhky-dlia-maliukiv/dytiacha-khudozhnia-literatura-osnova-a-habrys-skazav-malhozhata-korbel/</url>
+<currencyId>UAH</currencyId>
+<categoryId>138</categoryId>
+<price>450</price>
+<picture>https://knigovan.com/image/catalog/products/33715/dityacha-hudozhnya-l-teratura-osnova-24-r-zdvyan-gnomi-kazki-ta-v-rsh-na-kozhniy-den-adventu-1.jpeg</picture>
+<vendor>Основа</vendor>
+<description>
+<![CDATA[Дитяча художня література. А Габрись сказав....  «А Габрись сказав...» — це збірка коротких, кумедно ілюстрованих гумористичних історій про дітей. Головна героїня, допитлива дівчинка Віка, завжди ділиться з мамою новинами по дорозі з дитячого садочка. А їх чимало: то в Оливки равлик у вусі, то Янек образився, бо ніхто не зайняв для нього місце, то Ганя стверджує, що достатньо зробити сто стрибків, аби змінити колір волосся… Кожна історія містить поради, які допоможуть дитині вчитися розуміти інших, їхні та свої емоції й почуття, шукати способи взаємодії з найрізноманітнішими людьми. Книжка чудово підійде для спільного читання дорослих із дітьми та допоможе провести час разом, поринувши у кумедні дитячі пригоди.]]></description>
+<quantity_in_stock>100</quantity_in_stock>
+<param name="Автор">Малгожата Корбель</param>
+<param name="Мова">українська</param>
+<param name="Вік">4-6 рокiв</param>
+<param name="Тип">книга</param>
+<param name="Серія">Дитяча художня література</param>
+<param name="Кількість сторінок">128</param>
+<param name="Рік видання">2026</param>
+<param name="Тип паперу">офсет, кольорова</param>
+<param name="Тип обкладинки">тверда</param>
+<param name="ISBN">9786170045287</param>
+<param name="Видавництво">Основа</param></offer>
+<offer id="33716" available="true" in_stock="true" selling_type="r" >
+<name>Крок до школи з калькою Ранок Панова М.В.</name>
+<vendorCode>9786170900555</vendorCode>
+<url>https://knigovan.com/pochatkova-shkola-nush/krok-do-shkoly-z-kalkoiu-ranok-panova-mv/</url>
+<currencyId>UAH</currencyId>
+<categoryId>95</categoryId>
+<price>90</price>
+<picture>https://knigovan.com/image/catalog/products/33716/nush-propisi-z-kalkoyu-dlya-priskorenogo-navchannya-pisma-1-klas-ranok-n-kulochk-na-1.jpg</picture>
+<vendor>Ранок</vendor>
+<description>
+<![CDATA[Крок до школи з калькою. Панова М.В. Зошит призначений для розвитку навичок письма в період підготовки дитини до школи. Посібник можна використовувати в процесі навчання дітей у дитячому садку або в умовах домашньої підготовки дитини. У пропонованому зошиті розроблено цілу систему вправ з підготовки руки дитини дошкільного віку до письма. Штрихування, обведення по контуру, розфарбовування малюнків і тренувальні вправи з письма сприятимуть розвитку дрібних м’язів руки.  Зошит призначено для дітей 5–6-річного віку.]]></description>
+<quantity_in_stock>100</quantity_in_stock>
+<param name="Автор">Панова М.В.</param>
+<param name="Мова">українська</param>
+<param name="Вік">5-6 рокiв</param>
+<param name="Тип">Робочий зошит</param>
+<param name="Серія">Нова українська школа</param>
+<param name="Кількість сторінок">32</param>
+<param name="Рік видання">2026</param>
+<param name="Тип паперу">офсет, чорно-білий</param>
+<param name="Тип обкладинки">м&apos;яка</param>
+<param name="ISBN">9786170900555</param>
+<param name="Формат, розмір">170х215 мм</param>
+<param name="Видавництво">Ранок</param></offer>
+<offer id="33717" available="true" in_stock="true" selling_type="r" >
+<name>Комплект книжок Знайди-но мене! Ранок Машини + Звірятка + Кольори + Цифри</name>
+<vendorCode>1210245</vendorCode>
+<url>https://knigovan.com/dozvillia-ihry/pazly-ihry-navchalni-kartky/komplekt-knyzhok-znaidy-no-mene-ranok-mashyny-zviriatka-kolory-tsyfry/</url>
+<currencyId>UAH</currencyId>
+<categoryId>124</categoryId>
+<price>596</price>
+<picture>https://knigovan.com/image/catalog/products/33717/vse-pro-vedmezhatko-ranok-ser-ya-vse-pro-vs-h-rina-sonechko-2.jpeg</picture>
+<vendor>Ранок</vendor>
+<description>
+<![CDATA[Комплект книжок "Знайди-но мене!" Машини + Звірятка + Кольори + Цифри Вашому маляті саме час починати знайомитися з книжками, гортати сторінки, роздивлятися малюнки? Тоді книжки-розглядайки стануть вам у пригоді. Малюку сподобаються ці книжки, адже в них міцні сторінки, яскраві ілюстрації, усміхнені персонажі, «алфавітка» для знаходження потрібної сторінки. Він із задоволенням розглядатиме картинки, дізнається про кольори та цифри, вивчить назви тварин і машин. Така забава – це і спілкування з батьками, і розвиток дитини, і пізнання навколишнього світу.]]></description>
+<quantity_in_stock>1</quantity_in_stock>
+<param name="Мова">українська</param>
+<param name="Вік">1-3 роки</param>
+<param name="Тип">комплект книг</param>
+<param name="Серія">Знайди-но мене!</param>
+<param name="Кількість сторінок">10+10+10+10</param>
+<param name="Рік видання">2023</param>
+<param name="Тип паперу">кольорова</param>
+<param name="Тип обкладинки">тверда</param>
+<param name="ISBN">9789667511302, 9789667511296, 9789667511272, 9789667511289</param>
+<param name="Формат, розмір">240х215 мм</param>
+<param name="Видавництво">Ранок</param></offer>
 
 
 
