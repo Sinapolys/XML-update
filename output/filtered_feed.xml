@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE yml_catalog SYSTEM "shops.dtd"> <yml_catalog date="2026-11-30 12:00">
+<!DOCTYPE yml_catalog SYSTEM "shops.dtd"> <yml_catalog date="2026-12-02 00:00">
 <shop>
 <url>https://knigovan.com/</url>
 <name>Книгован</name>
@@ -1548,12 +1548,12 @@
 <vendor>Школа</vendor>
 <description>
 <![CDATA[Подарунковий комплект з чотирьох книг серії Усі Дивовижні пригоди в лісовій школі Всеволод Нестайко Найкращий подарунок — це гарні книжки. А коли це книжки видатного дитячого письменника Всеволода Нестайка, це ще цікавіше та радісніше. До нового комплекту входять усі історії із серії «Дивовижні пригоди в лісовій школі». Ваша дитина буде у захваті від такого подарунку. Книги В. Нестайка, найулюбленішого письменника багатьох поколінь, уже стали класикою української дитячої літератури. Серія «Дивовижні пригоди в лісовій школі» була нагороджена дипломом Дитячої книжкової премії «Левеня» 29 квітня 2012 року за перше місце в номінації «Видання сучасної художньої літератури українських авторів. Молодші школярі».  Порядок книжечок в серії:      «Сонце серед ночі. Пригоди в Павутинії»  « Секрет Васі Кицина. Енелолик, Уфа і Жахоб'як»  «Загадковий Яшка. Сонячний зайчик і Сонячний вовк»  «Таємний агент Порча і козак Морозенко. Таємниці Лісею "Кондор"»]]></description>
-<quantity_in_stock>10</quantity_in_stock>
+<quantity_in_stock>1</quantity_in_stock>
 <param name="Автор">Всеволод Нестайко</param>
 <param name="Мова">українська</param>
 <param name="Вік">6+</param>
 <param name="Тип">Книги, комплект</param>
-<param name="Серія">Дитячий бестселер. Дивовижні пригоди в лісовій школі</param>
+<param name="Серія">Моя перша бібліотечка. Дивовижні пригоди в лісовій школі</param>
 <param name="Тип обкладинки">тверда</param>
 <param name="ISBN">978-966-429-166-5</param>
 <param name="Формат, розмір">245 х 170 х 65 мм</param>
@@ -2433,7 +2433,7 @@
 <vendorCode>9789669464859</vendorCode>
 <url>https://knigovan.com/serednia-ta-starsha-shkola-nush/atlasy-ta-konturni-karty/5-klas-2/nush-atlas-z-konturnymy-kartamy-piznaiemo-pryrodu-5-6-klas-kartohrafiia/</url>
 <currencyId>UAH</currencyId>
-<categoryId>56</categoryId>
+<categoryId>47</categoryId>
 <price>150</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/24075/nush_atlas_z_konturnimi_kartami_pizna_mo_prirodu_5_6_klas_kartografiya.jpg</picture>
 <vendor>Картографія</vendor>
@@ -4763,27 +4763,7 @@
 <param name="Тип паперу">кольорова</param>
 <param name="Тип обкладинки">м&apos;яка</param>
 <param name="ISBN">9789662841022</param></offer>
-<offer id="24270" available="true" in_stock="true" selling_type="r" >
-<name>Учу форми та кольори</name>
-<vendorCode>9789662841039</vendorCode>
-<url>https://knigovan.com/dozvillia-ihry/knyzhky-z-nalipkamy/vid-3-rokiv-2/uchu-formy-ta-kolory/</url>
-<currencyId>UAH</currencyId>
-<categoryId>93</categoryId>
-<price>33</price>
-<picture>https://knigovan.com/image/catalog/unixml/54/24270/uchu_formi_ta_kolori.jpg</picture>
-<vendor>УЛА</vendor>
-<description>
-<![CDATA[Робочий зошит "Учу форми та кольори" iз серії "Готуюсь до школи з наліпками" містить захопливі завдання, виконати які допоможуть яскраві наліпки. Працюючи із цими книжками, дитина: * легко засвоїть букви українського алфавіту й цифри, повправляється в читанні та лічбі;* познайомиться з основними геометричними фігурами, потренується впізнавати їх і розрізняти за формою, розміром, кольором;* навчиться порівнювати предмети, знаходити загальні або протилежні за змістом ознаки, установлювати логічні зв’язки й розв’язувати прості логічні задачі.* вивчить англійські букви та навчиться читати англійською мовою]]></description>
-<quantity_in_stock>1</quantity_in_stock>
-<param name="Автор">Смирнова К. В.</param>
-<param name="Мова">українська</param>
-<param name="Вік">дошкольный</param>
-<param name="Тип">Рабочая тетрадь</param>
-<param name="Серія">Готовлюсь в школу с наклейками</param>
-<param name="Кількість сторінок">6</param>
-<param name="Тип паперу">кольорова</param>
-<param name="Тип обкладинки">м&apos;яка</param>
-<param name="ISBN">9789662841039</param></offer>
+
 
 <offer id="24272" available="true" in_stock="true" selling_type="r" >
 <name>Знайомлюся з геометричними фігурами</name>
@@ -6861,48 +6841,8 @@
 
 
 
-<offer id="24401" available="true" in_stock="true" selling_type="r" >
-<name>Англійська у віршах та наліпка. Алфавіт. Alphabet</name>
-<vendorCode>9789662844429</vendorCode>
-<url>https://knigovan.com/doshkilne-navchannia-nush/inozemna-mova/knyzhky-z-nalipkamy-1/anhliiska-u-virshakh-ta-nalipka-alfavit-alphabet/</url>
-<currencyId>UAH</currencyId>
-<categoryId>104</categoryId>
-<price>28</price>
-<picture>https://knigovan.com/image/catalog/unixml/54/24401/angliyska_u_virshah_ta_nalipka_alfavit_alphabet.jpg</picture>
-<vendor>УЛА</vendor>
-<description>
-<![CDATA[Серія «Англійська у віршах та наліпках» допоможе дошкільнятам розпочати знайомство з англійською мовою: вивчити літери англійського алфавіту, назви цифр, форм, кольорів, тварин, овочів та фруктів. Кумедні віршики, яскраві ілюстрації та наліпки до кожної вивченої літери або слова сприятимуть швидкому засвоєнню нової інформації, розвитку уяви, мислення й мовлення. Завдання, розміщені в кінці кожної книги, дозволять закріпити здобуті знання, а робота з яскравими наліпками привчить до акуратності й удосконалить дрібну моторику кисті. А коли малюк засвоїть інформацію, пропонуємо відкріпити обкладинку й створити наочний плакат з обраної теми за допомогою наліпок, який дасть змогу повторювати вивчений матеріал.]]></description>
-<quantity_in_stock>100</quantity_in_stock>
-<param name="Автор">Смирнова Е. В.</param>
-<param name="Мова">українська, англійська</param>
-<param name="Вік">дошкольный</param>
-<param name="Тип">Книга с наклейками</param>
-<param name="Серія">Английский в стихах и наклейках</param>
-<param name="Кількість сторінок">16</param>
-<param name="Тип паперу">кольорова</param>
-<param name="Тип обкладинки">м&apos;яка</param>
-<param name="ISBN">9789662844429</param></offer>
-<offer id="24402" available="true" in_stock="true" selling_type="r" >
-<name>Англійська у віршах та наліпках. Тварини. Animals</name>
-<vendorCode>9789662844436</vendorCode>
-<url>https://knigovan.com/doshkilne-navchannia-nush/inozemna-mova/knyzhky-z-nalipkamy-1/anhliiska-u-virshakh-ta-nalipkakh-tvaryny-animals/</url>
-<currencyId>UAH</currencyId>
-<categoryId>104</categoryId>
-<price>28</price>
-<picture>https://knigovan.com/image/catalog/unixml/54/24402/angliyska_u_virshah_ta_nalipkah_tvarini_animals.jpg</picture>
-<vendor>УЛА</vendor>
-<description>
-<![CDATA[Серія «Англійська у віршах та наліпках» допоможе дошкільнятам розпочати знайомство з англійською мовою: вивчити літери англійського алфавіту, назви цифр, форм, кольорів, тварин, овочів та фруктів. Кумедні віршики, яскраві ілюстрації та наліпки до кожної вивченої тварини або назви тварини сприятимуть швидкому засвоєнню нової інформації, розвитку уяви, мислення й мовлення. Завдання, розміщені в кінці кожної книги, дозволять закріпити здобуті знання, а робота з яскравими наліпками привчить до акуратності й удосконалить дрібну моторику кисті. А коли малюк засвоїть інформацію, пропонуємо відкріпити обкладинку й створити наочний плакат з обраної теми за допомогою наліпок, який дасть змогу повторювати вивчений матеріал.]]></description>
-<quantity_in_stock>100</quantity_in_stock>
-<param name="Автор">Смирнова Е. В.</param>
-<param name="Мова">українська, англійська</param>
-<param name="Вік">дошкольный</param>
-<param name="Тип">Книга с наклейками</param>
-<param name="Серія">Английский в стихах и наклейках</param>
-<param name="Кількість сторінок">16</param>
-<param name="Тип паперу">кольорова</param>
-<param name="Тип обкладинки">м&apos;яка</param>
-<param name="ISBN">9789662844436</param></offer>
+
+
 <offer id="24403" available="true" in_stock="true" selling_type="r" >
 <name>Англійська у віршах та наліпках. Фрукти та овочі. Fruit and vegetables</name>
 <vendorCode>9789662844443</vendorCode>
@@ -6914,7 +6854,7 @@
 <vendor>УЛА</vendor>
 <description>
 <![CDATA[Серія «Англійська у віршах та наліпках» допоможе дошкільнятам розпочати знайомство з англійською мовою: вивчити літери англійського алфавіту, назви цифр, форм, кольорів, тварин, овочів та фруктів. Кумедні віршики, яскраві ілюстрації та наліпки до кожного вивченого фрукта або назви овоча, сприятимуть швидкому засвоєнню нової інформації, розвитку уяви, мислення й мовлення. Завдання, розміщені в кінці кожної книги, дозволять закріпити здобуті знання, а робота з яскравими наліпками привчить до акуратності й удосконалить дрібну моторику кисті. А коли малюк засвоїть інформацію, пропонуємо відкріпити обкладинку й створити наочний плакат з обраної теми за допомогою наліпок, який дасть змогу повторювати вивчений матеріал.]]></description>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>1</quantity_in_stock>
 <param name="Автор">Смирнова Е. В.</param>
 <param name="Мова">українська, англійська</param>
 <param name="Вік">дошкольный</param>
@@ -6935,7 +6875,7 @@
 <vendor>УЛА</vendor>
 <description>
 <![CDATA[Серія «Англійська у віршах та наліпках» допоможе дошкільнятам розпочати знайомство з англійською мовою: вивчити літери англійського алфавіту, назви цифр, форм, кольорів, тварин, овочів та фруктів. Кумедні віршики, яскраві ілюстрації та наліпки до кожної вивченої цифри або кольора сприятимуть швидкому засвоєнню нової інформації, розвитку уяви, мислення й мовлення. Завдання, розміщені в кінці кожної книги, дозволять закріпити здобуті знання, а робота з яскравими наліпками привчить до акуратності й удосконалить дрібну моторику кисті. А коли малюк засвоїть інформацію, пропонуємо відкріпити обкладинку й створити наочний плакат з обраної теми за допомогою наліпок, який дасть змогу повторювати вивчений матеріал.]]></description>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>1</quantity_in_stock>
 <param name="Автор">Смирнова Е. В.</param>
 <param name="Мова">українська, англійська</param>
 <param name="Вік">дошкольный</param>
@@ -6950,7 +6890,7 @@
 <vendorCode>9789662843651</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-3-rokiv/ya-vchusia-z-nalipkamy-bukvy/</url>
 <currencyId>UAH</currencyId>
-<categoryId>126</categoryId>
+<categoryId>127</categoryId>
 <price>34</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/24405/ya_vchusya_z_nalipkami_bukvi.jpg</picture>
 <vendor>УЛА</vendor>
@@ -6971,7 +6911,7 @@
 <vendorCode>9789662843781</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-3-rokiv/ya-vchusia-z-nalipkamy-dopovny-maliunok/</url>
 <currencyId>UAH</currencyId>
-<categoryId>126</categoryId>
+<categoryId>127</categoryId>
 <price>34</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/24406/ya_vchusya_z_nalipkami_dopovni_malyunok.jpg</picture>
 <vendor>УЛА</vendor>
@@ -6992,7 +6932,7 @@
 <vendorCode>9789662843675</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-3-rokiv/ya-vchusia-z-nalipkamy-lohika/</url>
 <currencyId>UAH</currencyId>
-<categoryId>126</categoryId>
+<categoryId>127</categoryId>
 <price>34</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/24407/ya_vchusya_z_nalipkami_logika.jpg</picture>
 <vendor>УЛА</vendor>
@@ -7013,7 +6953,7 @@
 <vendorCode>9789662843798</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-3-rokiv/ya-vchusia-z-nalipkamy-kolory/</url>
 <currencyId>UAH</currencyId>
-<categoryId>126</categoryId>
+<categoryId>127</categoryId>
 <price>34</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/24408/ya_vchusya_z_nalipkami_kolori.jpg</picture>
 <vendor>УЛА</vendor>
@@ -7034,7 +6974,7 @@
 <vendorCode>9789662843668</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-3-rokiv/ya-vchusia-z-nalipkamy-lichba/</url>
 <currencyId>UAH</currencyId>
-<categoryId>126</categoryId>
+<categoryId>127</categoryId>
 <price>34</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/24409/ya_vchusya_z_nalipkami_lichba.jpg</picture>
 <vendor>УЛА</vendor>
@@ -7055,7 +6995,7 @@
 <vendorCode>9789662843682</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-3-rokiv/ya-vchusia-z-nalipkamy-mozaika/</url>
 <currencyId>UAH</currencyId>
-<categoryId>126</categoryId>
+<categoryId>127</categoryId>
 <price>34</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/24410/ya_vchusya_z_nalipkami_moza_ka.jpg</picture>
 <vendor>УЛА</vendor>
@@ -7076,7 +7016,7 @@
 <vendorCode>9789662843804</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-3-rokiv/ya-vchusia-z-nalipkamy-pam-iat-ta-uvaha/</url>
 <currencyId>UAH</currencyId>
-<categoryId>126</categoryId>
+<categoryId>127</categoryId>
 <price>34</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/24411/ya_vchusya_z_nalipkami_pam_yat_ta_uvaga.jpg</picture>
 <vendor>УЛА</vendor>
@@ -7097,7 +7037,7 @@
 <vendorCode>9789662843811</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-3-rokiv/ya-vchusia-z-nalipkamy-formy/</url>
 <currencyId>UAH</currencyId>
-<categoryId>126</categoryId>
+<categoryId>127</categoryId>
 <price>34</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/24412/ya_vchusya_z_nalipkami_formi.jpg</picture>
 <vendor>УЛА</vendor>
@@ -7115,27 +7055,7 @@
 <param name="ISBN">9789662843811</param></offer>
 
 
-<offer id="24415" available="true" in_stock="true" selling_type="r" >
-<name>Книга Кольорові циферки УЛА Чудо наліпки</name>
-<vendorCode>9789662842470</vendorCode>
-<url>https://knigovan.com/dozvillia-ihry/knyha-kolorovi-tsyferky-ula-chudo-nalipky/</url>
-<currencyId>UAH</currencyId>
-<categoryId>126</categoryId>
-<price>33</price>
-<picture>https://knigovan.com/image/catalog/unixml/54/24415/kniga_kolorovi_tsiferki_ula_chudo_nalipki.jpg</picture>
-<vendor>УЛА</vendor>
-<description>
-<![CDATA[Прагнете допомогти дітлахам швидко та якісно засвоїти літери й числа? Видавництво “УЛА” представляє нові книжки, що виконують саме ці важливі завдання, а також тренують дрібну моторику, логіку й увагу. Уявіть, як цікаво вивчати абетку, коли вона не проста, а “жива”, і кожна буква ніби сама прагне познайомитися з допитливим малюком! Як весело, коли кольорові циферки розфарбовують процес лічби в усі барви веселки! До того ж кожне видання серії містить яскраві наліпки, що обов’язково сподобаються вашій дитині. Подаруйте юним розумникам маленьке диво! Виразно ілюстроване видання з яскравими наліпками — найкращий вибір для батьків, які хочуть зробити дозвілля своєї дитини веселим і пізнавальним. Адже грати з такою книжкою не лише цікаво, але й корисно. Під час подібних занять у малюка поліпшується настрій, розвиваються увага, пам’ять, уява, зорове й тактильне сприйняття, логічне й просторове мислення. Робота з наліпками також привчає дитину до акуратності й удосконалює дрібну моторику кисті, яка у свою чергу позитивно впливає на мовленнєві навички. Потренуйтеся доповнювати малюнки за допомогою наших «Чудо-наліпок»! Діти дуже люблять яскраві, кольорові книги з наліпками. Грати з такою книгою дитині не тільки цікаво, але й корисно. Під час подібних занять у малюка піднімається настрій, розвивається увага, уява та мислення, поліпшується пам´ять. Саме тому ми створили серію «Чудо-наліпки». Книга «Кольорові циферки. Чудо-наліпки» допоможе вашому малюку вивчити цифри. Яскраві цікаві картинки і барвисті наліпки дуже сподобаються дитині.]]></description>
-<quantity_in_stock>1</quantity_in_stock>
-<param name="Автор">Смирнова Е. В.</param>
-<param name="Мова">українська</param>
-<param name="Вік">дошкольный</param>
-<param name="Тип">Книга с наклейками</param>
-<param name="Серія">Чудо-наклейки</param>
-<param name="Кількість сторінок">8</param>
-<param name="Тип паперу">кольорова</param>
-<param name="Тип обкладинки">м&apos;яка</param>
-<param name="ISBN">9789662842470</param></offer>
+
 <offer id="24416" available="true" in_stock="true" selling_type="r" >
 <name>Прописи-навчалочки УЛА Пишу англійські друковані літери</name>
 <vendorCode>9789662841541</vendorCode>
@@ -7180,27 +7100,7 @@
 
 
 
-<offer id="24422" available="true" in_stock="true" selling_type="r" >
-<name>Книга - тренажер. Ідемо до зоопарку</name>
-<vendorCode>9789662844566</vendorCode>
-<url>https://knigovan.com/doshkilne-navchannia-nush/navchannia-hramoty-matematyka/trenazhery-ta-zoshyty/knyha-trenazher-idemo-do-zooparku/</url>
-<currencyId>UAH</currencyId>
-<categoryId>110</categoryId>
-<price>22</price>
-<picture>https://knigovan.com/image/catalog/unixml/54/24422/kniga_trenazher_idemo_do_zooparku.jpg</picture>
-<vendor>УЛА</vendor>
-<description>
-<![CDATA[Серія "Книга - тренажер" допоможе малюкам освоїти навички рахунку, додавання і віднімання в межах 10, вивчити базові форми та кольори, засвоїти базові правила дорожнього руху і етикету, навчитися орієнтуватися в часі, користуватися годинником і календарем, дізнатися багато цікавого про світ тварин. Завдяки цим виданням дітлахи:* вивчать цифри, числа й математичні знаки;* засвоять правила безпечної поведінки на дорозі, познайомляться з дорожніми знаками;* дістануть уявлення про гарні манери та ввічливе спілкування;* потренуються визначати час за допомогою годинника, користуватися календарем, розрізняти частини доби й пори року;* вивчать англійські букви та слова;* засвоять українську абетку. Цікаві завдання допоможуть закріпити здобуті знання, а гра з рухомими кругами дозволить розвинути мислення й мовлення, крім уваги, уяви та логічного мислення, ще й дрібну моторику. Книжки для дошкільнят серії "Книга - тренажер" призначені для спільної роботи батьків з малюками. Книга - тренажер "Ідемо до зоопарку" допоможе малюкам дізнатися багато цікавого про світ тварин.]]></description>
-<quantity_in_stock>1</quantity_in_stock>
-<param name="Автор">Смирнова Е. В.</param>
-<param name="Мова">українська</param>
-<param name="Вік">дошкольный</param>
-<param name="Тип">Тренажер</param>
-<param name="Серія">Книга-тренажер</param>
-<param name="Кількість сторінок">6</param>
-<param name="Тип паперу">кольорова</param>
-<param name="Тип обкладинки">м&apos;яка</param>
-<param name="ISBN">9789662844566</param></offer>
+
 
 
 
@@ -7293,27 +7193,7 @@
 <param name="Тип паперу">кольорова</param>
 <param name="Тип обкладинки">м&apos;яка</param>
 <param name="ISBN">9789662844740</param></offer>
-<offer id="24432" available="true" in_stock="true" selling_type="r" >
-<name>Книга з наліпками для малюків УЛА Аплікації Сніговик</name>
-<vendorCode>9789662844757</vendorCode>
-<url>https://knigovan.com/dozvillia-ihry/aplikatsii-z-nalipkamy/knyha-z-nalipkamy-dlia-maliukiv-ula-aplikatsii-snihovyk/</url>
-<currencyId>UAH</currencyId>
-<categoryId>125</categoryId>
-<price>55</price>
-<picture>https://knigovan.com/image/catalog/unixml/54/24432/kniga_z_nalipkami_dlya_malyukiv_ula_aplikatsi_snigovik.jpg</picture>
-<vendor>УЛА</vendor>
-<description>
-<![CDATA[З книжками сері «Наліпки-аплікаці для малят» ваш малюк у цікавій ігровій формі зможе: - потренувати дрібну моторику;- навчитися творчо мислити;- створити власну картинку;- розвинути фантазію;- пригадати кольори.Видання розраховане на дітей віком від двох років.]]></description>
-<quantity_in_stock>100</quantity_in_stock>
-<param name="Автор">Смирнова К. В.</param>
-<param name="Мова">українська</param>
-<param name="Вік">дошкольный</param>
-<param name="Тип">Развивающие книги</param>
-<param name="Серія">Наклейки-аппликации для малышей</param>
-<param name="Кількість сторінок">8</param>
-<param name="Тип паперу">кольорова</param>
-<param name="Тип обкладинки">м&apos;яка</param>
-<param name="ISBN">9789662844757</param></offer>
+
 <offer id="24433" available="true" in_stock="true" selling_type="r" >
 <name>Коти-вояки. На волю!</name>
 <vendorCode>9786177312450</vendorCode>
@@ -7442,26 +7322,7 @@
 <param name="ISBN">9786177385225</param></offer>
 
 
-<offer id="24441" available="true" in_stock="true" selling_type="r" >
-<name>Учимо кольори, цифри та форми. Гра</name>
-<vendorCode>4820206650085</vendorCode>
-<url>https://knigovan.com/doshkilne-navchannia-nush/navchannia-hramoty-matematyka/nabory-kartok-dlia-navchannia/uchymo-kolory-tsyfry-ta-formy-hra/</url>
-<currencyId>UAH</currencyId>
-<categoryId>111</categoryId>
-<price>36</price>
-<picture>https://knigovan.com/image/catalog/unixml/54/24441/uchimo_kolori_tsifri_ta_formi_gra.jpg</picture>
-<vendor>УЛА</vendor>
-<description>
-<![CDATA[Гра «Учимо кольори, цифри та форми» призначена для малюків від 4-хроків. Вона спрямована на розвиток уваги, пам’яті та логічногомислення. Гра полягає в тому, що дитина добирає до картки з кольороміншу картку з ілюстрацією до нього. На зворотному боці карток поданіпозначки «Ф» (форми) та «Ц» (цифри). Щоб вивчити форми, малюкмає дібрати пару до зображеної геометричної фігури. Для роботи зцифрами слід викласти цифри у стовпчик та знайти для кожної з нихпару з карток із зображенням. Під час гри дитина:- навчиться розрізняти кольори, форми та числа;- запам’ятає назви кольорів;- навчиться писати цифри. Комплект містить:- 32 картки;- завдання з малюнком на зворотному боці. Яскраві картки не лише привернуть увагу малюків, але й активізуютьпроцес запам’ятовування нового матеріалу. Учити кольори, цифри таформи стане ще цікавіше!]]></description>
-<quantity_in_stock>1</quantity_in_stock>
-<param name="Мова">українська</param>
-<param name="Вік">4 года</param>
-<param name="Тип">для дозвілля</param>
-<param name="Серія">супер картки</param>
-<param name="Кількість сторінок">32</param>
-<param name="Тип паперу">картон</param>
-<param name="Тип обкладинки">м&apos;яка</param>
-<param name="ISBN">4820206650085</param></offer>
+
 
 
 <offer id="24444" available="true" in_stock="true" selling_type="r" >
@@ -12006,7 +11867,7 @@
 <offer id="24832" available="true" in_stock="true" selling_type="r" >
 <name>Найшвидший спосіб вивчити назви тварин</name>
 <vendorCode>9789662845464</vendorCode>
-<url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/naishvydshyi-sposib-vyvchyty-nazvy-tvaryn/</url>
+<url>https://knigovan.com/doshkilne-navchannia-nush/naishvydshyi-sposib-vyvchyty-nazvy-tvaryn/</url>
 <currencyId>UAH</currencyId>
 <categoryId>95</categoryId>
 <price>24</price>
@@ -13828,7 +13689,7 @@
 <vendor>Алатон</vendor>
 <description>
 <![CDATA["НУШ. Зошит-практикум Я досліджую світ 1 клас. Частина 3 (Воронцова)" створено відповідно до Державного стандарту початкової освіти, затвердженого постановою Кабінету Міністрів України. Може використовуватися у школах, що працюють за чинними Типовими освітніми програмами.      Зошит-практикум є частиною навчально-методичного комплекту (за авторством:   Воронцова Т.В., Пономаренко В.С., Хомич О.Л., Гарбузюк І.В., Андрук Н.В. ), до якого також входять: підручник, методичний посібник для вчителя, електронний мультимедійний посібник для учнів, збірка відеоматеріалів і комп'ютерних презентацій.    Гриф Міністерства освіти: Рекомендовано Міністерством освіти и науки України]]></description>
-<quantity_in_stock>40</quantity_in_stock>
+<quantity_in_stock>38</quantity_in_stock>
 <param name="Автор">Воронцова Т.В.</param>
 <param name="Мова">українська</param>
 <param name="Вік">1 клас</param>
@@ -13849,7 +13710,7 @@
 <vendor>Алатон</vendor>
 <description>
 <![CDATA["НУШ. Зошит-практикум Я досліджую світ 1 клас. Частина 4 (Воронцова)" створено відповідно до Державного стандарту початкової освіти, затвердженого постановою Кабінету Міністрів України. Може використовуватися у школах, що працюють за чинними Типовими освітніми програмами.      Зошит-практикум є частиною навчально-методичного комплекту (за авторством:   Воронцова Т.В., Пономаренко В.С., Хомич О.Л., Гарбузюк І.В., Андрук Н.В. ), до якого також входять: підручник, методичний посібник для вчителя, електронний мультимедійний посібник для учнів, збірка відеоматеріалів і комп'ютерних презентацій.    Гриф Міністерства освіти: Рекомендовано Міністерством освіти и науки України]]></description>
-<quantity_in_stock>40</quantity_in_stock>
+<quantity_in_stock>38</quantity_in_stock>
 <param name="Автор">Воронцова Т.В.</param>
 <param name="Мова">українська</param>
 <param name="Вік">1 клас</param>
@@ -14345,7 +14206,7 @@
 <vendorCode>9789662845761</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/navchannia-hramoty-matematyka/chytaiemo-po-skladam/ya-chytaiu-po-skladakh-ula-ihrashky-y-odiah-knyzhka-z-nalipkamy/</url>
 <currencyId>UAH</currencyId>
-<categoryId>127</categoryId>
+<categoryId>128</categoryId>
 <price>34</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/25051/ya_chitayu_po_skladah_ula_igrashki_y_odyag_knizhka_z_nalipkami.jpg</picture>
 <vendor>УЛА</vendor>
@@ -14364,7 +14225,7 @@
 <vendorCode>9789662845778</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/navchannia-hramoty-matematyka/chytaiemo-po-skladam/ya-chytaiu-po-skladakh-ula-ovochi-ta-frukty-knyzhka-z-nalipkamy/</url>
 <currencyId>UAH</currencyId>
-<categoryId>127</categoryId>
+<categoryId>128</categoryId>
 <price>34</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/25052/ya_chitayu_po_skladah_ula_ovochi_ta_frukti_knizhka_z_nalipkami.jpg</picture>
 <vendor>УЛА</vendor>
@@ -14383,7 +14244,7 @@
 <vendorCode>9789662845792</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/navchannia-hramoty-matematyka/chytaiemo-po-skladam/ya-chytaiu-po-skladam-ula-tvaryny-knyzhka-z-nalipkamy/</url>
 <currencyId>UAH</currencyId>
-<categoryId>127</categoryId>
+<categoryId>128</categoryId>
 <price>34</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/25053/ya_chitayu_po_skladam_ula_tvarini_knizhka_z_nalipkami.jpg</picture>
 <vendor>УЛА</vendor>
@@ -14402,7 +14263,7 @@
 <vendorCode>9789662845785</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/navchannia-hramoty-matematyka/chytaiemo-po-skladam/ya-chytaiu-po-skladakh-ula-svit-navkolo-mene-knyzhka-z-nalipkamy/</url>
 <currencyId>UAH</currencyId>
-<categoryId>127</categoryId>
+<categoryId>128</categoryId>
 <price>34</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/25054/ya_chitayu_po_skladah_ula_svit_navkolo_mene_knizhka_z_nalipkami.jpg</picture>
 <vendor>УЛА</vendor>
@@ -16310,7 +16171,7 @@
 <vendorCode>9789662846355</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/navchannia-hramoty-matematyka/chytaiemo-po-skladam/ya-chytaiu-po-skladakh-ula-malenka-modnytsia-knyzhka-z-nalipkamy/</url>
 <currencyId>UAH</currencyId>
-<categoryId>127</categoryId>
+<categoryId>128</categoryId>
 <price>34</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/25284/ya_chitayu_po_skladah_ula_malenka_modnitsya_knizhka_z_nalipkami.jpg</picture>
 <vendor>УЛА</vendor>
@@ -16330,7 +16191,7 @@
 <vendorCode>9789662846362</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/navchannia-hramoty-matematyka/chytaiemo-po-skladam/ya-chytaiu-po-skladakh-ula-my-yidemo-plyvemo-letymo-knyzhka-z-nalipkamy/</url>
 <currencyId>UAH</currencyId>
-<categoryId>127</categoryId>
+<categoryId>128</categoryId>
 <price>34</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/25285/ya_chitayu_po_skladah_ula_mi_demo_plivemo_letimo_knizhka_z_nalipkami.jpg</picture>
 <vendor>УЛА</vendor>
@@ -16350,7 +16211,7 @@
 <vendorCode>9789662846379</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/navchannia-hramoty-matematyka/chytaiemo-po-skladam/ya-chytaiu-po-skladakh-ula-pryhody-v-lisi-knyzhka-z-nalipkamy/</url>
 <currencyId>UAH</currencyId>
-<categoryId>127</categoryId>
+<categoryId>128</categoryId>
 <price>34</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/25286/ya_chitayu_po_skladah_ula_prigodi_v_lisi_knizhka_z_nalipkami.jpg</picture>
 <vendor>УЛА</vendor>
@@ -16370,7 +16231,7 @@
 <vendorCode>9789662846386</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/navchannia-hramoty-matematyka/chytaiemo-po-skladam/ya-chytaiu-po-skladakh-ula-pryhody-na-fermi-knyzhka-z-nalipkamy/</url>
 <currencyId>UAH</currencyId>
-<categoryId>127</categoryId>
+<categoryId>128</categoryId>
 <price>34</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/25287/ya_chitayu_po_skladah_ula_prigodi_na_fermi_knizhka_z_nalipkami.jpg</picture>
 <vendor>УЛА</vendor>
@@ -19181,7 +19042,7 @@
 <vendorCode>9789662846874</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-3-rokiv/propysy-z-nalipkamy-vid-palychky-do-litery/</url>
 <currencyId>UAH</currencyId>
-<categoryId>126</categoryId>
+<categoryId>93</categoryId>
 <price>22</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/25545/propisi_z_nalipkami_vid_palichki_do_literi.jpg</picture>
 <vendor>УЛА</vendor>
@@ -23631,7 +23492,7 @@
 <vendorCode>978-966-939-772-0</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/domashnia-akademiia-torsinh-mamo-navchy-lohichno-myslyty/</url>
 <currencyId>UAH</currencyId>
-<categoryId>117</categoryId>
+<categoryId>95</categoryId>
 <price>56</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/25980/domashnya_akademiya_torsing_mamo_navchi_logichno_misliti.jpg</picture>
 <vendor>Торсінг</vendor>
@@ -23654,7 +23515,7 @@
 <vendorCode>978-966-939-759-1</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/domashnia-akademiia-torsinh-mamo-navchy-pysaty/</url>
 <currencyId>UAH</currencyId>
-<categoryId>117</categoryId>
+<categoryId>95</categoryId>
 <price>56</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/25981/domashnya_akademiya_torsing_mamo_navchi_pisati.jpg</picture>
 <vendor>Торсінг</vendor>
@@ -23677,7 +23538,7 @@
 <vendorCode>978-966-939-761-4</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/domashnia-akademiia-torsinh-mamo-navchy-rakhuvaty/</url>
 <currencyId>UAH</currencyId>
-<categoryId>117</categoryId>
+<categoryId>95</categoryId>
 <price>56</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/25982/domashnya_akademiya_torsing_mamo_navchi_rahuvati.jpg</picture>
 <vendor>Торсінг</vendor>
@@ -25838,7 +25699,7 @@
 <vendorCode>978-966-284-848-9</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-2-rokiv/propysy-dlia-maliat-ula-velykyi-malenkyi-vid-2-rokiv/</url>
 <currencyId>UAH</currencyId>
-<categoryId>125</categoryId>
+<categoryId>92</categoryId>
 <price>45</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/26113/propisi_dlya_malyat_ula_velikiy_malenkiy_vid_2_rokiv.jpg</picture>
 <vendor>УЛА</vendor>
@@ -25862,7 +25723,7 @@
 <vendorCode>978-966-284-849-6</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-2-rokiv/propysy-dlia-maliat-ula-dobyraiemo-pary-vid-2-rokiv/</url>
 <currencyId>UAH</currencyId>
-<categoryId>125</categoryId>
+<categoryId>92</categoryId>
 <price>45</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/26114/propisi_dlya_malyat_ula_dobira_mo_pari_vid_2_rokiv.jpg</picture>
 <vendor>УЛА</vendor>
@@ -25906,7 +25767,7 @@
 <vendorCode>978-966-284-850-2</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-2-rokiv/propysy-dlia-maliat-ula-pershi-slova-vid-2-rokiv/</url>
 <currencyId>UAH</currencyId>
-<categoryId>125</categoryId>
+<categoryId>92</categoryId>
 <price>45</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/26116/propisi_dlya_malyat_ula_pershi_slova_vid_2_rokiv.jpg</picture>
 <vendor>УЛА</vendor>
@@ -27647,7 +27508,7 @@
 <vendorCode>9789662849332</vendorCode>
 <url>https://knigovan.com/dozvillia-ihry/holovolomky-krosvordy-labirynty/propysy-ta-labirynty-ula-veseli-khovanky-maliukam-vid-4-rokiv/</url>
 <currencyId>UAH</currencyId>
-<categoryId>127</categoryId>
+<categoryId>94</categoryId>
 <price>55</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/26223/propisi_ta_labirinti_ula_veseli_hovanki_malyukam_vid_4_rokiv.jpg</picture>
 <vendor>УЛА</vendor>
@@ -27759,7 +27620,7 @@
 <vendorCode>9789662849394</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-5-rokiv/trenazher-doshkilnyka-ula-kompleksnyi/</url>
 <currencyId>UAH</currencyId>
-<categoryId>116</categoryId>
+<categoryId>117</categoryId>
 <price>120</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/26228/trenazher_doshkilnika_ula_kompleksniy.jpg</picture>
 <vendor>УЛА</vendor>
@@ -27783,7 +27644,7 @@
 <vendorCode>9789662849424</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-5-rokiv/trenazher-doshkilnyka-ula-uchymosia-pysaty-litery-ta-slova/</url>
 <currencyId>UAH</currencyId>
-<categoryId>116</categoryId>
+<categoryId>117</categoryId>
 <price>78</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/26229/trenazher_doshkilnika_ula_uchimosya_pisati_literi_ta_slova.jpg</picture>
 <vendor>УЛА</vendor>
@@ -27807,7 +27668,7 @@
 <vendorCode>9789662849400</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-5-rokiv/trenazher-doshkilnyka-ula-uchymosia-lichyty/</url>
 <currencyId>UAH</currencyId>
-<categoryId>116</categoryId>
+<categoryId>117</categoryId>
 <price>78</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/26230/trenazher_doshkilnika_ula_uchimosya_lichiti.jpg</picture>
 <vendor>УЛА</vendor>
@@ -27831,7 +27692,7 @@
 <vendorCode>9789662849431</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-5-rokiv/trenazher-doshkilnyka-ula-uchymosia-chytaty/</url>
 <currencyId>UAH</currencyId>
-<categoryId>116</categoryId>
+<categoryId>117</categoryId>
 <price>78</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/26231/trenazher_doshkilnika_ula_uchimosya_chitati.jpg</picture>
 <vendor>УЛА</vendor>
@@ -27855,7 +27716,7 @@
 <vendorCode>9789662849417</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-5-rokiv/trenazher-doshkilnyka-ula-uchymosia-lohichno-myslyty/</url>
 <currencyId>UAH</currencyId>
-<categoryId>116</categoryId>
+<categoryId>117</categoryId>
 <price>78</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/26232/trenazher_doshkilnika_ula_uchimosya_logichno_misliti.jpg</picture>
 <vendor>УЛА</vendor>
@@ -27903,7 +27764,7 @@
 <vendorCode>9789662849547</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/richnyi-kurs-zavdan-z-navchannia-dytyny/2-3-roky/malenkyi-rozumnyk-ula-propysy-vid-2-rokiv/</url>
 <currencyId>UAH</currencyId>
-<categoryId>113</categoryId>
+<categoryId>92</categoryId>
 <price>110</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/26234/malenkiy_rozumnik_ula_propisi_vid_2_rokiv.jpg</picture>
 <vendor>УЛА</vendor>
@@ -27926,7 +27787,7 @@
 <vendorCode>9789662849554</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/richnyi-kurs-zavdan-z-navchannia-dytyny/3-4-roky/malenkyi-rozumnyk-ula-propysy-vid-3-rokiv/</url>
 <currencyId>UAH</currencyId>
-<categoryId>114</categoryId>
+<categoryId>93</categoryId>
 <price>110</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/26235/malenkiy_rozumnik_ula_propisi_vid_3_rokiv.jpg</picture>
 <vendor>УЛА</vendor>
@@ -27949,7 +27810,7 @@
 <vendorCode>9789662849561</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/richnyi-kurs-zavdan-z-navchannia-dytyny/4-5-rokiv/malenkyi-rozumnyk-ula-propysy-vid-4-rokiv/</url>
 <currencyId>UAH</currencyId>
-<categoryId>115</categoryId>
+<categoryId>94</categoryId>
 <price>110</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/26236/malenkiy_rozumnik_ula_propisi_vid_4_rokiv.jpg</picture>
 <vendor>УЛА</vendor>
@@ -29992,7 +29853,7 @@
 <vendor>УЛА</vendor>
 <description>
 <![CDATA[Панорамка-навчалка – Я досліджую світ. 1-4 класи   Це видання охоплює базовий матеріал 1–4 класів з предмета «Я досліджую світ» та відповідає вимогам освітніх програм МОН України.  Посібник дозволить швидко відновити в пам’яті відомі правила, а також легко засвоїти нові, а отже, стане чудовим помічником для учнів початкових класів, їхніх батьків і вчителів.]]></description>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>2</quantity_in_stock>
 <param name="Автор">Сікора Ю. О.</param>
 <param name="Мова">українська</param>
 <param name="Вік">1-4 класи</param>
@@ -30005,55 +29866,8 @@
 <param name="ISBN">9789662849950</param>
 <param name="Формат, розмір">16,5×23,5 см.</param>
 <param name="Видавництво">Ула</param></offer>
-<offer id="26390" available="true" in_stock="true" selling_type="r" >
-<name>Панорамка навчалка УЛА  Англійська мова 1-4 класи</name>
-<vendorCode>9789662849967</vendorCode>
-<url>https://knigovan.com/pochatkova-shkola-nush/panoramka-navchalka-ula-anhliiska-mova-1-4-klasy/</url>
-<currencyId>UAH</currencyId>
-<categoryId>33</categoryId>
-<price>30</price>
-<picture>https://knigovan.com/image/catalog/unixml/54/26390/panoramka_navchalka_ula_angliyska_mova_1_4_klasi.jpg</picture>
-<vendor>УЛА</vendor>
-<description>
-<![CDATA[Панорамка-навчалка – Англійська мова. 1-4 класи   Це видання охоплює базовий матеріал 1–4 класів з предмета «Англійська мова» та відповідає вимогам освітніх програм МОН України.  Посібник дозволить швидко відновити в пам’яті відомі правила, а також легко засвоїти нові, а отже, стане чудовим помічником для учнів початкових класів, їхніх батьків і вчителів.]]></description>
-<quantity_in_stock>100</quantity_in_stock>
-<param name="Автор">Собчук О. С.</param>
-<param name="Мова">англійська</param>
-<param name="Вік">1-4 класи</param>
-<param name="Тип">Посібник для учня</param>
-<param name="Серія">Панорамка-навчалка</param>
-<param name="Кількість сторінок">6</param>
-<param name="Рік видання">2021</param>
-<param name="Тип паперу">офсет, кольорова</param>
-<param name="Тип обкладинки">м&apos;яка</param>
-<param name="ISBN">9789662849967</param>
-<param name="Формат, розмір">16,5×23,5 см.</param>
-<param name="Видавництво">Ула</param></offer>
-<offer id="26391" available="true" in_stock="true" selling_type="r" >
-<name>Панорамка навчалка УЛА Математика 1-4 класи</name>
-<vendorCode>9789662849936</vendorCode>
-<url>https://knigovan.com/pochatkova-shkola-nush/panoramka-navchalka-ula-matematyka-1-4-klasy/</url>
-<currencyId>UAH</currencyId>
-<categoryId>33</categoryId>
-<price>30</price>
-<picture>https://knigovan.com/image/catalog/unixml/54/26391/panoramka_navchalka_ula_matematika_1_4_klasi.jpg</picture>
-<vendor>УЛА</vendor>
-<description>
-<![CDATA[Панорамка-навчалка – Математика. 1-4 класи.   Це видання охоплює базовий матеріал 1–4 класів з предмета «Математика» та відповідає вимогам освітніх програм МОН України. Посібник дозволить швидко відновити в пам’яті відомі правила, а також легко засвоїти нові, а отже, стане чудовим помічником для учнів початкових класів, їхніх батьків і вчителів.]]></description>
-<quantity_in_stock>100</quantity_in_stock>
-<param name="Автор">Сікора Ю. О.</param>
-<param name="Предмет">Математика</param>
-<param name="Мова">українська</param>
-<param name="Вік">1-4 класи</param>
-<param name="Тип">Посібник для учня</param>
-<param name="Серія">Панорамка-навчалка</param>
-<param name="Кількість сторінок">6</param>
-<param name="Рік видання">2021</param>
-<param name="Тип паперу">офсет, кольорова</param>
-<param name="Тип обкладинки">м&apos;яка</param>
-<param name="ISBN">9789662849936</param>
-<param name="Формат, розмір">16,5×23,5 см.</param>
-<param name="Видавництво">Ула</param></offer>
+
+
 <offer id="26392" available="true" in_stock="true" selling_type="r" >
 <name>Панорамка навчалка УЛА Українська мова 1-4 класи</name>
 <vendorCode>9789662849943</vendorCode>
@@ -30065,7 +29879,7 @@
 <vendor>УЛА</vendor>
 <description>
 <![CDATA[Панорамка-навчалка – Українська мова. 1-4 класи.   Це видання охоплює базовий матеріал 1–4 класів з предмета «Українська мова» та відповідає вимогам освітніх програм МОН України.  Посібник дозволить швидко відновити в пам’яті відомі правила, а також легко засвоїти нові, а отже, стане чудовим помічником для учнів початкових класів, їхніх батьків і вчителів.]]></description>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>1</quantity_in_stock>
 <param name="Автор">Сікора Ю. О.</param>
 <param name="Мова">українська</param>
 <param name="Вік">1-4 класи</param>
@@ -30188,7 +30002,7 @@
 <vendorCode>9789662848311</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/advent-kalendar-ula-yalynka/</url>
 <currencyId>UAH</currencyId>
-<categoryId>128</categoryId>
+<categoryId>28</categoryId>
 <price>150</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/26409/advent_kalendar_ula_yalinka.jpg</picture>
 <vendor>УЛА</vendor>
@@ -30603,7 +30417,7 @@
 <vendorCode>9789662848915</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/virshyky-zahadky-ula-vyrushai-u-podorozh/</url>
 <currencyId>UAH</currencyId>
-<categoryId>139</categoryId>
+<categoryId>108</categoryId>
 <price>45</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/26433/virshiki_zagadki_ula_virushay_u_podorozh.jpg</picture>
 <vendor>УЛА</vendor>
@@ -30626,7 +30440,7 @@
 <vendorCode>9789662848922</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/virshyky-zahadky-ula-nahodui-tvarynok/</url>
 <currencyId>UAH</currencyId>
-<categoryId>139</categoryId>
+<categoryId>108</categoryId>
 <price>45</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/26434/virshiki_zagadki_ula_nagoduy_tvarinok.jpg</picture>
 <vendor>УЛА</vendor>
@@ -30649,7 +30463,7 @@
 <vendorCode>9789662848939</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/virshyky-zahadky-ula-upiznai-maliuka/</url>
 <currencyId>UAH</currencyId>
-<categoryId>139</categoryId>
+<categoryId>108</categoryId>
 <price>45</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/26435/virshiki_zagadki_ula_upiznay_malyuka.jpg</picture>
 <vendor>УЛА</vendor>
@@ -31380,54 +31194,8 @@
 <param name="ISBN">9789662848625</param>
 <param name="Формат, розмір">24×22 см</param>
 <param name="Видавництво">Ула</param></offer>
-<offer id="26467" available="true" in_stock="true" selling_type="r" >
-<name>Панорамка-фантазія УЛА Африка</name>
-<vendorCode>9789662846270</vendorCode>
-<url>https://knigovan.com/dozvillia-ihry/knyzhky-z-nalipkamy/vid-5-rokiv-2/panoramka-fantaziia-ula-afryka/</url>
-<currencyId>UAH</currencyId>
-<categoryId>128</categoryId>
-<price>36</price>
-<picture>https://knigovan.com/image/catalog/unixml/54/26467/panoramka_fantaziya_ula_afrika.jpg</picture>
-<vendor>УЛА</vendor>
-<description>
-<![CDATA[Панорамка-фантазія – Африка.   Ця книжка познайомить малюків з тваринами й краєвидами Африки, допоможе розвинути творче мислення, фантазію та кмітливість дитини, а також покращить дрібну моторику пальців рук, що сприятиме вдосконаленню мовлення.  Видання призначене для маленьких мрійників, адже за допомогою багаторазових наліпок і великих тематичних ілюстрацій дитина зможе створити власний неповторний світ. Кумедні малюнки й зручний формат неодмінно сподобаються малюкам і наповнять їхнє дозвілля неймовірними враженнями!]]></description>
-<quantity_in_stock>100</quantity_in_stock>
-<param name="Автор">Смирнова К. В.</param>
-<param name="Мова">українська</param>
-<param name="Вік">3+</param>
-<param name="Тип">Ігри з наліпками</param>
-<param name="Серія">Панорамка-фантазія</param>
-<param name="Кількість сторінок">6</param>
-<param name="Рік видання">2020</param>
-<param name="Тип паперу">кольорова</param>
-<param name="Тип обкладинки">м&apos;яка</param>
-<param name="ISBN">9789662846270</param>
-<param name="Формат, розмір">17×23 см</param>
-<param name="Видавництво">Ула</param></offer>
-<offer id="26468" available="true" in_stock="true" selling_type="r" >
-<name>Панорамка-фантазія УЛА Море</name>
-<vendorCode>9789662846300</vendorCode>
-<url>https://knigovan.com/dozvillia-ihry/knyzhky-z-nalipkamy/vid-5-rokiv-2/panoramka-fantaziia-ula-more/</url>
-<currencyId>UAH</currencyId>
-<categoryId>128</categoryId>
-<price>36</price>
-<picture>https://knigovan.com/image/catalog/unixml/54/26468/panoramka_fantaziya_ula_more.jpg</picture>
-<vendor>УЛА</vendor>
-<description>
-<![CDATA[Панорамка-фантазія – Море.   Ця книжка познайомить малюків з морськими мешканцями й підводними просторами, допоможе розвинути творче мислення, фантазію та кмітливість дитини, а також покращить дрібну моторику пальців рук, що сприятиме вдосконаленню мовлення.  Видання призначене для маленьких мрійників, адже за допомогою багаторазових наліпок і великих тематичних ілюстрацій дитина зможе створити власний неповторний світ. Кумедні малюнки й зручний формат неодмінно сподобаються малюкам і наповнять їхнє дозвілля неймовірними враженнями!]]></description>
-<quantity_in_stock>100</quantity_in_stock>
-<param name="Автор">Смирнова К. В.</param>
-<param name="Мова">українська</param>
-<param name="Вік">3+</param>
-<param name="Тип">Ігри з наліпками</param>
-<param name="Серія">Панорамка-фантазія</param>
-<param name="Кількість сторінок">6</param>
-<param name="Рік видання">2020</param>
-<param name="Тип паперу">кольорова</param>
-<param name="Тип обкладинки">м&apos;яка</param>
-<param name="ISBN">9789662846300</param>
-<param name="Формат, розмір">17×23 см</param>
-<param name="Видавництво">Ула</param></offer>
+
+
 <offer id="26469" available="true" in_stock="true" selling_type="r" >
 <name>Наліпки-розвивалки УЛА Хто мешкає в зоопарку</name>
 <vendorCode>9789662845891</vendorCode>
@@ -31625,7 +31393,7 @@
 <vendorCode>9789662849745</vendorCode>
 <url>https://knigovan.com/dozvillia-ihry/knyzhky-z-nalipkamy/hrai-nalipliai-ula-tekhnika/</url>
 <currencyId>UAH</currencyId>
-<categoryId>128</categoryId>
+<categoryId>125</categoryId>
 <price>24</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/26477/gray_naliplyay_ula_tehnika.jpg</picture>
 <vendor>УЛА</vendor>
@@ -31650,7 +31418,7 @@
 <vendorCode>9789662849714</vendorCode>
 <url>https://knigovan.com/dozvillia-ihry/knyzhky-z-nalipkamy/hrai-nalipliai-ula-pryntsesy/</url>
 <currencyId>UAH</currencyId>
-<categoryId>128</categoryId>
+<categoryId>125</categoryId>
 <price>24</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/26480/gray_naliplyay_ula_printsesi.jpg</picture>
 <vendor>УЛА</vendor>
@@ -33958,7 +33726,7 @@
 <vendorCode>9789669398109</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/lehke-navchannia-torsinh-henii-za-5-khvylyn-2/</url>
 <currencyId>UAH</currencyId>
-<categoryId>113</categoryId>
+<categoryId>92</categoryId>
 <price>89</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/26598/legke_navchannya_torsing_geniy_za_5_hvilin_2.jpg</picture>
 <vendor>Торсінг</vendor>
@@ -39590,7 +39358,7 @@
 <vendor>Торсінг</vendor>
 <description>
 <![CDATA[До Вашої уваги серія книжок для діточок "Виховання казкою"! У легкій ненавязливій формі цікаві історії допоможутьдитині подолати зайві страхи, знайти справжніх друзів і навчать увічливості і шанобливому ставленню до інших. Малюку дуже сподобаються герої цих казок. Забіяки і ледарі, боягузи і бешкетники, вони переживають неймовірні пригоди, завдяки яким стають добрими, сміливими і працелюбними. А разом з ними міняються і маленькі читачі. Як ми радуємось, коли малюк виявляє любов до близьких і бажання їм допомогти. Упевнені, якщо ця казка сподобається дитині, вона стане більш чуйною і до людей, і до тварин. І не лише тому, що очікуватиме нагороду.]]></description>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>83</quantity_in_stock>
 <param name="Автор">Чуб Н.</param>
 <param name="Мова">українська</param>
 <param name="Вік">3+</param>
@@ -41584,30 +41352,7 @@
 
 
 
-<offer id="27234" available="true" in_stock="true" selling_type="r" >
-<name>Сирна лихоманка Лотта та її катастрофи Книга 7 Школа Аліс Пантермюллер</name>
-<vendorCode>978-966-429-436-9</vendorCode>
-<url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/syrna-lykhomanka-lotta-ta-yii-katastrofy-knyha-7-shkola-alis-pantermiuller/</url>
-<currencyId>UAH</currencyId>
-<categoryId>141</categoryId>
-<price>195</price>
-<picture>https://knigovan.com/image/catalog/unixml/54/27234/sirna_lihomanka_lotta_ta_katastrofi_kniga_7_shkola_alis_pantermyuller.jpg</picture>
-<vendor>Школа</vendor>
-<description>
-<![CDATA[Сирна лихоманка Лотта та її катастрофи Книга 7  Відколи розпочався новий навчальний рік, у Лоттиному класі панує нестерпний сморід. І винен у цьому бутерброд її нового однокласника Ремі. Він родом із Франції й постійно їсть хліб із камамбером, чи як там той смердючий сир називається. На жаль, пані Кака́ло посадила Ремі прямісінько між Шаєн і Лоттою. Шаєн він навіть подобається, а ось Лотті — навпаки!!! Адже він щодня приносить їй якийсь подарунок: плюшевих котиків, футболки із сердечками і все таке. Отож Лотті треба терміново якось позбутися цього Ремі. У крайньому разі за допомогою її блокфлейти.  Ремі приїхав із Франції, буде навчатися в одному класі з Лоттою, Шаєн та Паулем. Збіг обставин? Та ні, занадто «солоденько» склалися ті обставини. Першою із Францією «познайомилася» Лотта, бо саме вона відчула смердючий запах незрозуміло чого. Як виявилося, то смердів делікатесний сир, проте це ніяк не виправдовує його, бо смердить він гірше, ніж «бомбочка-вонючка». Цю «смакоту» притягнув до школи Ремі. Та це ще не найгірше. Ремі ЗАКОХАВСЯ у Лотту. Як же усе було мило! Думаю, що усі дівчатка радіють, коли з ними стається така рожева історія. Та Лотта тільки більше дратувалася, коли чула: «Лота-а-а-ар, будь ласка», а апогею її роздратування досягало тоді, коли Ремі дарував їй якусь милу дрібничку і увесь клас був у захваті від такої романтики. Подейкують, що спільна справа зближає, налаштовує на одну хвилю та ще щось там поєднує. Ця теорія спрацювала, та не одразу. Скільки ж несмачної їжі довелося скуштувати дітлахам на тому гуртку інтернаціональної кухні! Усе ж французьке, новомодне та делікатесне! А от по-справжньому зацікавити міг тільки, уявіть собі на хвилиночку, — яблучний пиріг! Лотта його просто обожнює, після такого сеансу кулінарії вона й на вечірку до Ремі сходила, з його сестрами потоваришувала. Хоча Ремі той ще лицар, бо врятував Лотту, коли вона загубилася у музеї та не могла знайти вихід. Як вона застрибнула на Ремі, коли почула цей, вже такий рідний крик: «Лотар, ти тут?» Лотта не захотіла псувати дружбу почуттями. Тут важливо зрозуміти: хто коханий, а хто друг. Дівчинка свій висновок зробила: «З коханням треба покінчити!» Хто ж зрозуміє тих вередливих красунь?]]></description>
-<quantity_in_stock>1</quantity_in_stock>
-<param name="Автор">Аліс Пантермюллер</param>
-<param name="Мова">українська</param>
-<param name="Вік">9+</param>
-<param name="Тип">Книга</param>
-<param name="Серія">Лотта та її катастрофи</param>
-<param name="Кількість сторінок">160</param>
-<param name="Рік видання">2019</param>
-<param name="Тип паперу">офсет</param>
-<param name="Тип обкладинки">тверда</param>
-<param name="ISBN">978-966-429-436-9</param>
-<param name="Формат, розмір">210 х 140 х 20 мм</param>
-<param name="Видавництво">Школа</param></offer>
+
 
 <offer id="27236" available="true" in_stock="true" selling_type="r" >
 <name>Шкарпеткожери повертаються Книга 2 Школа Павел Шрут</name>
@@ -41900,15 +41645,15 @@
 <param name="Видавництво">Школа</param></offer>
 <offer id="27249" available="true" in_stock="true" selling_type="r" >
 <name>Зільбер Перша книга сновидінь Школа Керстін Ґір</name>
-<vendorCode>978-966-429-523-6</vendorCode>
+<vendorCode>9789664295236</vendorCode>
 <url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/literatura-dlia-pidlitkiv/zilber-persha-knyha-snovydin-shkola-kerstin-gir/</url>
 <currencyId>UAH</currencyId>
 <categoryId>142</categoryId>
 <price>500</price>
-<picture>https://knigovan.com/image/catalog/unixml/54/27249/zilber_persha_kniga_snovidin_shkola_kerstin_ir.jpg</picture>
+<picture>https://knigovan.com/image/catalog/products/27249/z-lber-persha-kniga-snovid-n-shkola-kerst-n-r-1.jpeg</picture>
 <vendor>Школа</vendor>
 <description>
-<![CDATA[Зільбер Перша книга сновидінь  Старшокласниця Лів Зільбер переїздить до Лондона і потрапляє у вихор дивовижних подій. Удень на неї чекають нова родина та престижна школа з компанією найкрутезніших старшокласників. А вночі Лів блукає довжелезним коридором із незліченною кількістю дверей. Двері ті незвичайні — то вхід у чужі сновидіння. Адже Лів володіє рідкісним даром — керувати своїми снами та потрапляти в чужі, від наймиліших солоденьких видінь до страхітливих жахіть. І де ж найцікавіше, як не у снах красунчика, що так сподобався Лів?  Якщо б мені сказали, що за допомогою сну можна подорожувати наяву, я б рази три проголосила це речення цілковитою МАЯЧНЕЮ. Лів Зільбер та її нові друзі ніколи б не взяли мене з собою, наприклад, на цвинтар і не провели б вкрай необхідний обряд. Вже встигли заплутатися? Після прочитання книги Керстін Ґір «Зільбер. Перша книга сновидінь» я маю купу питань до науковців, які вивчають сни. Тому вважаю, що потрібно детально розібратися, хто і куди саме подорожував та як у них це виходило. Як і кожна книжка, ця теж починається з досить розлогої оповіді про двох дівчаток та їх родину. Лів та Мія вже втомилися перераховувати свої переїзди, як-то кажуть, «пальців на двох руках не вистачить». Знову мандрівка, знову переїзд, нова школа, нові знайомства, нові проблеми… Ось із проблем і варто розпочати відразу. Вони починалися після слів мами: «Це задля вашого блага». Лів і уявити собі не могла, як зміниться її життя після зустрічі з Грейсоном, точніше, що трапиться після того, як вона одягне його светр й зачинить за собою зелені двері. Як це — дивитися один сон учотирьох? А може, це й не сон зовсім, а реальність?]]></description>
+<![CDATA[Зільбер Перша книга сновидінь Старшокласниця Лів Зільбер переїздить до Лондона і потрапляє у вихор дивовижних подій. Удень на неї чекають нова родина та престижна школа з компанією найкрутезніших старшокласників. А вночі Лів блукає довжелезним коридором із незліченною кількістю дверей. Двері ті незвичайні — то вхід у чужі сновидіння. Адже Лів володіє рідкісним даром — керувати своїми снами та потрапляти в чужі, від наймиліших солоденьких видінь до страхітливих жахіть. І де ж найцікавіше, як не у снах красунчика, що так сподобався Лів?  Якщо б мені сказали, що за допомогою сну можна подорожувати наяву, я б рази три проголосила це речення цілковитою МАЯЧНЕЮ. Лів Зільбер та її нові друзі ніколи б не взяли мене з собою, наприклад, на цвинтар і не провели б вкрай необхідний обряд. Вже встигли заплутатися? Після прочитання книги Керстін Ґір «Зільбер. Перша книга сновидінь» я маю купу питань до науковців, які вивчають сни. Тому вважаю, що потрібно детально розібратися, хто і куди саме подорожував та як у них це виходило. Як і кожна книжка, ця теж починається з досить розлогої оповіді про двох дівчаток та їх родину. Лів та Мія вже втомилися перераховувати свої переїзди, як-то кажуть, «пальців на двох руках не вистачить». Знову мандрівка, знову переїзд, нова школа, нові знайомства, нові проблеми… Ось із проблем і варто розпочати відразу. Вони починалися після слів мами: «Це задля вашого блага». Лів і уявити собі не могла, як зміниться її життя після зустрічі з Грейсоном, точніше, що трапиться після того, як вона одягне його светр й зачинить за собою зелені двері. Як це — дивитися один сон учотирьох? А може, це й не сон зовсім, а реальність?]]></description>
 <quantity_in_stock>100</quantity_in_stock>
 <param name="Автор">Керстін Ґір</param>
 <param name="Мова">українська</param>
@@ -41916,23 +41661,23 @@
 <param name="Тип">Книга</param>
 <param name="Серія">Зільбер</param>
 <param name="Кількість сторінок">304</param>
-<param name="Рік видання">2021</param>
-<param name="Тип паперу">офсет</param>
+<param name="Рік видання">2025</param>
+<param name="Тип паперу">офсет, чорно-білий</param>
 <param name="Тип обкладинки">тверда</param>
 <param name="ISBN">978-966-429-523-6</param>
-<param name="Формат, розмір">220 х 170 х 30 мм</param>
+<param name="Формат, розмір">223 х 170 х 30 мм</param>
 <param name="Видавництво">Школа</param></offer>
 <offer id="27250" available="true" in_stock="true" selling_type="r" >
 <name>Зільбер Друга книга сновидінь Школа Керстін Ґір</name>
-<vendorCode>978-966-429-543-4</vendorCode>
+<vendorCode>9789664295434</vendorCode>
 <url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/literatura-dlia-pidlitkiv/zilber-druha-knyha-snovydin-shkola-kerstin-gir/</url>
 <currencyId>UAH</currencyId>
 <categoryId>142</categoryId>
 <price>500</price>
-<picture>https://knigovan.com/image/catalog/unixml/54/27250/zilber_druga_kniga_snovidin_shkola_kerstin_ir.jpg</picture>
+<picture>https://knigovan.com/image/catalog/products/27250/z-lber-druga-kniga-snovid-n-shkola-kerst-n-r-1.jpeg</picture>
 <vendor>Школа</vendor>
 <description>
-<![CDATA[Зільбер Друга книга сновидінь  Допитлива та невгамовна Лів Зільбер продовжує досліджувати світ керованих снів, що тісно переплітається з її повсякденням. Довкола неї кояться дивні, захопливі та ризиковані речі. Її молодшій сестрі Мії загрожує небезпека. Лиходій ховається у довжелезних коридорах із таємничим шелестом, і ним може виявитися будь-хто: загадковий Повелитель тіней чи... хтось реальний.  Великих змін у житті героїв не відбулося. Джаспер почав навчатися в іншій школі, поїхав до Франції. Як нам відомо, Анабель визнали психічно хворою, й вона проходила реабілітацію у лікарні. Втаємничена веде свій блог, приділяючи набагато більше уваги Лів та Генрі. Тема стосунків ніколи не втратить своєї актуальності, тому підлітки швиденько розібрали стосунки на предмет «ліжка» й «кохання у чистому вигляді». Окрім цього, втаємничена продовжувала випереджати події й завжди дізнавалася про все першою. Як-от про бідолашного містера Снаґлза: його вбивство було на совісті Лів та Мії Зільбер. Життя у школі було не таким вже й солодким після цієї резонансної події. Генрі не полишав Лів й був її єдиною розрадою у той час. Флоренс більше не сиділа з ними за одним столом, Емілі із солідарності зробила так само. Ні для кого не секрет, що у складні моменти життя підтримка приходить від тих людей, які до сьогодні були для тебе поза сумнівами ворогами. До Лів та Генрі наважився приєднатися й Артур. Можна стверджувати, що Генрі не пробачив своєму «колишньому» найкращому другові всієї брехні, якої було чимало у «Першій книзі сновидінь»; особливо боляче пригадувати про підлу витівку зі склепом… Але це був просто гарний жест з боку Артура, принаймні маленький шанс укласти таке собі перемир’я. Якби ж вони тільки знали, чого можна чекати від Артура…]]></description>
+<![CDATA[Зільбер Друга книга сновидінь Допитлива та невгамовна Лів Зільбер продовжує досліджувати світ керованих снів, що тісно переплітається з її повсякденням. Довкола неї кояться дивні, захопливі та ризиковані речі. Її молодшій сестрі Мії загрожує небезпека. Лиходій ховається у довжелезних коридорах із таємничим шелестом, і ним може виявитися будь-хто: загадковий Повелитель тіней чи... хтось реальний.  Великих змін у житті героїв не відбулося. Джаспер почав навчатися в іншій школі, поїхав до Франції. Як нам відомо, Анабель визнали психічно хворою, й вона проходила реабілітацію у лікарні. Втаємничена веде свій блог, приділяючи набагато більше уваги Лів та Генрі. Тема стосунків ніколи не втратить своєї актуальності, тому підлітки швиденько розібрали стосунки на предмет «ліжка» й «кохання у чистому вигляді». Окрім цього, втаємничена продовжувала випереджати події й завжди дізнавалася про все першою. Як-от про бідолашного містера Снаґлза: його вбивство було на совісті Лів та Мії Зільбер. Життя у школі було не таким вже й солодким після цієї резонансної події. Генрі не полишав Лів й був її єдиною розрадою у той час. Флоренс більше не сиділа з ними за одним столом, Емілі із солідарності зробила так само. Ні для кого не секрет, що у складні моменти життя підтримка приходить від тих людей, які до сьогодні були для тебе поза сумнівами ворогами. До Лів та Генрі наважився приєднатися й Артур. Можна стверджувати, що Генрі не пробачив своєму «колишньому» найкращому другові всієї брехні, якої було чимало у «Першій книзі сновидінь»; особливо боляче пригадувати про підлу витівку зі склепом… Але це був просто гарний жест з боку Артура, принаймні маленький шанс укласти таке собі перемир’я. Якби ж вони тільки знали, чого можна чекати від Артура…]]></description>
 <quantity_in_stock>100</quantity_in_stock>
 <param name="Автор">Керстін Ґір</param>
 <param name="Мова">українська</param>
@@ -41940,23 +41685,23 @@
 <param name="Тип">Книга</param>
 <param name="Серія">Зільбер</param>
 <param name="Кількість сторінок">304</param>
-<param name="Рік видання">2021</param>
-<param name="Тип паперу">офсет</param>
+<param name="Рік видання">2026</param>
+<param name="Тип паперу">офсет, чорно-білий</param>
 <param name="Тип обкладинки">тверда</param>
 <param name="ISBN">978-966-429-543-4</param>
-<param name="Формат, розмір">220 х 170 х 30 мм</param>
+<param name="Формат, розмір">223 х 170 х 30 мм</param>
 <param name="Видавництво">Школа</param></offer>
 <offer id="27251" available="true" in_stock="true" selling_type="r" >
 <name>Зільбер Третя книга сновидінь Школа Керстін Ґір</name>
-<vendorCode>978-966-429-544-1</vendorCode>
+<vendorCode>9789664295441</vendorCode>
 <url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/literatura-dlia-pidlitkiv/zilber-tretia-knyha-snovydin-shkola-kerstin-gir/</url>
 <currencyId>UAH</currencyId>
 <categoryId>142</categoryId>
 <price>500</price>
-<picture>https://knigovan.com/image/catalog/unixml/54/27251/zilber_tretya_kniga_snovidin_shkola_kerstin_ir.jpg</picture>
+<picture>https://knigovan.com/image/catalog/products/27251/z-lber-tretya-kniga-snovid-n-shkola-kerst-n-r-1.jpeg</picture>
 <vendor>Школа</vendor>
 <description>
-<![CDATA[Зільбер Третя книга сновидінь  Коридор із кольоровими дверима та м’яким світлом будь-кому може видатися радісним і мирним, але не Лів Зільбер. Це місце магічне, таємниче і небезпечне... Тиша ніби підстерігає, а ще годі визначити, звідки походить те світло. Часом небезпека набуває цілком реальних обрисів: раптова холоднеча та хмара чорного пір’я попереджають про появу лиховісного володаря ночі. Хто ж він? Це і належить з’ясувати Лів та її друзям у заключній книжці популярної трилогії Керстін Ґір.]]></description>
+<![CDATA[Зільбер Третя книга сновидінь Коридор із кольоровими дверима та м’яким світлом будь-кому може видатися радісним і мирним, але не Лів Зільбер. Це місце магічне, таємниче і небезпечне... Тиша ніби підстерігає, а ще годі визначити, звідки походить те світло. Часом небезпека набуває цілком реальних обрисів: раптова холоднеча та хмара чорного пір’я попереджають про появу лиховісного володаря ночі. Хто ж він? Це і належить з’ясувати Лів та її друзям у заключній книжці популярної трилогії Керстін Ґір.]]></description>
 <quantity_in_stock>100</quantity_in_stock>
 <param name="Автор">Керстін Ґір</param>
 <param name="Мова">українська</param>
@@ -41964,11 +41709,11 @@
 <param name="Тип">Книга</param>
 <param name="Серія">Зільбер</param>
 <param name="Кількість сторінок">328</param>
-<param name="Рік видання">2019</param>
-<param name="Тип паперу">офсет</param>
+<param name="Рік видання">2026</param>
+<param name="Тип паперу">офсет, чорно-білий</param>
 <param name="Тип обкладинки">тверда</param>
 <param name="ISBN">978-966-429-544-1</param>
-<param name="Формат, розмір">220 х 170 х 27 мм</param>
+<param name="Формат, розмір">223 х 170 х 30 мм</param>
 <param name="Видавництво">Школа</param></offer>
 <offer id="27252" available="true" in_stock="true" selling_type="r" >
 <name>Барви моря Алея – дівчина води Книга 2 Школа Таня Штевнер</name>
@@ -42384,29 +42129,7 @@
 <param name="ISBN">978-966-429-577-9</param>
 <param name="Формат, розмір">170 х 170 х 20 мм</param>
 <param name="Видавництво">Школа</param></offer>
-<offer id="27276" available="true" in_stock="true" selling_type="r" >
-<name>Хто там? Школа Василь Федієнко</name>
-<vendorCode>978-966-429-678-3</vendorCode>
-<url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/knyzhky-dlia-maliukiv/khto-tam-shkola-vasyl-fediienko/</url>
-<currencyId>UAH</currencyId>
-<categoryId>138</categoryId>
-<price>550</price>
-<picture>https://knigovan.com/image/catalog/unixml/54/27276/hto_tam_shkola_vasil_fedi_nko.png</picture>
-<vendor>Школа</vendor>
-<description>
-<![CDATA[Хто там? Василь Федієнко.  Ця чудова книжка-забавка подарує вам і вашому малюкові чимало захопливих моментів. Дитина зможе «погратися в піжмурки» з тваринами, спробувати відгадати віршики-загадки, а ще збагатити свою уяву, розширити кругозір, словниковий запас тощо. Кожна сторінка познайомить малюка з різними представниками тваринного світу: з жабкою, лисичкою, ведмедиком, свинкою, котиком тощо. Перш ніж дізнатися «хто там?», прочитайте дитині коротеньку загадку, подану в римованій формі, що спонукатиме маленького читача до відповіді; після цього розгорніть лапки та роздивіться намальованого звіра. Видання подає мінімальні відомості про тварин: в якому природному середовищі вони проживають, які звуки видають, чим харчуються, які мають зовнішні характеристики тощо. У кінці цієї розвивально-розважальної картонки є спеціально виділене місце для того, щоб вставити фото вашої дитини.]]></description>
-<quantity_in_stock>100</quantity_in_stock>
-<param name="Автор">Василь Федієнко</param>
-<param name="Мова">українська</param>
-<param name="Вік">1+</param>
-<param name="Тип">Книга</param>
-<param name="Кількість сторінок">16</param>
-<param name="Рік видання">2021</param>
-<param name="Тип паперу">картон</param>
-<param name="Тип обкладинки">тверда</param>
-<param name="ISBN">978-966-429-678-3</param>
-<param name="Формат, розмір">169 х 169 х 24 мм</param>
-<param name="Видавництво">Школа</param></offer>
+
 
 <offer id="27278" available="true" in_stock="true" selling_type="r" >
 <name>Від 1 до 10 Набір карток Школа Василь Федієнко</name>
@@ -47783,29 +47506,7 @@
 <param name="Тип обкладинки">м&apos;яка</param>
 <param name="ISBN">978-966-991-155-1</param>
 <param name="Видавництво">Оріон</param></offer>
-<offer id="27753" available="true" in_stock="true" selling_type="r" >
-<name>НУШ Атлас інтегрований курс Оріон Вступ історії України та громадянської освіти 5 клас</name>
-<vendorCode>978-966-991-209-1</vendorCode>
-<url>https://knigovan.com/serednia-ta-starsha-shkola-nush/robochi-zoshyty-ta-posibnyky/nush-atlas-intehrovanyi-kurs-orion-vstup-istorii-ukrainy-ta-hromadianskoi-osvity-5-klas/</url>
-<currencyId>UAH</currencyId>
-<categoryId>47</categoryId>
-<price>100</price>
-<picture>https://knigovan.com/image/catalog/unixml/54/27753/nush_atlas_integrovaniy_kurs_orion_vstup_istori_ukra_ni_ta_gromadyansko_osviti_5_klas.jpg</picture>
-<vendor>Оріон</vendor>
-<description>
-<![CDATA[Вступ історії України та громадянської освіти НУШ 5 клас. Атлас інтегрований курс   Атлас створено відповідно до модельної навчальної програми «Вступ до історії України та громадянської освіти. 5 клас» для закладів загальної середньої освіти (автори: Бурлака О. В., Власова Н. С., Желіба О. В., Майорський В. В., Піскарьова І. О., Щупак І. Я.). У ньому реалізовано вимоги Державного стандарту базової середньої освіти (2020 р.) і втілено ідеї Нової української школи.   Підручник ознайомлює учнів з основами історії як науки про минуле людства. Він також має на меті зацікавити та розвинути інтерес до навчального курсу, сприяти осмисленню школярами подій минулого в контексті його зв’язків із сьогоденням, формуванню обрисів майбутнього. Підручник реалізує засади компетентнісно орієнтованого навчання та формує наскрізні вміння. Навчальні тексти та методичний апарат забезпечують розвиток історико-хронологічного, геопросторового, критичного і системного мислення, творчих здібностей, а також сприяють усвідомленню власних прав і гідності, формуванню поваги до прав і гідності інших людей.]]></description>
-<quantity_in_stock>100</quantity_in_stock>
-<param name="Мова">українська</param>
-<param name="Вік">5 клас</param>
-<param name="Тип">Атлас</param>
-<param name="Серія">Нова українська школа (НУШ)</param>
-<param name="Кількість сторінок">16 + вкладка 4 с; кількість карт: 25</param>
-<param name="Рік видання">2022</param>
-<param name="Тип паперу">офсет, кольорова</param>
-<param name="Тип обкладинки">м&apos;яка</param>
-<param name="ISBN">978-966-991-209-1</param>
-<param name="Формат, розмір">205х300 мм</param>
-<param name="Видавництво">Оріон</param></offer>
+
 
 <offer id="27755" available="true" in_stock="true" selling_type="r" >
 <name>НУШ Прописи Підручники і посібники Робочий зошит для формування навичок письма в широку лінію 3 клас Сапун Г.</name>
@@ -50285,7 +49986,7 @@
 <vendorCode>9786175441268</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/kalihrafiia-dlia-vidminnyka-ula-chystopysannia/</url>
 <currencyId>UAH</currencyId>
-<categoryId>95</categoryId>
+<categoryId>8</categoryId>
 <price>44</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/27919/kaligrafiya_dlya_vidminnika_ula_chistopisannya.jpg</picture>
 <vendor>УЛА</vendor>
@@ -50308,7 +50009,7 @@
 <vendorCode>9786175441251</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/kalihrafiia-dlia-vidminnyka-ula-propysy-dlia-livshi/</url>
 <currencyId>UAH</currencyId>
-<categoryId>95</categoryId>
+<categoryId>8</categoryId>
 <price>44</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/27920/kaligrafiya_dlya_vidminnika_ula_propisi_dlya_livshi.jpg</picture>
 <vendor>УЛА</vendor>
@@ -50331,7 +50032,7 @@
 <vendorCode>9786175441244</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/kalihrafiia-dlia-vidminnyka-ula-matematychni-propysy/</url>
 <currencyId>UAH</currencyId>
-<categoryId>95</categoryId>
+<categoryId>8</categoryId>
 <price>44</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/27921/kaligrafiya_dlya_vidminnika_ula_matematichni_propisi.jpg</picture>
 <vendor>УЛА</vendor>
@@ -50354,7 +50055,7 @@
 <vendorCode>9786175441237</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/kalihrafiia-dlia-vidminnyka-ula-vypravlennia-pocherku/</url>
 <currencyId>UAH</currencyId>
-<categoryId>95</categoryId>
+<categoryId>8</categoryId>
 <price>44</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/27922/kaligrafiya_dlya_vidminnika_ula_vipravlennya_pocherku.jpg</picture>
 <vendor>УЛА</vendor>
@@ -56163,7 +55864,7 @@
 
 
 <offer id="28364" available="true" in_stock="true" selling_type="r" >
-<name>Дивовижні пригоди в лісовій школі Школа Сонце серед ноч /великий шрифт/і казкова повість Всеволод Нестайко</name>
+<name>Дивовижні пригоди в лісовій школі Школа Сонце серед ночі /великий шрифт/ казкова повість Всеволод Нестайко</name>
 <vendorCode>978-966-429-879-4</vendorCode>
 <url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/literatura-vid-6-rokiv/dyvovyzhni-pryhody-v-lisovii-shkoli-shkola-sontse-sered-noch-velykyi-shryft-i-kazkova-povist-vsevolod-nestaiko/</url>
 <currencyId>UAH</currencyId>
@@ -59344,30 +59045,7 @@
 <param name="Формат, розмір">125х200 мм.</param>
 <param name="Видавництво">АССА</param></offer>
 
-<offer id="28642" available="true" in_stock="true" selling_type="r" >
-<name>НУШ Діагностичні роботи Абетка Математика 6 клас Істер</name>
-<vendorCode>9786175393765</vendorCode>
-<url>https://knigovan.com/serednia-ta-starsha-shkola-nush/robochi-zoshyty-ta-posibnyky/nush-diahnostychni-roboty-abetka-matematyka-6-klas-ister/</url>
-<currencyId>UAH</currencyId>
-<categoryId>48</categoryId>
-<price>120</price>
-<picture>https://knigovan.com/image/catalog/unixml/54/28642/nush_diagnostichni_roboti_abetka_matematika_6_klas_ister.jpg</picture>
-<vendor>Абетка</vendor>
-<description>
-<![CDATA[Математика. Діагностичні роботи. 6 клас. НУШ. Автор - Олександр Істер  Схвалено для використання в освітньому процесі експертною комісією з математики (протокол № 7 від 20 липня 2023 року) № 3.0347-2023 у Каталозі надання грифів навчальній літературі та навчальним програмам.]]></description>
-<quantity_in_stock>99</quantity_in_stock>
-<param name="Автор">Олександр Істер</param>
-<param name="Мова">українська</param>
-<param name="Вік">6 клас</param>
-<param name="Тип">Діагностичні роботи</param>
-<param name="Серія">Нова українська школа (НУШ)</param>
-<param name="Кількість сторінок">68</param>
-<param name="Рік видання">2023</param>
-<param name="Тип паперу">офсет, чорно-біла</param>
-<param name="Тип обкладинки">м&apos;яка</param>
-<param name="ISBN">9786175393765</param>
-<param name="Формат, розмір">200х260 мм.</param>
-<param name="Видавництво">Абетка</param></offer>
+
 
 <offer id="28644" available="true" in_stock="true" selling_type="r" >
 <name>НУШ Практикум з курсу &quot;Планета Земля&quot; Абетка Географія 6 клас Кобернік, Коваленко</name>
@@ -59966,7 +59644,7 @@
 <vendorCode>9786177877508</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-5-rokiv/trenazher-dlia-mozku-maliuiemo-dvoma-rukamy-5-7-rokiv-assa-nova-shkola-dlia-maliat/</url>
 <currencyId>UAH</currencyId>
-<categoryId>110</categoryId>
+<categoryId>8</categoryId>
 <price>80</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/28768/trenazher_dlya_mozku_malyu_mo_dvoma_rukami_5_7_rokiv_assa_nova_shkola_dlya_malyat.jpg</picture>
 <vendor>АССА</vendor>
@@ -60013,7 +59691,7 @@
 <vendorCode>9786178229429</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-4-rokiv/vyvchaiemo-litery-richnyi-kurs-zavdan-vid-4-kh-rokiv-assa-nova-shkola-dlia-maliat/</url>
 <currencyId>UAH</currencyId>
-<categoryId>115</categoryId>
+<categoryId>94</categoryId>
 <price>85</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/28770/vivcha_mo_literi_richniy_kurs_zavdan_vid_4_h_rokiv_assa_nova_shkola_dlya_malyat.jpg</picture>
 <vendor>АССА</vendor>
@@ -61132,29 +60810,7 @@
 
 
 
-<offer id="28958" available="true" in_stock="true" selling_type="r" >
-<name>Ігрові лабіринти. Для посидючих і непосидьків Ранок Коваль Н.М.</name>
-<vendorCode>9786170973269</vendorCode>
-<url>https://knigovan.com/dozvillia-ihry/holovolomky-krosvordy-labirynty/ihrovi-labirynty-dlia-posydiuchykh-i-neposydkiv-ranok-koval-n-m/</url>
-<currencyId>UAH</currencyId>
-<categoryId>32</categoryId>
-<price>120</price>
-<picture>https://knigovan.com/image/catalog/unixml/54/28958/igrovi_labirinti_dlya_posidyuchih_i_neposidkiv_ranok_koval_n_m.jpg</picture>
-<vendor>Ранок</vendor>
-<description>
-<![CDATA[Ігрові лабіринти. Для посидючих і непосидьків. Коваль Н.М.  Для святкових зимових вечорів презентуємо збірник «Ігрові лабіринти». Казкові герої, яскраві картинки, лабіринти на будь-який смак для посидюк та непосидьків. Кожен вечір буде зайнятий, адже у збірнику 64 сторінки завдань для кмітливих: лабіринти-намисто, сюжетні лабіринти, лабіринти на знаходження виходу, плутанки, кольорові судоку, навіть картинки-розфарбовки. І як бонус — відрізний календар очікування улюбленого свята: щодень діти розфарбовуватимуть дату у колір за бажанням. Нудно точно не буде!]]></description>
-<quantity_in_stock>1</quantity_in_stock>
-<param name="Автор">Коваль Н.М.</param>
-<param name="Мова">українська</param>
-<param name="Вік">4-7 років</param>
-<param name="Тип">Ігри для дітей</param>
-<param name="Кількість сторінок">64</param>
-<param name="Рік видання">2021</param>
-<param name="Тип паперу">кольорова</param>
-<param name="Тип обкладинки">м&apos;яка</param>
-<param name="ISBN">9786170973269</param>
-<param name="Формат, розмір">200х260 мм</param>
-<param name="Видавництво">Ранок</param></offer>
+
 <offer id="28959" available="true" in_stock="true" selling_type="r" >
 <name>Читаємо по складах. Хитрий сніг. Рівень 2 Ранок Ірина Сонечко</name>
 <vendorCode>9789667506933</vendorCode>
@@ -64933,29 +64589,7 @@
 <param name="Формат, розмір">145х215 мм</param>
 <param name="Видавництво">Школа</param></offer>
 
-<offer id="29458" available="true" in_stock="true" selling_type="r" >
-<name>Маляка і Навіжений дракон. Книга 2 Школа О.С. Дерманський</name>
-<vendorCode>9789664298404</vendorCode>
-<url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/literatura-dlia-pidlitkiv/maliaka-i-navizhenyi-drakon-knyha-2-shkola-o-s-dermanskyi/</url>
-<currencyId>UAH</currencyId>
-<categoryId>142</categoryId>
-<price>255</price>
-<picture>https://knigovan.com/image/catalog/unixml/54/29458/malyaka_i_navizheniy_drakon_kniga_2_shkola_dermanskiy_o_s.jpg</picture>
-<vendor>Школа</vendor>
-<description>
-<![CDATA[Маляка і Навіжений дракон. Книга 2. Дерманський О.С.  У цій книзі тривають неймовірні пригоди Маляки та її друзів — Драґо й Пиптика. Перед ними постало нелегке завдання: як подолати велетенського Навіженого дракона, який… ковтає бабусь? Насамперед треба виступити проти нього гуртом, вигадати щось хитромудре й застосувати всю сміливість. Тож гайда на допомогу — і перемога не забариться!]]></description>
-<quantity_in_stock>100</quantity_in_stock>
-<param name="Автор">Дерманський О.С.</param>
-<param name="Мова">українська</param>
-<param name="Вік">9-12 років</param>
-<param name="Тип">Книга</param>
-<param name="Серія">Маляка</param>
-<param name="Кількість сторінок">160</param>
-<param name="Тип паперу">офсет, кольорова</param>
-<param name="Тип обкладинки">тверда</param>
-<param name="ISBN">9789664298404</param>
-<param name="Формат, розмір">150х205 мм</param>
-<param name="Видавництво">Школа</param></offer>
+
 <offer id="29459" available="true" in_stock="true" selling_type="r" >
 <name>Кохання під зіркою Сіріуса. Книга 3 Школа Сучасна європейська підліткова книга Анна Лачина</name>
 <vendorCode>9789664295243</vendorCode>
@@ -65321,7 +64955,7 @@
 <vendorCode>9786175442548</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/richnyi-kurs-zavdan-z-navchannia-dytyny/pidhotovka-do-shkoly/pershoklasna-pidhotovka-do-shkoly-ula-matematyka-tsyfry-ta-znaky-silich/</url>
 <currencyId>UAH</currencyId>
-<categoryId>116</categoryId>
+<categoryId>117</categoryId>
 <price>65</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/29474/pershoklasna_pidgotovka_do_shkoli_ula_matematika_tsifri_ta_znaki_silich_s_o.jpg</picture>
 <vendor>УЛА</vendor>
@@ -65345,7 +64979,7 @@
 <vendorCode>9786175442531</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/richnyi-kurs-zavdan-z-navchannia-dytyny/pidhotovka-do-shkoly/pershoklasna-pidhotovka-do-shkoly-ula-matematyka-formy-ta-velychyny-silich/</url>
 <currencyId>UAH</currencyId>
-<categoryId>116</categoryId>
+<categoryId>117</categoryId>
 <price>65</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/29475/pershoklasna_pidgotovka_do_shkoli_ula_matematika_formi_ta_velichini_silich_s_o.jpg</picture>
 <vendor>УЛА</vendor>
@@ -65369,7 +65003,7 @@
 <vendorCode>9786175442524</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/richnyi-kurs-zavdan-z-navchannia-dytyny/pidhotovka-do-shkoly/pershoklasna-pidhotovka-do-shkoly-ula-matematyka-dodavannia-silich/</url>
 <currencyId>UAH</currencyId>
-<categoryId>116</categoryId>
+<categoryId>117</categoryId>
 <price>65</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/29476/pershoklasna_pidgotovka_do_shkoli_ula_matematika_dodavannya_silich_s_o.jpg</picture>
 <vendor>УЛА</vendor>
@@ -65393,7 +65027,7 @@
 <vendorCode>9786175442517</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/richnyi-kurs-zavdan-z-navchannia-dytyny/pidhotovka-do-shkoly/pershoklasna-pidhotovka-do-shkoly-ula-matematyka-vidnimannia-c-silich/</url>
 <currencyId>UAH</currencyId>
-<categoryId>116</categoryId>
+<categoryId>117</categoryId>
 <price>65</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/29477/pershoklasna_pidgotovka_do_shkoli_ula_matematika_vidnimannya_silich_s_o.jpg</picture>
 <vendor>УЛА</vendor>
@@ -66315,7 +65949,7 @@
 <vendorCode>9789669463487</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/atlasy/3-klas-2/nush-atlas-z-konturnymy-kartamy-kartohrafiia-ya-doslidzhuiu-svit-pryroda-3-4-klas/</url>
 <currencyId>UAH</currencyId>
-<categoryId>16</categoryId>
+<categoryId>10</categoryId>
 <price>115</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/29639/nush_atlas_z_konturnimi_kartami_kartografiya_ya_doslidzhuyu_svit_priroda_3_4_klas.jpg</picture>
 <vendor>Картографія</vendor>
@@ -67063,7 +66697,7 @@
 <vendorCode>9786177403448</vendorCode>
 <url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/zbirka-virshykiv-opovidan/opovidky-pro-tvaryn-belkar-knyha-opovidannia-veselka/</url>
 <currencyId>UAH</currencyId>
-<categoryId>141</categoryId>
+<categoryId>138</categoryId>
 <price>170</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/29683/opovidki_pro_tvarin_belkar_kniga_opovidannya_veselka.jpg</picture>
 <vendor>Белкар-книга</vendor>
@@ -67132,7 +66766,7 @@
 <vendorCode>9786177403325</vendorCode>
 <url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/zbirka-virshykiv-opovidan/nezvychaini-darunky-belkar-knyha-veselka/</url>
 <currencyId>UAH</currencyId>
-<categoryId>141</categoryId>
+<categoryId>138</categoryId>
 <price>170</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/29686/nezvichayni_darunki_belkar_kniga_veselka.jpg</picture>
 <vendor>Белкар-книга</vendor>
@@ -67872,7 +67506,7 @@
 <vendorCode>9789661694575</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/navchannia-hramoty-matematyka/chytaiemo-po-skladam/pan-kotskyi-belkar-knyha-kazky-chytannia-po-skladakh-prominets/</url>
 <currencyId>UAH</currencyId>
-<categoryId>141</categoryId>
+<categoryId>107</categoryId>
 <price>180</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/29722/pan_kotskiy_belkar_kniga_kazki_chitannya_po_skladah_prominets.jpg</picture>
 <vendor>Белкар-книга</vendor>
@@ -67918,7 +67552,7 @@
 <vendorCode>9789668816864</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/navchannia-hramoty-matematyka/chytaiemo-po-skladam/podorozh-u-kazku-belkar-knyha-kazky-chytannia-po-skladakh-prominets/</url>
 <currencyId>UAH</currencyId>
-<categoryId>141</categoryId>
+<categoryId>107</categoryId>
 <price>180</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/29724/podorozh_u_kazku_belkar_kniga_kazki_chitannya_po_skladah_prominets.jpg</picture>
 <vendor>Белкар-книга</vendor>
@@ -68011,7 +67645,7 @@
 <vendorCode>9789661694506</vendorCode>
 <url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/zbirka-virshykiv-opovidan/naiharnisha-mama-belkar-knyha-kazky-prominets-sukhomlynskyi/</url>
 <currencyId>UAH</currencyId>
-<categoryId>141</categoryId>
+<categoryId>138</categoryId>
 <price>180</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/29729/naygarnisha_mama_belkar_kniga_kazki_prominets_suhomlinskiy.jpg</picture>
 <vendor>Белкар-книга</vendor>
@@ -68034,7 +67668,7 @@
 <vendorCode>9789661694384</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/navchannia-hramoty-matematyka/chytaiemo-po-skladam/myshacha-rada-belkar-knyha-ukrainski-narodni-kazky-chytannia-po-skladakh-prominets/</url>
 <currencyId>UAH</currencyId>
-<categoryId>141</categoryId>
+<categoryId>107</categoryId>
 <price>180</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/29730/mishacha_rada_belkar_kniga_ukra_nski_narodni_kazki_chitannya_po_skladah_prominets.jpg</picture>
 <vendor>Белкар-книга</vendor>
@@ -68264,7 +67898,7 @@
 <vendorCode>9789668816499</vendorCode>
 <url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/zbirka-virshykiv-opovidan/nezvychaini-pryhody-i-taiemnytsi-belkar-knyha-skarbnychka-shkoliara-kostetskyi/</url>
 <currencyId>UAH</currencyId>
-<categoryId>141</categoryId>
+<categoryId>138</categoryId>
 <price>240</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/29740/nezvichayni_prigodi_i_ta_mnitsi_belkar_kniga_skarbnichka_shkolyara_kostetskiy.jpg</picture>
 <vendor>Белкар-книга</vendor>
@@ -68287,7 +67921,7 @@
 <vendorCode>9789661694445</vendorCode>
 <url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/zbirka-virshykiv-opovidan/odynytsia-z-obmanom-belkar-knyha-piatirka-z-khvostykom-super-b-z-frykadelkamy-skarbnychka-shkoliara-nestaiko/</url>
 <currencyId>UAH</currencyId>
-<categoryId>141</categoryId>
+<categoryId>138</categoryId>
 <price>336</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/29741/odinitsya_z_obmanom_belkar_kniga_p_yatirka_z_hvostikom_super_b_z_frikadelkami_skarbnichka_shkolyara_nestayko.jpg</picture>
 <vendor>Белкар-книга</vendor>
@@ -69108,7 +68742,7 @@
 <vendorCode>1210078</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-4-rokiv/komplekt-shkola-krolyka-dobryka-assa-4/</url>
 <currencyId>UAH</currencyId>
-<categoryId>110</categoryId>
+<categoryId>94</categoryId>
 <price>320</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/29799/komplekt_shkola_krolika_dobrika_assa_4.jpg</picture>
 <vendor>АССА</vendor>
@@ -69904,7 +69538,7 @@
 <vendorCode>9789669462695</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/atlasy/1-klas-2/nush-atlas-z-konturnymy-kartamy-kartohrafiia-ya-doslidzhuiu-svit-pryrodoznavstvo-1-2-klas/</url>
 <currencyId>UAH</currencyId>
-<categoryId>14</categoryId>
+<categoryId>8</categoryId>
 <price>115</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/29859/nush_atlas_z_konturnimi_kartami_kartografiya_ya_doslidzhuyu_svit_prirodoznavstvo_1_2_klas.jpg</picture>
 <vendor>Картографія</vendor>
@@ -69926,7 +69560,7 @@
 <vendorCode>1210088</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/atlasy/3-klas-2/nush-atlas-z-konturnymy-kartamy-kartohrafiia-ya-doslidzhuiu-svit-suspilstvo-istoriia-kultura-3-4-klas/</url>
 <currencyId>UAH</currencyId>
-<categoryId>16</categoryId>
+<categoryId>10</categoryId>
 <price>201</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/29860/nush_atlas_z_konturnimi_kartami_kartografiya_ya_doslidzhuyu_svit_suspilstvo_istoriya_kultura_3_4_klas.jpg</picture>
 <vendor>Картографія</vendor>
@@ -69972,7 +69606,7 @@
 <vendorCode>9789669462879</vendorCode>
 <url>https://knigovan.com/serednia-ta-starsha-shkola-nush/robochi-zoshyty-ta-posibnyky/6-klas-1/atlas-ukrainoznavstvo-5-6-klas-kartohrafiia/</url>
 <currencyId>UAH</currencyId>
-<categoryId>56</categoryId>
+<categoryId>47</categoryId>
 <price>148</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/29862/atlas_ukra_noznavstvo_5_6_klas_kartografiya.jpg</picture>
 <vendor>Картографія</vendor>
@@ -69994,7 +69628,7 @@
 <vendorCode>9789669463449</vendorCode>
 <url>https://knigovan.com/serednia-ta-starsha-shkola-nush/atlasy-ta-konturni-karty/7-klas-2/atlas-ukrainoznavstvo-7-8-klas-kartohrafiia/</url>
 <currencyId>UAH</currencyId>
-<categoryId>58</categoryId>
+<categoryId>49</categoryId>
 <price>148</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/29863/atlas_ukra_noznavstvo_7_8_klas_kartografiya.jpg</picture>
 <vendor>Картографія</vendor>
@@ -70035,7 +69669,7 @@
 <vendorCode>9786170041388</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/richnyi-kurs-zavdan-z-navchannia-dytyny/pidhotovka-do-shkoly/hotuiemos-do-shkoly-osnova-56-rokiv-pidhotovka-do-pysma-iurchenko-osnovy-hramoty-matematyka-pryroda/</url>
 <currencyId>UAH</currencyId>
-<categoryId>117</categoryId>
+<categoryId>95</categoryId>
 <price>170</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/29883/gotu_mos_do_shkoli_osnova_5_6_rokiv_pidgotovka_do_pisma_yurchenko_osnovi_gramoti_matematika_priroda.jpg</picture>
 <vendor>Основа</vendor>
@@ -71411,42 +71045,19 @@
 <param name="Видавництво">Нью Тайм</param></offer>
 
 
-<offer id="29993" available="true" in_stock="true" selling_type="r" >
-<name>Дивовижні пригоди в лісовій школі Школа Загадковий Яшка. Сонячний зайчик і Сонячний вовк Всеволод Нестайко</name>
-<vendorCode>9789664290125</vendorCode>
-<url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/dyvovyzhni-pryhody-v-lisovii-shkoli-shkola-zahadkovyi-yashka-soniachnyi-zaichyk-i-soniachnyi-vovk-vsevolod-nestaiko/</url>
-<currencyId>UAH</currencyId>
-<categoryId>138</categoryId>
-<price>380</price>
-<picture>https://knigovan.com/image/catalog/unixml/54/29993/divovizhni_prigodi_v_lisoviy_shkoli_shkola_zagadkoviy_yashka_sonyachniy_zaychik_i_sonyachniy_vovk_vsevolod_nestayko.jpg</picture>
-<vendor>Школа</vendor>
-<description>
-<![CDATA[Загадковий Яшка Сонячний зайчик і Сонячний вовк Дивовижні пригоди в лісовій школі. Всеволод Нестайко  Третя частина серії «Дивовижні пригоди в лісовій школі» Всеволода Нестайка присвячена боротьбі Косі Вуханя та Колька Колючки зі страхами. Як звичайні діти полюбляють порушувати правила, хоч це не завжди закінчується добре, вигадливі казкові герої захотіли порушити закони лісу. Тож чи зможуть друзі вберегтися від пана Крижана й не замерзнути? Чи здолають підступні плани пана Морока, Баби Яги та Бабая? Які дива трапляються на Новий рік? Хто боронитиме маленьких лісових звірят від лихої компанії? Це та багато іншого дізнаються читачі нової історії про незвичайну музичну школу з ведмежою мовою викладання. Дивовижні пригоди Косі та Колька тривають. Цього разу автор Всеволод Нестайко спрямовує читацький погляд на таємничий світ внутрішнього «Я» дитини. Бажання зазирнути крізь шпаринку, щось дізнатися, підгледіти змушує навіть не послухатися батьків, хоча в такому дослідженні може виявлятися сила духу та справжня віддана дружба. У першій частині «Загадковий Яшка» читач матиме змогу помандрувати в чарівний ліс напередодні Нового року. Кося Вухань та Колько Колючка домовилися заздалегідь зустрічати свято разом, та згодом друзі потрапили у халепу. Їжачки у цей період мають бути в зимовій сплячці, а Колько порушує закон для того, щоб побачити славетних Діда Мороза, Снігуроньку та зустріти свято з найкращим другом. Маленьким читачам буде цікаво дізнатися про те, що загрожувало Косі та Колькові? Чи вдасться їм зустрітися із Дідом Морозом та Снігуронькою? Які подарунки отримають звірята? Хто все ж таки допоможе маленьким шукачам пригод у скрутну хвилину? У наступній частині «Сонячний зайчик і Сонячний вовк» до світу лісових жителів з лиходійськими задумами потрапляють Начальник Канцелярії Нічних Кошмарів пан Морок, Баба Яга та Бабай. Вони вигадують план, як залякати всіх учнів лісової школи, щоб ті боялися вчитися та не змогли стати розумними. «Освіта! Знання! Це ж найбільша для нас небезпека! — вигукнула Баба Яга. — Освічені й розумні в нас же не вірять! Ми для них просто не існуємо!» Зайченя Кося Вухань та їжачок Колько Колючка з допомогою нового друга Сонячного зайчика боротимуться з кампанією по залякуванню школярів. Яку владу має сила темряви над страхами? Як перемогти те, що може злякати? Й чи варто взагалі боятися? На ці та інші питання малята отримають відповіді з книги «Загадковий Яшка. Сонячний зайчик і Сонячний вовк».]]></description>
-<quantity_in_stock>1</quantity_in_stock>
-<param name="Автор">В. Нестайко</param>
-<param name="Мова">українська</param>
-<param name="Вік">6+</param>
-<param name="Тип">Книга</param>
-<param name="Серія">Дитячий бестселер. Дивовижні пригоди в лісовій школі</param>
-<param name="Кількість сторінок">128</param>
-<param name="Рік видання">2024</param>
-<param name="Тип паперу">офсет, кольорова</param>
-<param name="Тип обкладинки">тверда</param>
-<param name="ISBN">9789664290125</param>
-<param name="Формат, розмір">240 х 170 х 14 мм</param>
-<param name="Видавництво">Школа</param></offer>
+
 <offer id="29994" available="true" in_stock="true" selling_type="r" >
 <name>Дивовижні пригоди в лісовій школі Школа Таємний агент Порча і козак Морозенко. Таємниці лісею &quot;Кондор&quot; Всеволод Нестайко</name>
 <vendorCode>9789664290132</vendorCode>
-<url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/knyzhky-dlia-maliukiv/dyvovyzhni-pryhody-v-lisovii-shkoli-shkola-taiemnyi-ahent-porcha-i-kozak-morozenko-taiemnytsi-liseiu-kondor-vsevolod-nestaiko/</url>
+<url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/literatura-vid-6-rokiv/dyvovyzhni-pryhody-v-lisovii-shkoli-shkola-taiemnyi-ahent-porcha-i-kozak-morozenko-taiemnytsi-liseiu-kondor-vsevolod-nestaiko/</url>
 <currencyId>UAH</currencyId>
-<categoryId>138</categoryId>
+<categoryId>141</categoryId>
 <price>380</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/29994/divovizhni_prigodi_v_lisoviy_shkoli_shkola_ta_mniy_agent_porcha_i_kozak_morozenko_ta_mnitsi_liseyu_kondor_vsevolod_nestayko.jpg</picture>
 <vendor>Школа</vendor>
 <description>
 <![CDATA[Таємний агент Порча і козак Морозенко Таємниці лісею Кондор Дивовижні пригоди в лісовій школі. Всеволод Нестайко.  В останній книзі «Таємний агент Порча і козак Морозенко. Таємниці Лісею “Кондор”» серії «Дивовижні пригоди в лісовій школі» зло завдає чергового удару, тож уся надія на порятунок знову покладається на казкових лісових школярів. Чи вистачить сил в учнів для подолання величезної лісової катастрофи? Історія присвячена чудодійним перевтіленням, які стали можливими завдяки таємничим пригодам звірят. Адже саме під час мандрівок стає зрозумілим, хто на що здатен, формується характер та виникає усвідомлення цінності справжньої дружби. Видання «Таємний агент Порча і козак Морозенко. Таємниці Лісею “Кондор”» із серії «Дивовижні пригоди в лісовій школі» видатного українського письменника Всеволода Нестайка знову дивуватиме різноманіттям образів й тем та винахідливістю персонажів. Як і попередні частини, остання книга поділена на 2 історії відповідно. Після довгих зимових канікул усі діти лісових мешканців з нетерпінням чекали весну та початок навчального року, адже їм так багато потрібно розповісти один одному. Але темрява та лиходії підстерігають напоготові у вдалу мить влаштувати свої капості. З настанням весни мешканців казкового лісу чекали деякі неприємності. Пан Морок, Баба Яга та Бабай заручилися підтримкою Гнилая Псувайовича Порчі та вирішили зіпсувати початок навчального року дітлахам та їх батькам. Потрібно бути відважним, щоб вирушити в далеку подорож, шукаючи допомоги. Книга розповість читачам, хто спромігся відшукати правду й знайшов вихід зі скрутної ситуації, що виникла в казковому лісі. Адже з чуйним серцем та добрими намірами можна бути впевненим у своїх силах й долати будь-які негаразди. Наостанок Всеволод Нестайко розповідає про організацію ще одного дивовижного навчального закладу — Лісею «Кондор» з орлиною мовою викладання. Маленький книголюб дізнається, що недобре вередувати й з усіх кепкувати, а щоб знайти справжніх друзів, не варто вихвалятися досягненнями батьків, натомість краще бути щирим та дружелюбним. Дивовижні перетворення, що сталися з Грифою, та інші цікавинки чекають читачів на сторінках книги «Таємний агент Порча і козак Морозенко. Таємниці Лісею “Кондор”».]]></description>
-<quantity_in_stock>99</quantity_in_stock>
+<quantity_in_stock>1</quantity_in_stock>
 <param name="Автор">В. Нестайко</param>
 <param name="Мова">українська</param>
 <param name="Вік">6+</param>
@@ -72602,7 +72213,7 @@
 <vendorCode>9786175442845</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/richnyi-kurs-zavdan-z-navchannia-dytyny/pidhotovka-do-shkoly/pershoklasna-pidhotovka-do-shkoly-ula-ya-doslidzhuiu-svit-na-fermi/</url>
 <currencyId>UAH</currencyId>
-<categoryId>117</categoryId>
+<categoryId>95</categoryId>
 <price>65</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/30120/pershoklasna_pidgotovka_do_shkoli_ula_ya_doslidzhuyu_svit_na_fermi.jpg</picture>
 <vendor>УЛА</vendor>
@@ -72626,7 +72237,7 @@
 <vendorCode>9786175442852</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/richnyi-kurs-zavdan-z-navchannia-dytyny/pidhotovka-do-shkoly/pershoklasna-pidhotovka-do-shkoly-ula-ya-doslidzhuiu-svit-udoma/</url>
 <currencyId>UAH</currencyId>
-<categoryId>117</categoryId>
+<categoryId>95</categoryId>
 <price>65</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/30121/pershoklasna_pidgotovka_do_shkoli_ula_ya_doslidzhuyu_svit_udoma.jpg</picture>
 <vendor>УЛА</vendor>
@@ -72650,7 +72261,7 @@
 <vendorCode>9786175442869</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/richnyi-kurs-zavdan-z-navchannia-dytyny/pidhotovka-do-shkoly/pershoklasna-pidhotovka-do-shkoly-ula-ya-doslidzhuiu-svit-u-lisi/</url>
 <currencyId>UAH</currencyId>
-<categoryId>117</categoryId>
+<categoryId>95</categoryId>
 <price>65</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/30122/pershoklasna_pidgotovka_do_shkoli_ula_ya_doslidzhuyu_svit_u_lisi.jpg</picture>
 <vendor>УЛА</vendor>
@@ -72674,7 +72285,7 @@
 <vendorCode>9786175442876</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/richnyi-kurs-zavdan-z-navchannia-dytyny/pidhotovka-do-shkoly/pershoklasna-pidhotovka-do-shkoly-ula-ya-doslidzhuiu-svit-u-misti/</url>
 <currencyId>UAH</currencyId>
-<categoryId>117</categoryId>
+<categoryId>95</categoryId>
 <price>65</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/30123/pershoklasna_pidgotovka_do_shkoli_ula_ya_doslidzhuyu_svit_u_misti.jpg</picture>
 <vendor>УЛА</vendor>
@@ -72911,30 +72522,7 @@
 <param name="Видавництво">Торсiнг</param></offer>
 
 
-<offer id="30135" available="true" in_stock="true" selling_type="r" >
-<name>Книга Пітер Пен Повна версія Школа Джеймс Метью Баррі</name>
-<vendorCode>9789664290750</vendorCode>
-<url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/literatura-dlia-pidlitkiv/knyha-piter-pen-povna-versiia-shkola-dzheims-metiu-barri/</url>
-<currencyId>UAH</currencyId>
-<categoryId>142</categoryId>
-<price>500</price>
-<picture>https://knigovan.com/image/catalog/unixml/54/30135/kniga_piter_pen_povna_versiya_shkola_dzheyms_metyu_barri.jpg</picture>
-<vendor>Школа</vendor>
-<description>
-<![CDATA[Пітер Пен. Повна версія. Джеймс Метью Баррі. Найулюбленіша книжка мільйонів дітей по всьому світу!  Ця книга запрошує малих і великих читачів у дивовижну подорож до острова Небувандії - країни вічного дитинства. А дивовижна ця подорож хоча б тому, що летіти треба самим. Зробити це дуже легко - варто лише уявити собі прекрасний острів. Там на вас чекають загублені хлопчаки із їхнім ватажком - Пітером Пеном, чванькувата фея Дзинька, скрадливі індіанці та підступні пірати. Та найдужче слід боятися капітана Гака, який замість руки має страшний залізний пазур! А ще там є гості: дівчинка Венді та двоє її братиків. Тож у такому товаристві точно буде весело.]]></description>
-<quantity_in_stock>100</quantity_in_stock>
-<param name="Автор">Джеймс Метью Баррі</param>
-<param name="Мова">українська</param>
-<param name="Вік">молодший шкільний</param>
-<param name="Тип">Книга</param>
-<param name="Серія">Дитячий бестселер</param>
-<param name="Кількість сторінок">224</param>
-<param name="Рік видання">2024</param>
-<param name="Тип паперу">офсет, кольорова</param>
-<param name="Тип обкладинки">тверда</param>
-<param name="ISBN">978-966-429-075-0</param>
-<param name="Формат, розмір">242 х 170 х 20 мм</param>
-<param name="Видавництво">Школа</param></offer>
+
 <offer id="30136" available="true" in_stock="true" selling_type="r" >
 <name>Книга Всі добрі люди – одна сім`я Школа Василь Сухомлинський</name>
 <vendorCode>9789664297308</vendorCode>
@@ -73469,7 +73057,7 @@
 <vendorCode>9786175442999</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/richnyi-kurs-zavdan-z-navchannia-dytyny/pidhotovka-do-shkoly/litnia-pidhotovka-do-shkoly-ula-anhliiska-mova-90-zavdan-na-90-dniv-z-nalipkamy/</url>
 <currencyId>UAH</currencyId>
-<categoryId>110</categoryId>
+<categoryId>116</categoryId>
 <price>86</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/30167/litnya_pidgotovka_do_shkoli_ula_angliyska_mova_90_zavdan_na_90_dniv_z_nalipkami.jpg</picture>
 <vendor>УЛА</vendor>
@@ -73492,7 +73080,7 @@
 <vendorCode>9786175443002</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/richnyi-kurs-zavdan-z-navchannia-dytyny/pidhotovka-do-shkoly/litnia-pidhotovka-do-shkoly-ula-kmitlyva-matematyka-90-zavdan-na-90-dniv-z-nalipkamy/</url>
 <currencyId>UAH</currencyId>
-<categoryId>116</categoryId>
+<categoryId>117</categoryId>
 <price>86</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/30168/litnya_pidgotovka_do_shkoli_ula_kmitliva_matematika_90_zavdan_na_90_dniv_z_nalipkami.jpg</picture>
 <vendor>УЛА</vendor>
@@ -73515,7 +73103,7 @@
 <vendorCode>9786175443019</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/richnyi-kurs-zavdan-z-navchannia-dytyny/pidhotovka-do-shkoly/litnia-pidhotovka-do-shkoly-ula-lohichne-myslennia-90-zavdan-na-90-dniv-z-nalipkamy/</url>
 <currencyId>UAH</currencyId>
-<categoryId>116</categoryId>
+<categoryId>117</categoryId>
 <price>86</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/30169/litnya_pidgotovka_do_shkoli_ula_logichne_mislennya_90_zavdan_na_90_dniv_z_nalipkami.jpg</picture>
 <vendor>УЛА</vendor>
@@ -73538,7 +73126,7 @@
 <vendorCode>9786175443026</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/richnyi-kurs-zavdan-z-navchannia-dytyny/pidhotovka-do-shkoly/litnia-pidhotovka-do-shkoly-ula-pershe-chytannia-90-zavdan-na-90-dniv-z-nalipkamy/</url>
 <currencyId>UAH</currencyId>
-<categoryId>116</categoryId>
+<categoryId>117</categoryId>
 <price>86</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/30170/litnya_pidgotovka_do_shkoli_ula_pershe_chitannya_90_zavdan_na_90_dniv_z_nalipkami.jpg</picture>
 <vendor>УЛА</vendor>
@@ -73561,7 +73149,7 @@
 <vendorCode>9786175443033</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/richnyi-kurs-zavdan-z-navchannia-dytyny/pidhotovka-do-shkoly/litnia-pidhotovka-do-shkoly-ula-pidhotovchi-propysy-90-zavdan-na-90-dniv-z-nalipkamy/</url>
 <currencyId>UAH</currencyId>
-<categoryId>116</categoryId>
+<categoryId>117</categoryId>
 <price>86</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/30171/litnya_pidgotovka_do_shkoli_ula_pidgotovchi_propisi_90_zavdan_na_90_dniv_z_nalipkami.jpg</picture>
 <vendor>УЛА</vendor>
@@ -73584,7 +73172,7 @@
 <vendorCode>9786175443040</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/richnyi-kurs-zavdan-z-navchannia-dytyny/pidhotovka-do-shkoly/litnia-pidhotovka-do-shkoly-ula-svit-navkolo-mene-90-zavdan-na-90-dniv-z-nalipkamy/</url>
 <currencyId>UAH</currencyId>
-<categoryId>116</categoryId>
+<categoryId>117</categoryId>
 <price>86</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/30172/litnya_pidgotovka_do_shkoli_ula_svit_navkolo_mene_90_zavdan_na_90_dniv_z_nalipkami.jpg</picture>
 <vendor>УЛА</vendor>
@@ -81706,7 +81294,7 @@
 <vendorCode>9786175443644</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/richnyi-kurs-zavdan-z-navchannia-dytyny/pidhotovka-do-shkoly/pershoklasna-pidhotovka-do-shkoly-ula-lohika-pam-iat-i-myslennia-silich/</url>
 <currencyId>UAH</currencyId>
-<categoryId>116</categoryId>
+<categoryId>117</categoryId>
 <price>65</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/30740/pershoklasna_pidgotovka_do_shkoli_ula_logika_pam_yat_i_mislennya_silich.jpg</picture>
 <vendor>УЛА</vendor>
@@ -81730,7 +81318,7 @@
 <vendorCode>9786175443651</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/richnyi-kurs-zavdan-z-navchannia-dytyny/pidhotovka-do-shkoly/pershoklasna-pidhotovka-do-shkoly-ula-lohika-mirkuvannia-ta-uvaha-silich/</url>
 <currencyId>UAH</currencyId>
-<categoryId>116</categoryId>
+<categoryId>117</categoryId>
 <price>65</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/30741/pershoklasna_pidgotovka_do_shkoli_ula_logika_mirkuvannya_ta_uvaga_silich.jpg</picture>
 <vendor>УЛА</vendor>
@@ -81754,7 +81342,7 @@
 <vendorCode>9786175443668</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/richnyi-kurs-zavdan-z-navchannia-dytyny/pidhotovka-do-shkoly/pershoklasna-pidhotovka-do-shkoly-ula-lohika-uvaha-ta-pam-iat-silich/</url>
 <currencyId>UAH</currencyId>
-<categoryId>116</categoryId>
+<categoryId>117</categoryId>
 <price>65</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/30742/pershoklasna_pidgotovka_do_shkoli_ula_logika_uvaga_ta_pam_yat_silich.jpg</picture>
 <vendor>УЛА</vendor>
@@ -81778,7 +81366,7 @@
 <vendorCode>9786175443675</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/richnyi-kurs-zavdan-z-navchannia-dytyny/pidhotovka-do-shkoly/pershoklasna-pidhotovka-do-shkoly-ula-lohika-uiava-ta-uvaha-silich/</url>
 <currencyId>UAH</currencyId>
-<categoryId>116</categoryId>
+<categoryId>117</categoryId>
 <price>65</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/30743/pershoklasna_pidgotovka_do_shkoli_ula_logika_uyava_ta_uvaga_silich.jpg</picture>
 <vendor>УЛА</vendor>
@@ -81897,7 +81485,7 @@
 <vendorCode>9786175443682</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/zavdannia-5-khvylynky-ula-richnyi-kurs-dlia-ditei-3-silich/</url>
 <currencyId>UAH</currencyId>
-<categoryId>114</categoryId>
+<categoryId>93</categoryId>
 <price>130</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/30748/zavdannya_5_hvilinki_ula_richniy_kurs_dlya_ditey_3_silich.jpg</picture>
 <vendor>УЛА</vendor>
@@ -81921,7 +81509,7 @@
 <vendorCode>9786175443699</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/zavdannia-5-khvylynky-ula-richnyi-kurs-dlia-ditei-4-silich/</url>
 <currencyId>UAH</currencyId>
-<categoryId>115</categoryId>
+<categoryId>94</categoryId>
 <price>130</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/30749/zavdannya_5_hvilinki_ula_richniy_kurs_dlya_ditey_4_silich.jpg</picture>
 <vendor>УЛА</vendor>
@@ -81945,7 +81533,7 @@
 <vendorCode>9786175443705</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/zavdannia-5-khvylynky-ula-richnyi-kurs-dlia-ditei-5-silich/</url>
 <currencyId>UAH</currencyId>
-<categoryId>117</categoryId>
+<categoryId>95</categoryId>
 <price>130</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/30750/zavdannya_5_hvilinki_ula_richniy_kurs_dlya_ditey_5_silich.jpg</picture>
 <vendor>УЛА</vendor>
@@ -84858,7 +84446,7 @@
 <vendorCode>9786175443750</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/kalihrafichnyi-trenazher-ula-rozvyvaiemo-navychky-pysma-propysy-zavdannia-nalipky/</url>
 <currencyId>UAH</currencyId>
-<categoryId>95</categoryId>
+<categoryId>8</categoryId>
 <price>46</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/30990/kaligrafichniy_trenazher_ula_rozviva_mo_navichki_pisma_propisi_zavdannya_nalipki.jpg</picture>
 <vendor>УЛА</vendor>
@@ -84881,7 +84469,7 @@
 <vendorCode>9786175443743</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/kalihrafichnyi-trenazher-ula-vpravy-dlia-harnoho-pocherku-propysy-zavdannia-nalipky/</url>
 <currencyId>UAH</currencyId>
-<categoryId>95</categoryId>
+<categoryId>8</categoryId>
 <price>46</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/30991/kaligrafichniy_trenazher_ula_vpravi_dlya_garnogo_pocherku_propisi_zavdannya_nalipki.jpg</picture>
 <vendor>УЛА</vendor>
@@ -84904,7 +84492,7 @@
 <vendorCode>9786175443736</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/kalihrafichnyi-trenazher-ula-pyshemo-tsyfry-y-obchysliuiemo-propysy-zavdannia-nalipky/</url>
 <currencyId>UAH</currencyId>
-<categoryId>95</categoryId>
+<categoryId>8</categoryId>
 <price>46</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/30992/kaligrafichniy_trenazher_ula_pishemo_tsifri_y_obchislyu_mo_propisi_zavdannya_nalipki.jpg</picture>
 <vendor>УЛА</vendor>
@@ -84927,7 +84515,7 @@
 <vendorCode>9786175443729</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/kalihrafichnyi-trenazher-ula-pyshemo-bukvy-y-slova-propysy-zavdannia-nalipky/</url>
 <currencyId>UAH</currencyId>
-<categoryId>95</categoryId>
+<categoryId>8</categoryId>
 <price>46</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/30993/kaligrafichniy_trenazher_ula_pishemo_bukvi_y_slova_propisi_zavdannya_nalipki.jpg</picture>
 <vendor>УЛА</vendor>
@@ -86106,7 +85694,7 @@
 <vendorCode>9786177403493</vendorCode>
 <url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/zbirka-virshykiv-opovidan/opovidky-z-babusynykh-klubochkiv-belkar-knyha-svit-kazky-n-trishch/</url>
 <currencyId>UAH</currencyId>
-<categoryId>141</categoryId>
+<categoryId>138</categoryId>
 <price>380</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/31109/opovidki_z_babusinih_klubochkiv_belkar_kniga_svit_kazki_n_trishch.jpg</picture>
 <vendor>Белкар-книга</vendor>
@@ -87615,7 +87203,7 @@
 <vendorCode>9786175444191</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/richnyi-kurs-zavdan-z-navchannia-dytyny/4-5-rokiv/malenkyi-rozumnyk-ula-velyka-knyha-testiv-dlia-doshkilniat-4-5-rokiv-silich/</url>
 <currencyId>UAH</currencyId>
-<categoryId>115</categoryId>
+<categoryId>94</categoryId>
 <price>110</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/31192/malenkiy_rozumnik_ula_velika_kniga_testiv_dlya_doshkilnyat_4_5_rokiv_silich.jpg</picture>
 <vendor>УЛА</vendor>
@@ -87639,7 +87227,7 @@
 <vendorCode>9786175444184</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/richnyi-kurs-zavdan-z-navchannia-dytyny/3-4-roky/malenkyi-rozumnyk-ula-velyka-knyha-testiv-dlia-ditei-3-4-roky-silich/</url>
 <currencyId>UAH</currencyId>
-<categoryId>114</categoryId>
+<categoryId>93</categoryId>
 <price>110</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/31193/malenkiy_rozumnik_ula_velika_kniga_testiv_dlya_ditey_3_4_roki_silich.jpg</picture>
 <vendor>УЛА</vendor>
@@ -87663,7 +87251,7 @@
 <vendorCode>9786175444177</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/richnyi-kurs-zavdan-z-navchannia-dytyny/2-3-roky/malenkyi-rozumnyk-ula-velyka-knyha-testiv-dlia-maliat-2-3-roky-silich/</url>
 <currencyId>UAH</currencyId>
-<categoryId>113</categoryId>
+<categoryId>92</categoryId>
 <price>110</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/31194/malenkiy_rozumnik_ula_velika_kniga_testiv_dlya_malyat_2_3_roki_silich.jpg</picture>
 <vendor>УЛА</vendor>
@@ -89574,7 +89162,7 @@
 <vendorCode>9786175444313</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/navchannia-hramoty-matematyka/chytannia/ya-vchusia-chytaty-6-ula-hraius-i-rozvyvaius-100-nalipok-silich-s-o/</url>
 <currencyId>UAH</currencyId>
-<categoryId>128</categoryId>
+<categoryId>95</categoryId>
 <price>40</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/31293/ya_vchusya_chitati_6_ula_grayus_i_rozvivayus_100_nalipok_silich_s_o.jpg</picture>
 <vendor>УЛА</vendor>
@@ -90202,7 +89790,7 @@
 <vendorCode>9786175444412</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/richnyi-kurs-zavdan-z-navchannia-dytyny/pidhotovka-do-shkoly/pershoklasna-pidhotovka-do-shkoly-ula-propysy-linii-ta-vizerunky-silich/</url>
 <currencyId>UAH</currencyId>
-<categoryId>116</categoryId>
+<categoryId>117</categoryId>
 <price>65</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/31351/pershoklasna_pidgotovka_do_shkoli_ula_propisi_lini_ta_vizerunki_silich.jpg</picture>
 <vendor>УЛА</vendor>
@@ -90226,7 +89814,7 @@
 <vendorCode>9786175444429</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/richnyi-kurs-zavdan-z-navchannia-dytyny/pidhotovka-do-shkoly/pershoklasna-pidhotovka-do-shkoly-ula-propysy-litery-silich/</url>
 <currencyId>UAH</currencyId>
-<categoryId>116</categoryId>
+<categoryId>117</categoryId>
 <price>65</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/31352/pershoklasna_pidgotovka_do_shkoli_ula_propisi_literi_silich.jpg</picture>
 <vendor>УЛА</vendor>
@@ -90250,7 +89838,7 @@
 <vendorCode>9786175444436</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/richnyi-kurs-zavdan-z-navchannia-dytyny/pidhotovka-do-shkoly/pershoklasna-pidhotovka-do-shkoly-ula-propysy-fihury-ta-predmety-silich/</url>
 <currencyId>UAH</currencyId>
-<categoryId>116</categoryId>
+<categoryId>117</categoryId>
 <price>65</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/31353/pershoklasna_pidgotovka_do_shkoli_ula_propisi_figuri_ta_predmeti_silich.jpg</picture>
 <vendor>УЛА</vendor>
@@ -90274,7 +89862,7 @@
 <vendorCode>9786175444443</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/richnyi-kurs-zavdan-z-navchannia-dytyny/pidhotovka-do-shkoly/pershoklasna-pidhotovka-do-shkoly-ula-propysy-shtrykhuvannia-silich/</url>
 <currencyId>UAH</currencyId>
-<categoryId>116</categoryId>
+<categoryId>117</categoryId>
 <price>65</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/31354/pershoklasna_pidgotovka_do_shkoli_ula_propisi_shtrihuvannya_silich.jpg</picture>
 <vendor>УЛА</vendor>
@@ -92538,7 +92126,7 @@
 <vendorCode>9786170043726</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/navchannia-hramoty-matematyka/chytannia/khrestomatiia-dlia-chytannia-tvory-dlia-ditei-osnova-dlia-ditei-3-6-rokiv/</url>
 <currencyId>UAH</currencyId>
-<categoryId>139</categoryId>
+<categoryId>108</categoryId>
 <price>290</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/31542/hrestomatiya_dlya_chitannya_tvori_dlya_ditey_osnova_dlya_ditey_3_6_rokiv.jpg</picture>
 <vendor>Основа</vendor>
@@ -95083,7 +94671,7 @@
 <vendorCode>1210157</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/richnyi-kurs-zavdan-z-navchannia-dytyny/5-6-rokiv/komplekt-uspishnyi-start-5-shkola-osobystist-dytyny-ta-sotsium-movlennia-ta-kultura-spilkuvannia-matematyka-ta-elementarna-lohika-pysmo-ta-dribna-motoryka-litery-ta-pochatok-chytannia-pryroda-ta-okhorona-dovkillia-myslennia-uvaha-ta-pamiat/</url>
 <currencyId>UAH</currencyId>
-<categoryId>116</categoryId>
+<categoryId>117</categoryId>
 <price>875</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/31678/komplekt_uspishniy_start_5_shkola_osobistist_ditini_ta_sotsium_movlennya_ta_kultura_spilkuvannya_matematika_ta_elementarna_logika_pismo_ta_dribna_motorika_literi_ta_pochatok_chitan.jpg</picture>
 <vendor>Школа</vendor>
@@ -100576,7 +100164,7 @@
 <vendorCode>9786170959249</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-5-rokiv/startuiemo-razom-lohichni-vpravy-zoshyt-dlia-ditei-5-7-rokiv-krok-do-nush-ranok-vashchenko-o-l/</url>
 <currencyId>UAH</currencyId>
-<categoryId>110</categoryId>
+<categoryId>8</categoryId>
 <price>75</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/31975/startu_mo_razom_logichni_vpravi_zoshit_dlya_ditey_5_7_rokiv_krok_do_nush_ranok_vashchenko_o_l.jpg</picture>
 <vendor>Ранок</vendor>
@@ -100600,7 +100188,7 @@
 <vendorCode>9786170959256</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-5-rokiv/startuiemo-razom-usna-lichba-zoshyt-dlia-ditei-5-7-rokiv-krok-do-nush-ranok-vashchenko-o-l/</url>
 <currencyId>UAH</currencyId>
-<categoryId>110</categoryId>
+<categoryId>8</categoryId>
 <price>75</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/31976/startu_mo_razom_usna_lichba_zoshit_dlya_ditey_5_7_rokiv_krok_do_nush_ranok_vashchenko_o_l.jpg</picture>
 <vendor>Ранок</vendor>
@@ -100624,7 +100212,7 @@
 <vendorCode>9786170959195</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-5-rokiv/startuiemo-razom-bukvy-zvuky-ta-sklady-zoshyt-dlia-ditei-5-7-rokiv-krok-do-nush-ranok-vashchenko-o-l/</url>
 <currencyId>UAH</currencyId>
-<categoryId>110</categoryId>
+<categoryId>8</categoryId>
 <price>75</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/31977/startu_mo_razom_bukvi_zvuki_ta_skladi_zoshit_dlya_ditey_5_7_rokiv_krok_do_nush_ranok_vashchenko_o_l.jpg</picture>
 <vendor>Ранок</vendor>
@@ -103487,7 +103075,7 @@
 <vendorCode>9786175444962</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-4-rokiv/propysy-asotsiatsii-ula-ukrainska-abetka-s-silich/</url>
 <currencyId>UAH</currencyId>
-<categoryId>127</categoryId>
+<categoryId>94</categoryId>
 <price>65</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/32176/propisi_asotsiatsi_ula_ukra_nska_abetka_silich_s.jpg</picture>
 <vendor>УЛА</vendor>
@@ -103511,7 +103099,7 @@
 <vendorCode>9786175444979</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-4-rokiv/propysy-asotsiatsii-ula-tsyfry-ta-fihury-s-silich/</url>
 <currencyId>UAH</currencyId>
-<categoryId>127</categoryId>
+<categoryId>94</categoryId>
 <price>65</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/32177/propisi_asotsiatsi_ula_tsifri_ta_figuri_silich_s.jpg</picture>
 <vendor>УЛА</vendor>
@@ -103922,7 +103510,7 @@
 <vendor>Оріон</vendor>
 <description>
 <![CDATA[Я досліджую світ 2 клас НУШ. Робочий зошит (2 частина) Робочий зошит з предмета Я досліджую світ, Частина 2 (до підручника Грущинська І.В.). Зошит є складовою частиною НМК до підручника Я досліджую світ 2 клас Частина 2 авторів І.В, Грущинської, З.М.Хитрої]]></description>
-<quantity_in_stock>6</quantity_in_stock>
+<quantity_in_stock>2</quantity_in_stock>
 <param name="Автор">Ірина Грущинська, Зоя Хитра</param>
 <param name="Предмет">Я досліджую світ</param>
 <param name="Мова">українська</param>
@@ -106451,54 +106039,8 @@
 <param name="Формат, розмір">240х215 мм</param>
 <param name="Видавництво">Ранок</param></offer>
 
-<offer id="32362" available="true" in_stock="true" selling_type="r" >
-<name>Диво-джунглі. Рухомі картинки Ранок Ірина Сонечко</name>
-<vendorCode>9789667495497</vendorCode>
-<url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/knyzhky-dlia-maliukiv/dyvo-dzhunhli-rukhomi-kartynky-ranok-iryna-sonechko/</url>
-<currencyId>UAH</currencyId>
-<categoryId>138</categoryId>
-<price>400</price>
-<picture>https://knigovan.com/image/catalog/unixml/54/32362/divo_dzhungli_ruhomi_kartinki_ranok_irina_sonechko.jpg</picture>
-<vendor>Ранок</vendor>
-<description>
-<![CDATA[Диво-джунглі Рухомі картинки Ця яскрава книжка великого формату – чудовий подарунок малюкові. Адже в ній є 5 незвичайних 3D картинок. Тварини на них оживають! Лінивець гойдається на гілці, бегемот розкриває свою пащу, а гордий гриф шугає в небі, махаючи крилами. Пограйся з ними! Тобі сподобається!]]></description>
-<quantity_in_stock>1</quantity_in_stock>
-<param name="Автор">Ірина Сонечко</param>
-<param name="Мова">українська</param>
-<param name="Вік">3-4 роки</param>
-<param name="Тип">Книжка</param>
-<param name="Серія">Рухомі картинки</param>
-<param name="Кількість сторінок">10</param>
-<param name="Рік видання">2021</param>
-<param name="Тип паперу">кольорова</param>
-<param name="Тип обкладинки">тверда</param>
-<param name="ISBN">9789667495497</param>
-<param name="Формат, розмір">240х215 мм</param>
-<param name="Видавництво">Ранок</param></offer>
-<offer id="32363" available="true" in_stock="true" selling_type="r" >
-<name>Диво-страусеня. Рухомі картинки Ранок Ірина Сонечко</name>
-<vendorCode>9789667495473</vendorCode>
-<url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/dyvo-dzhunhli-rukhomi-kartynky-ranok-iryna-sonechko-1/</url>
-<currencyId>UAH</currencyId>
-<categoryId>138</categoryId>
-<price>400</price>
-<picture>https://knigovan.com/image/catalog/unixml/54/32363/divo_dzhungli_ruhomi_kartinki_ranok_irina_sonechko.jpg</picture>
-<vendor>Ранок</vendor>
-<description>
-<![CDATA[Диво-страусеня. Рухомі картинки Ця яскрава книжка великого формату – чудовий подарунок малюкові. Адже в ній є незвичайні рухомі картинки. Страусенятко на них оживає! Воно вилуплюється з яйця, махає крильцями і швидко тікає від лютої левиці. Дитинко, пограй зі страусенятком! Тобі сподобається!]]></description>
-<quantity_in_stock>1</quantity_in_stock>
-<param name="Автор">Ірина Сонечко</param>
-<param name="Мова">українська</param>
-<param name="Вік">3-4 роки</param>
-<param name="Тип">Книжка</param>
-<param name="Серія">Рухомі картинки</param>
-<param name="Кількість сторінок">10</param>
-<param name="Рік видання">2021</param>
-<param name="Тип паперу">кольорова</param>
-<param name="Тип обкладинки">тверда</param>
-<param name="ISBN">9789667495473</param>
-<param name="Формат, розмір">240х215 мм</param>
-<param name="Видавництво">Ранок</param></offer>
+
+
 
 <offer id="32365" available="true" in_stock="true" selling_type="r" >
 <name>Етноказки Різдвяне світло Пiдручники i посiбники Олена Ходюк</name>
@@ -107675,7 +107217,7 @@
 <vendorCode>1210195</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/richnyi-kurs-zavdan-z-navchannia-dytyny/2-3-roky/komplekt-malenkyi-rozumnyk-2-3-roky-ula-velyka-knyha-zavdan-velyka-knyha-doshkilniatka-propysy-velyka-knyha-testiv/</url>
 <currencyId>UAH</currencyId>
-<categoryId>113</categoryId>
+<categoryId>92</categoryId>
 <price>445</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/32417/komplekt_malenkiy_rozumnik_2_3_roki_ula_velika_kniga_zavdan_velika_kniga_doshkilnyatka_propisi_velika_kniga_testiv.jpg</picture>
 <vendor>УЛА</vendor>
@@ -107695,7 +107237,7 @@
 <vendorCode>1210196</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/richnyi-kurs-zavdan-z-navchannia-dytyny/3-4-roky/komplekt-malenkyi-rozumnyk-3-4-roky-ula-velyka-knyha-zavdan-velyka-knyha-doshkilniatka-uchymo-bukvy-propysy-velyka-knyha-testiv/</url>
 <currencyId>UAH</currencyId>
-<categoryId>114</categoryId>
+<categoryId>93</categoryId>
 <price>555</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/32418/komplekt_malenkiy_rozumnik_3_4_roki_ula_velika_kniga_zavdan_velika_kniga_doshkilnyatka_uchimo_bukvi_propisi_velika_kniga_testiv.jpg</picture>
 <vendor>УЛА</vendor>
@@ -107715,7 +107257,7 @@
 <vendorCode>1210197</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/richnyi-kurs-zavdan-z-navchannia-dytyny/4-5-rokiv/komplekt-malenkyi-rozumnyk-4-5-rokiv-ula-velyka-knyha-zavdan-velyka-knyha-doshkilniatka-chytaiemo-sklady-propysy-velyka-knyha-testiv/</url>
 <currencyId>UAH</currencyId>
-<categoryId>115</categoryId>
+<categoryId>94</categoryId>
 <price>555</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/32419/komplekt_malenkiy_rozumnik_4_5_rokiv_ula_velika_kniga_zavdan_velika_kniga_doshkilnyatka_chita_mo_skladi_propisi_velika_kniga_testiv.jpg</picture>
 <vendor>УЛА</vendor>
@@ -107735,7 +107277,7 @@
 <vendorCode>1210198</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/richnyi-kurs-zavdan-z-navchannia-dytyny/5-6-rokiv/komplekt-malenkyi-rozumnyk-vid-5-rokiv-ula-chytaiemo-slova-velyka-knyha-doshkilniatka/</url>
 <currencyId>UAH</currencyId>
-<categoryId>116</categoryId>
+<categoryId>117</categoryId>
 <price>455</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/32420/komplekt_malenkiy_rozumnik_vid_5_rokiv_ula_chita_mo_slova_velika_kniga_doshkilnyatka.jpg</picture>
 <vendor>УЛА</vendor>
@@ -107776,7 +107318,7 @@
 <vendorCode>1210200</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/richnyi-kurs-zavdan-z-navchannia-dytyny/5-6-rokiv/komplekt-trenazher-doshkilnyka-ula-365-dniv-do-shkoly-kompleksnyi-z-nalipkamy/</url>
 <currencyId>UAH</currencyId>
-<categoryId>116</categoryId>
+<categoryId>117</categoryId>
 <price>280</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/32422/komplekt_trenazher_doshkilnika_ula_365_dniv_do_shkoli_kompleksniy_z_nalipkami.jpg</picture>
 <vendor>УЛА</vendor>
@@ -107798,7 +107340,7 @@
 <vendorCode>1210201</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/richnyi-kurs-zavdan-z-navchannia-dytyny/5-6-rokiv/komplekt-trenazher-doshkilnyka-ula-uchymosia-chytaty-pysaty-litery-ta-slova-lohichno-myslyty-lichyty-vyvchaiemo-anhliisku-movu-z-nalipkamy/</url>
 <currencyId>UAH</currencyId>
-<categoryId>116</categoryId>
+<categoryId>117</categoryId>
 <price>390</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/32423/komplekt_trenazher_doshkilnika_ula_uchimosya_chitati_pisati_literi_ta_slova_logichno_misliti_lichiti_vivcha_mo_angliysku_movu_z_nalipkami.jpg</picture>
 <vendor>УЛА</vendor>
@@ -107819,7 +107361,7 @@
 <vendorCode>1210202</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/richnyi-kurs-zavdan-z-navchannia-dytyny/5-6-rokiv/komplekt-trenazher-doshkilnyka-ula-uchymosia-chytaty-pysaty-litery-ta-slova-lohichno-myslyty-lichyty-vyvchaiemo-anhliisku-movu-365-dniv-do-shkoly-kompleksnyi/</url>
 <currencyId>UAH</currencyId>
-<categoryId>116</categoryId>
+<categoryId>117</categoryId>
 <price>670</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/32424/komplekt_trenazher_doshkilnika_ula_uchimosya_chitati_pisati_literi_ta_slova_logichno_misliti_lichiti_vivcha_mo_angliysku_movu_365_dniv_do_shkoli_kompleksniy.jpg</picture>
 <vendor>УЛА</vendor>
@@ -107884,7 +107426,7 @@
 <vendorCode>1210204</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/richnyi-kurs-zavdan-z-navchannia-dytyny/pidhotovka-do-shkoly/komplekt-8-zoshytiv-pyshu-maliuiu-navchaius-ula-propysy-dlia-doshkilniat/</url>
 <currencyId>UAH</currencyId>
-<categoryId>117</categoryId>
+<categoryId>95</categoryId>
 <price>320</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/32427/komplekt_8_zoshitiv_pishu_malyuyu_navchayus_ula_propisi_dlya_doshkilnyat.jpg</picture>
 <vendor>УЛА</vendor>
@@ -107905,7 +107447,7 @@
 <vendorCode>9786175441855, 9789662849929</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/richnyi-kurs-zavdan-z-navchannia-dytyny/5-6-rokiv/komplekt-malenkyi-rozumnyk-5-ula-velyka-knyha-doshkilniatka-chytaiemo-slova/</url>
 <currencyId>UAH</currencyId>
-<categoryId>116</categoryId>
+<categoryId>117</categoryId>
 <price>225</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/32428/komplekt_malenkiy_rozumnik_5_ula_velika_kniga_doshkilnyatka_chita_mo_slova.jpg</picture>
 <vendor>УЛА</vendor>
@@ -107926,7 +107468,7 @@
 <vendorCode>1210205</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/richnyi-kurs-zavdan-z-navchannia-dytyny/5-6-rokiv/komplekt-navchalnykh-posibnykiv-dlia-doshkilniat-shkola-mirkuvan-ranok-myslennia-abetka-matematyka/</url>
 <currencyId>UAH</currencyId>
-<categoryId>117</categoryId>
+<categoryId>109</categoryId>
 <price>600</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/32429/komplekt_navchalnih_posibnikiv_dlya_doshkilnyat_shkola_mirkuvan_ranok_mislennya_abetka_matematika.jpg</picture>
 <vendor>Ранок</vendor>
@@ -112011,7 +111553,7 @@
 <vendorCode>1210210</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/richnyi-kurs-zavdan-z-navchannia-dytyny/pidhotovka-do-shkoly/komplekt-velykyi-trenazher-iz-pidhotovky-do-shkoly-ula-lohika-matematyka-propysy-chytannia-s-o-silich/</url>
 <currencyId>UAH</currencyId>
-<categoryId>117</categoryId>
+<categoryId>95</categoryId>
 <price>600</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/32639/komplekt_velikiy_trenazher_iz_pidgotovki_do_shkoli_ula_logika_matematika_propisi_chitannya_s_o_silich.jpg</picture>
 <vendor>УЛА</vendor>
@@ -112277,7 +111819,7 @@
 <vendorCode>1210217</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/richnyi-kurs-zavdan-z-navchannia-dytyny/5-6-rokiv/komplekt-litnia-pidhotovka-do-shkoly-ula-90-zavdan-na-90-dniv-z-nalipkamy/</url>
 <currencyId>UAH</currencyId>
-<categoryId>116</categoryId>
+<categoryId>117</categoryId>
 <price>516</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/32653/komplekt_litnya_pidgotovka_do_shkoli_ula_90_zavdan_na_90_dniv_z_nalipkami.jpg</picture>
 <vendor>УЛА</vendor>
@@ -124635,7 +124177,7 @@
 <vendorCode>9786170044488</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/dodatkova-literatura-1-4-klas/chytanka-osnova-stezhkamy-chytannia-1-klas-iuliia-bardakova/</url>
 <currencyId>UAH</currencyId>
-<categoryId>141</categoryId>
+<categoryId>8</categoryId>
 <price>290</price>
 <picture>https://knigovan.com/image/catalog/products/33514/chitanka-osnova-stezhkami-chitannya-1-klas-yul-ya-bardakova-1.jpg</picture>
 <vendor>Основа</vendor>
@@ -125000,7 +124542,7 @@
 <vendorCode>9786178106003</vendorCode>
 <url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/literatura-vid-6-rokiv/dyvovyzhni-pryhody-v-lisovii-shkoli-shkola-taiemnytsi-liseiu-kondor-knyha-8-vsevolod-nestaiko/</url>
 <currencyId>UAH</currencyId>
-<categoryId>138</categoryId>
+<categoryId>141</categoryId>
 <price>300</price>
 <picture>https://knigovan.com/image/catalog/products/33532/divovizhn-prigodi-v-l-sov-y-shkol-shkola-sekret-vas-kitsina-enelolik-ufa-zhahob-yak-vsevolod-nestayko-1.jpeg</picture>
 <vendor>Школа</vendor>
@@ -125011,7 +124553,7 @@
 <param name="Мова">українська</param>
 <param name="Вік">6+</param>
 <param name="Тип">Книга</param>
-<param name="Серія">Дитячий бестселер. Дивовижні пригоди в лісовій школі</param>
+<param name="Серія">Моя перша бібліотечка. Дивовижні пригоди в лісовій школі</param>
 <param name="Кількість сторінок">80</param>
 <param name="Рік видання">2026</param>
 <param name="Тип паперу">офсет, кольорова</param>
@@ -126980,7 +126522,7 @@
 <vendorCode>9786178106157</vendorCode>
 <url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/literatura-vid-6-rokiv/dyvovyzhni-pryhody-v-lisovii-shkoli-shkola-nainovishi-pryhody-kosi-ta-kolka-knyha-9-vsevolod-nestaiko/</url>
 <currencyId>UAH</currencyId>
-<categoryId>138</categoryId>
+<categoryId>141</categoryId>
 <price>450</price>
 <picture>https://knigovan.com/image/catalog/products/33678/divovizhn-prigodi-v-l-sov-y-shkol-shkola-ta-mnits-l-seyu-kondor-kniga-8-vsevolod-nestayko-1.jpeg</picture>
 <vendor>Школа</vendor>
@@ -126991,7 +126533,7 @@
 <param name="Мова">українська</param>
 <param name="Вік">6+</param>
 <param name="Тип">Книга</param>
-<param name="Серія">Дитячий бестселер. Дивовижні пригоди в лісовій школі</param>
+<param name="Серія">Моя перша бібліотечка. Дивовижні пригоди в лісовій школі</param>
 <param name="Кількість сторінок">208</param>
 <param name="Рік видання">2026</param>
 <param name="Тип паперу">офсет, кольорова</param>
@@ -127155,7 +126697,7 @@
 <vendorCode>9789664298473</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-5-rokiv/krok-do-shkoly-shkola-vchymos-maliuvaty-bez-problem-robochyi-zoshyt-5-ievheniia-zhytnyk/</url>
 <currencyId>UAH</currencyId>
-<categoryId>110</categoryId>
+<categoryId>95</categoryId>
 <price>80</price>
 <picture>https://knigovan.com/image/catalog/products/33692/krok-do-shkoli-shkola-vivcha-mo-prirodu-r-dnogo-krayu-robochiy-zoshit-5-vasil-fed-nko-1.jpeg</picture>
 <vendor>Школа</vendor>
@@ -127388,7 +126930,7 @@
 <vendor>Основа</vendor>
 <description>
 <![CDATA[Дитяча художня література. А Габрись сказав....  «А Габрись сказав...» — це збірка коротких, кумедно ілюстрованих гумористичних історій про дітей. Головна героїня, допитлива дівчинка Віка, завжди ділиться з мамою новинами по дорозі з дитячого садочка. А їх чимало: то в Оливки равлик у вусі, то Янек образився, бо ніхто не зайняв для нього місце, то Ганя стверджує, що достатньо зробити сто стрибків, аби змінити колір волосся… Кожна історія містить поради, які допоможуть дитині вчитися розуміти інших, їхні та свої емоції й почуття, шукати способи взаємодії з найрізноманітнішими людьми. Книжка чудово підійде для спільного читання дорослих із дітьми та допоможе провести час разом, поринувши у кумедні дитячі пригоди.]]></description>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>1</quantity_in_stock>
 <param name="Автор">Малгожата Корбель</param>
 <param name="Мова">українська</param>
 <param name="Вік">4-6 рокiв</param>
@@ -127451,7 +126993,246 @@
 
 
 
-<offer id="2189" available="true" selling_type="r">
+
+<offer id="33723" available="true" in_stock="true" selling_type="r" >
+<name>Я пізнаю світ Школа Динозаври та їхні сусіди Галина Дерипаско</name>
+<vendorCode>9789664298688</vendorCode>
+<url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/entsyklopedii/ia-piznaiu-svit-shkola-dynozavry-ta-ikhni-susidy-halyna-derypasko/</url>
+<currencyId>UAH</currencyId>
+<categoryId>144</categoryId>
+<price>550</price>
+<picture>https://knigovan.com/image/catalog/products/33723/tvo-divovizhne-t-lo-ya-p-znayu-sv-t-shkola-galina-deripasko-1.jpeg</picture>
+<vendor>Школа</vendor>
+<description>
+<![CDATA[Динозаври та їхні сусіди. Я пізнаю світ Для читання дорослими дітям. Ця книжка є справжньою енциклопедією ЖИТТЯ ДИНОЗАВРІВ, які мешкали на нашый ПЛАНЕТЫ в загадкові доісторичні часи. Мандруйте сторінками книжки: проберіться крізь зарості ПАПОРОТІ та ХВОЩА, зазирніть у підводний світ МОРЯ або посидьте на високій СКЕЛІ, щоб познайомитися з цими цікавими тваринами та їхніми не менш ДИВОВИЖНИМИ СУСІДАМИ. Не забувайте відкривати ВІКОНЦЯ, щоб не пропустити найцікавіше!  Книжка-картонка з віконцями для дітей старшого дошкільного віку.]]></description>
+<quantity_in_stock>100</quantity_in_stock>
+<param name="Автор">Галина Дерипаско</param>
+<param name="Мова">українська</param>
+<param name="Вік">старший дошкільний</param>
+<param name="Тип">Книга</param>
+<param name="Серія">Малятко-розумнятко</param>
+<param name="Кількість сторінок">16</param>
+<param name="Рік видання">2024</param>
+<param name="Тип паперу">картон, кольоровий</param>
+<param name="Тип обкладинки">тверда</param>
+<param name="ISBN">978-966-429-868-8</param>
+<param name="Формат, розмір">225 х 205 х 16 мм</param>
+<param name="Видавництво">Школа</param></offer>
+<offer id="33724" available="true" in_stock="true" selling_type="r" >
+<name>Дитячий бестселер Школа Пригоди барона Мюнхаузена. Повна версія</name>
+<vendorCode>9789664291054</vendorCode>
+<url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/literatura-vid-6-rokiv/dytiachyi-bestseler-shkola-pryhody-barona-miunkhauzena-povna-versiia/</url>
+<currencyId>UAH</currencyId>
+<categoryId>141</categoryId>
+<price>450</price>
+<picture>https://knigovan.com/image/catalog/products/33724/p-yat-rka-z-hvostikom-shkola-d-tyam-pro-d-tey-vsevolod-nestayko-1.jpeg</picture>
+<vendor>Школа</vendor>
+<description>
+<![CDATA[Пригоди барона Мюнхаузена. Повна версія. Серія: Дитячий бестселер До уваги читачів пропонується найбільш повна версія пригод дотепного вигадника і кмитливого мисливця - барона Мюнхаузена. Отож приготуйтесь дізнатися з перших вуст про численні пригоди та мандрівки у різні краї хвацьливого барона. Вони вже кілька століть захоплюють і дітей, і дорослих - ще б пак, адже ці історії дійсно незвичайні, дивовижні, а головне, як каже сам барон Мюнхаузен,- правдиві.  Для дітей молодшого та середнього шкільного віку.]]></description>
+<quantity_in_stock>100</quantity_in_stock>
+<param name="Мова">українська</param>
+<param name="Вік">молодший та середній шкільний</param>
+<param name="Тип">Книга</param>
+<param name="Серія">Дитячий бестселер</param>
+<param name="Кількість сторінок">192</param>
+<param name="Рік видання">2025</param>
+<param name="Тип паперу">офсет, кольоровий</param>
+<param name="Тип обкладинки">тверда</param>
+<param name="ISBN">978-966-429-105-4</param>
+<param name="Формат, розмір">240 х 170 х 18 мм</param>
+<param name="Видавництво">Школа</param></offer>
+<offer id="33725" available="true" in_stock="true" selling_type="r" >
+<name>Дитячий бестселер Школа Дивовижна подорож Нільса з дикими гусьми. Сельма Лагерлеф</name>
+<vendorCode>9789664291962</vendorCode>
+<url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/literatura-vid-6-rokiv/dytiachyi-bestseler-shkola-dyvovyzhna-podorozh-nilsa-z-dykymy-husmy-selma-laherlef/</url>
+<currencyId>UAH</currencyId>
+<categoryId>141</categoryId>
+<price>500</price>
+<picture>https://knigovan.com/image/catalog/products/33725/dityachiy-bestseler-shkola-prigodi-barona-myunhauzena-povna-vers-ya-1.jpeg</picture>
+<vendor>Школа</vendor>
+<description>
+<![CDATA[Дивовижна подорож Нільса з дикими гусьми. Сельма Лагерлеф. Серія: Дитячий бестселер У новому переказі розповідається про захопливу подорож хлопчика з дикими гусями до Лапландії. Зачарований гномом малий Нільс і свійський гусак Мартин потрапляють разом із табуном гусей у неймовірні пригоди, у яких їхнє життя висить на волосині. Боротьба із хитрющим лисом, самовідданий порятунок друзів- через усе це проходить герой. І нарешті, пізнавши ціну справжньої дружби, він дізнається, в чому полягає секрет гномових чарів.  Для дітей молодшого та середнього шкільного віку.]]></description>
+<quantity_in_stock>100</quantity_in_stock>
+<param name="Автор">Сельма Лагерлеф</param>
+<param name="Мова">українська</param>
+<param name="Вік">молодший та середній шкільний</param>
+<param name="Тип">Книга</param>
+<param name="Серія">Дитячий бестселер</param>
+<param name="Кількість сторінок">224</param>
+<param name="Рік видання">2025</param>
+<param name="Тип паперу">офсет, кольоровий</param>
+<param name="Тип обкладинки">тверда</param>
+<param name="ISBN">978-966-429-196-2</param>
+<param name="Формат, розмір">240 х 170 х 20 мм</param>
+<param name="Видавництво">Школа</param></offer>
+<offer id="33726" available="true" in_stock="true" selling_type="r" >
+<name>Дивовижні пригоди в лісовій школі Школа Енелолик, Уфа і Жахоб’як Книга 4, Всеволод Нестайко</name>
+<vendorCode>9789664299517</vendorCode>
+<url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/literatura-vid-6-rokiv/dyvovyzhni-pryhody-v-lisovii-shkoli-shkola-enelolyk-ufa-i-zhakhobiak-knyha-4-vsevolod-nestaiko/</url>
+<currencyId>UAH</currencyId>
+<categoryId>141</categoryId>
+<price>270</price>
+<picture>https://knigovan.com/image/catalog/products/33726/divovizhn-prigodi-v-l-sov-y-shkol-shkola-naynov-sh-prigodi-kos-ta-kolka-kniga-9-vsevolod-nestayko-1.jpeg</picture>
+<vendor>Школа</vendor>
+<description>
+<![CDATA[Дивовижні пригоди в лісовій школі: Енелолик, Уфа і Жахоб’як. Книга 4 (Всеволод Нестайко) Пригоди наших улюблених героїв виходять на новий — міжпланетний рівень. Одного разу на уроці математики учні лісової школи побачили НЛО! А вже наступного дня безслідно зник їхній однокласник. А потім ще двоє. І ще. Прикрий збіг чи, може, чийсь лихий задум? Кося Вухань і Колько Колючка навіть не встигли цього з’ясувати, бо... самі опинилися в центрі неймовірних подій.  Для дітей молодшого та середнього шкільного віку.]]></description>
+<quantity_in_stock>100</quantity_in_stock>
+<param name="Автор">Всеволод Нестайко</param>
+<param name="Мова">українська</param>
+<param name="Вік">молодший та середній шкільний</param>
+<param name="Тип">Книга</param>
+<param name="Серія">Моя перша бібліотечка. Дивовижні пригоди в лісовій школі</param>
+<param name="Кількість сторінок">64</param>
+<param name="Рік видання">2026</param>
+<param name="Тип паперу">офсет, кольорова</param>
+<param name="Тип обкладинки">тверда</param>
+<param name="ISBN">978-966-429-951-7</param>
+<param name="Формат, розмір">220 х 170 х 9 мм</param>
+<param name="Видавництво">Школа</param></offer>
+<offer id="33727" available="true" in_stock="true" selling_type="r" >
+<name>Дивовижні пригоди в лісовій школі Школа Загадковий Яшка Книга 5, Всеволод Нестайко</name>
+<vendorCode>9789664299524</vendorCode>
+<url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/literatura-vid-6-rokiv/dyvovyzhni-pryhody-v-lisovii-shkoli-shkola-zahadkovyi-iashka-knyha-5-vsevolod-nestaiko/</url>
+<currencyId>UAH</currencyId>
+<categoryId>141</categoryId>
+<price>270</price>
+<picture>https://knigovan.com/image/catalog/products/33727/divovizhn-prigodi-v-l-sov-y-shkol-shkola-enelolik-ufa-zhahob-yak-kniga-4-vsevolod-nestayko-1.jpeg</picture>
+<vendor>Школа</vendor>
+<description>
+<![CDATA[Дивовижні пригоди в лісовій школі: Загадковий Яшка. Книга 5 (Всеволод Нестайко) Осінь, навчальний рік у лісовій школі закінчився, звірята готуються до зими. А зима — це ж пора свят! Тільки зайчик Кося Вухань не радіє, бо не зможе провести їх зі своїм найкращим другом. Колько Колючка, як і всі їжачки, щозими впадає в сплячку. А що, коли розбудити Колька? Друзі складають хитрий план і все продумують, але в казковому житті, як і у звичайному, не завжди все йде за планом.  Для дітей молодшого та середнього шкільного віку.]]></description>
+<quantity_in_stock>100</quantity_in_stock>
+<param name="Автор">Всеволод Нестайко</param>
+<param name="Мова">українська</param>
+<param name="Вік">молодший та середній шкільний</param>
+<param name="Тип">Книга</param>
+<param name="Серія">Моя перша бібліотечка. Дивовижні пригоди в лісовій школі</param>
+<param name="Кількість сторінок">64</param>
+<param name="Рік видання">2026</param>
+<param name="Тип паперу">офсет, кольорова</param>
+<param name="Тип обкладинки">тверда</param>
+<param name="ISBN">978-966-429-952-4</param>
+<param name="Формат, розмір">220 х 170 х 12 мм</param>
+<param name="Видавництво">Школа</param></offer>
+<offer id="33728" available="true" in_stock="true" selling_type="r" >
+<name>Дивовижні пригоди в лісовій школі Школа Пригоди в Павутінії Книга 2, Всеволод Нестайко</name>
+<vendorCode>9789664298930</vendorCode>
+<url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/literatura-vid-6-rokiv/dyvovyzhni-pryhody-v-lisovii-shkoli-shkola-pryhody-v-pavutinii-knyha-2-vsevolod-nestaiko/</url>
+<currencyId>UAH</currencyId>
+<categoryId>141</categoryId>
+<price>350</price>
+<picture>https://knigovan.com/image/catalog/products/33728/divovizhn-prigodi-v-l-sov-y-shkol-shkola-zagadkoviy-yashka-kniga-5-vsevolod-nestayko-1.jpeg</picture>
+<vendor>Школа</vendor>
+<description>
+<![CDATA[Дивовижні пригоди в лісовій школі: Пригоди в Павутінії. Книга 2 (Всеволод Нестайко) Навчальний процес входить у звичне русло. Та коли звірята вже звикли до шкільних буднів і налагодили взаємини, у їхнє спокійне життя приходить новенька учениця — Хрюша Кабанюк. А разом із нею — ще більше спокою, бо весь клас заразився якоюсь дивною хворобою, коли хочеться тільки позіхати, спати й нічого не робити. Наші герої розуміють, що потрібно негайно рятувати однокласників, і починають розплутувати справу.  Для дітей молодшого та середнього шкільного віку.]]></description>
+<quantity_in_stock>100</quantity_in_stock>
+<param name="Автор">Всеволод Нестайко</param>
+<param name="Мова">українська</param>
+<param name="Вік">молодший та середній шкільний</param>
+<param name="Тип">Книга</param>
+<param name="Серія">Моя перша бібліотечка. Дивовижні пригоди в лісовій школі</param>
+<param name="Кількість сторінок">104</param>
+<param name="Рік видання">2026</param>
+<param name="Тип паперу">офсет, кольорова</param>
+<param name="Тип обкладинки">тверда</param>
+<param name="ISBN">978-966-429-893-0</param>
+<param name="Формат, розмір">220 х 170 х 14 мм</param>
+<param name="Видавництво">Школа</param></offer>
+<offer id="33729" available="true" in_stock="true" selling_type="r" >
+<name>Дивовижні пригоди в лісовій школі Школа Секрет Васі Кицина Книга 3, Всеволод Нестайко</name>
+<vendorCode>9789664299456</vendorCode>
+<url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/literatura-vid-6-rokiv/dyvovyzhni-pryhody-v-lisovii-shkoli-shkola-sekret-vasi-kytsyna-knyha-3-vsevolod-nestaiko/</url>
+<currencyId>UAH</currencyId>
+<categoryId>141</categoryId>
+<price>330</price>
+<picture>https://knigovan.com/image/catalog/products/33729/divovizhn-prigodi-v-l-sov-y-shkol-shkola-prigodi-v-pavut-n-kniga-2-vsevolod-nestayko-1.jpeg</picture>
+<vendor>Школа</vendor>
+<description>
+<![CDATA[Дивовижні пригоди в лісовій школі: Секрет Васі Кицина. Книга 3 (Всеволод Нестайко) У чарівному лісі весна, а отже, початок нового навчального року. І початок нових пригод, адже у класі знову з’являється новий учень — рудий пухнастик Вася Кицин. З його появою спокійне життя лісової школи йде шкереберть — хтось псує великий шкільний годинник, і навчальний процес опиняється під загрозою. В цій ситуації важко не подумати на новачка — надто вже підозрілою видається його таємнича поведінка. Але справа виявляється ще складнішою...  Для дітей молодшого та середнього шкільного віку.]]></description>
+<quantity_in_stock>100</quantity_in_stock>
+<param name="Автор">Всеволод Нестайко</param>
+<param name="Мова">українська</param>
+<param name="Вік">молодший та середній шкільний</param>
+<param name="Тип">Книга</param>
+<param name="Серія">Моя перша бібліотечка. Дивовижні пригоди в лісовій школі</param>
+<param name="Кількість сторінок">96</param>
+<param name="Рік видання">2026</param>
+<param name="Тип паперу">офсет, кольорова</param>
+<param name="Тип обкладинки">тверда</param>
+<param name="ISBN">978-966-429-945-6</param>
+<param name="Формат, розмір">220 х 170 х 14 мм</param>
+<param name="Видавництво">Школа</param></offer>
+<offer id="33730" available="true" in_stock="true" selling_type="r" >
+<name>Дивовижні пригоди в лісовій школі Школа Сонячний зайчик і Сонячний Вовк. Книга 6, Всеволод Нестайко</name>
+<vendorCode>9789664299982</vendorCode>
+<url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/literatura-vid-6-rokiv/dyvovyzhni-pryhody-v-lisovii-shkoli-shkola-soniachnyi-zaichyk-i-soniachnyi-vovk-knyha-6-vsevolod-nestaiko/</url>
+<currencyId>UAH</currencyId>
+<categoryId>141</categoryId>
+<price>270</price>
+<picture>https://knigovan.com/image/catalog/products/33730/divovizhn-prigodi-v-l-sov-y-shkol-shkola-zagadkoviy-yashka-kniga-5-vsevolod-nestayko-1.jpeg</picture>
+<vendor>Школа</vendor>
+<description>
+<![CDATA[Дивовижні пригоди в лісовій школі: Сонячний зайчик і Сонячний Вовк. Книга 6 (Всеволод Нестайко) Якщо разом зібралися Баба Яга, Бабай і сам Начальник Канцелярії Нічних Кошмарів, то вони точно замислили щось лихе. Тепер у Косі й Колька новий клопіт — як завадити підступним планам лиходіїв? Але на кожного Бабая є свій сонячний зайчик, а на кожну Бабу Ягу — своє чарівне дзеркальце. Залишилось тільки звести їх докупи...   Для дітей молодшого та середнього шкільного віку.]]></description>
+<quantity_in_stock>100</quantity_in_stock>
+<param name="Автор">Всеволод Нестайко</param>
+<param name="Мова">українська</param>
+<param name="Вік">молодший та середній шкільний</param>
+<param name="Тип">Книга</param>
+<param name="Серія">Моя перша бібліотечка. Дивовижні пригоди в лісовій школі</param>
+<param name="Кількість сторінок">64</param>
+<param name="Рік видання">2026</param>
+<param name="Тип паперу">офсет, кольорова</param>
+<param name="Тип обкладинки">тверда</param>
+<param name="ISBN">978-966-429-998-2</param>
+<param name="Формат, розмір">220 х 170 х 9 мм</param>
+<param name="Видавництво">Школа</param></offer>
+<offer id="33731" available="true" in_stock="true" selling_type="r" >
+<name>Дивовижні пригоди в лісовій школі Школа Таємний агент Порча і козак Морозенко. Книга 7, Всеволод Нестайко</name>
+<vendorCode>9789664299999</vendorCode>
+<url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/literatura-vid-6-rokiv/dyvovyzhni-pryhody-v-lisovii-shkoli-shkola-taiemnyi-ahent-porcha-i-kozak-morozenko-knyha-7-vsevolod-nestaiko/</url>
+<currencyId>UAH</currencyId>
+<categoryId>141</categoryId>
+<price>250</price>
+<picture>https://knigovan.com/image/catalog/products/33731/divovizhn-prigodi-v-l-sov-y-shkol-shkola-sonyachniy-zaychik-sonyachniy-vovk-kniga-6-vsevolod-nestayko-1.jpeg</picture>
+<vendor>Школа</vendor>
+<description>
+<![CDATA[Дивовижні пригоди в лісовій школі: Таємний агент Порча і козак Морозенко. Книга 7 (Всеволод Нестайко) З настанням весни мешканців Казкового Лісу спіткала прикра несподіванка. Усім відомі лиходії вирішили заручитися підтримкою ще одного підступного спільника й зіпсувати початок навчального року. Хто ж наважиться їм протистояти? І чи вдасться знайти вихід зі скрутної ситуації, якщо навіть найближчі друзі не довіряють тобі?  Для дітей молодшого та середнього шкільного віку.]]></description>
+<quantity_in_stock>100</quantity_in_stock>
+<param name="Автор">Всеволод Нестайко</param>
+<param name="Мова">українська</param>
+<param name="Вік">молодший та середній шкільний</param>
+<param name="Тип">Книга</param>
+<param name="Серія">Моя перша бібліотечка. Дивовижні пригоди в лісовій школі</param>
+<param name="Кількість сторінок">48</param>
+<param name="Рік видання">2026</param>
+<param name="Тип паперу">офсет, кольорова</param>
+<param name="Тип обкладинки">тверда</param>
+<param name="ISBN">978-966-429-999-9</param>
+<param name="Формат, розмір">220 х 170 х 10 мм</param>
+<param name="Видавництво">Школа</param></offer>
+<offer id="33732" available="true" in_stock="true" selling_type="r" >
+<name>Книга Ніч перед Різдвом Школа Микола Гоголь</name>
+<vendorCode>9786178106447</vendorCode>
+<url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/literatura-dlia-pidlitkiv/knyha-nich-pered-rizdvom-shkola-mykola-hohol/</url>
+<currencyId>UAH</currencyId>
+<categoryId>142</categoryId>
+<price>350</price>
+<picture>https://knigovan.com/image/catalog/products/33732/temn-sig-li-shkola-kogo-zradit-dolya-kniga-3-anna-benn-ng-1.jpeg</picture>
+<vendor>Школа</vendor>
+<description>
+<![CDATA[Ніч перед Різдвом. Микола Гоголь. Серія: Підлітковий бестселер У культовій казковій повісті Миколи Гоголя з притаманним йому тонким гумором і майстерним володінням словом поєднані романтична історія, колорит українського села, народні вірування й дух різдвяного свята.  Для дітей середнього та старшого шкільного віку.]]></description>
+<quantity_in_stock>100</quantity_in_stock>
+<param name="Автор">Микола Гоголь</param>
+<param name="Мова">українська</param>
+<param name="Вік">середня та старша школа</param>
+<param name="Тип">Книга</param>
+<param name="Серія">Підлітковий бестселер</param>
+<param name="Кількість сторінок">72</param>
+<param name="Рік видання">2026</param>
+<param name="Тип паперу">офсет, кольоровий</param>
+<param name="Тип обкладинки">тверда</param>
+<param name="ISBN">978-617-8106-44-7</param>
+<param name="Формат, розмір">225 х 170 х 10 мм</param>
+<param name="Видавництво">Школа</param></offer><offer id="2189" available="true" selling_type="r">
                         <name>Засіб для чищення дисків з індикатором кольору TENZI Prix, 1 L</name><name_ua>Засіб для чищення дисків з індикатором кольору TENZI Prix, 1 L</name_ua>
                          <url>
                                     https://tenzi.ua/products/prix-1l
@@ -130609,7 +130390,7 @@ Ceramic Hydro+ значно покращує зовнішній вигляд а�
                          <url>
                                     https://tenzi.ua/products/copper-cleaner-600-ml
                             </url>
-            <quantity_in_stock>187</quantity_in_stock>
+            <quantity_in_stock>184</quantity_in_stock>
              <price>
                                     430
                             </price>
@@ -132146,7 +131927,7 @@ Ceramic Hydro+ значно покращує зовнішній вигляд а�
                          <url>
                                     https://tenzi.ua/products/topefekt-diam-5l
                             </url>
-            <quantity_in_stock>4</quantity_in_stock>
+            <quantity_in_stock>3</quantity_in_stock>
              <price>
                                     1863
                             </price>
@@ -138794,7 +138575,7 @@ TopEfekt MARSEILLE підходить для широкого спектру п�
                          <url>
                                     https://tenzi.ua/products/sanit-lux-1l
                             </url>
-            <quantity_in_stock>2</quantity_in_stock>
+            <quantity_in_stock>1</quantity_in_stock>
              <price>
                                     388
                             </price>
