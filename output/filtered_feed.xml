@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE yml_catalog SYSTEM "shops.dtd"> <yml_catalog date="2026-12-05 12:00">
+<!DOCTYPE yml_catalog SYSTEM "shops.dtd"> <yml_catalog date="2026-12-06 12:00">
 <shop>
 <url>https://knigovan.com/</url>
 <name>Книгован</name>
@@ -1072,7 +1072,7 @@
 <vendorCode>9789660725409</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/richnyi-kurs-zavdan-z-navchannia-dytyny/5-6-rokiv/maibutnii-pershoklasnyk-dnz-pidruchnyky-i-posibnyky-robochyi-zoshyt-dlia-ditei-5-6-rokiv/</url>
 <currencyId>UAH</currencyId>
-<categoryId>95</categoryId>
+<categoryId>117</categoryId>
 <price>170</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/23966/maybutniy_pershoklasnik_dnz_pidruchniki_i_posibniki_robochiy_zoshit_dlya_ditey_5_6_rokiv.jpg</picture>
 <vendor>Пiдручники i посiбники</vendor>
@@ -2187,7 +2187,7 @@
 <vendor>Картографія</vendor>
 <description>
 <![CDATA[Атлас + контурна карта. Загальна географія 6 клас. Державне науково-виробниче підприємство "Картографія".  Комплект включає в себе атлас і контурні карти. Атлас містить докладні карти з досліджуваних тем. Карти ілюструють і доповнюють текст будь-якого підручника по курсу. Контурні карти і завдання, що містяться в них, дозволяють поглибити і закріпити знання по досліджуваному курсу. Контрольні завдання дають можливість вчителю перевірити знання учня, а учневі - проявити свої знання і вміння творчо працювати з атласом і підручником.  Навчальний атлас-хрестоматія «Загальна географія» 6 клас підготовлено за двома модельними програмами, і він повністю відповідає програмі НУШ.  Атлас налічує 32 сторінки та містить багато діаграм, схем і картосхем, таблиць, графіків та ілюстрацій. Через те, що в атласі вміщено багато пояснювальної інформації, він зветься хрестоматією.  Зміст атласу розкривають наступні розділи та теми:  Розвиток географічних знань про Землю.    Уявлення про Землю в давнину. Стародавні відкриття та середньовічні подорожі. Грецькі поселення у Північному Причорномор’ї. Епоха Великих географічних відкриттів. Географія Нового часу. Відкриття та дослідження Антарктиди. Дослідження Арктики.    Закономірності руху Землі.    Види руху Землі та їхні наслідки.    Земля на плані та карті.    Способи зображення Землі. Змінювання масштабу. План місцевості. Умовні знаки. Орієнтування на місцевості. Зображення суші й вод на карті.    Літосфера.    Внутрішня будова Землі. Карта літосферних плит. Фізична карта півкуль.    Гідросфера.    Карта океанів. Північний Льодовитий океан. Склад гідросфери. Найбільші річки та озера.    Атмосфера.    Будова атмосфери. Кліматичні пояси та області світу. Кліматична карта світу.    Біосфера та ґрунти.    Природні зони світу. Ґрунти світу.    Земля – планета людей.    Народи та густота населення світу. Раси. Політична карта світу. Півкулі. Фізична карта України. Політична карта України.    При перевиданнях атласу враховано зміни, що відбуваються кожного року у нових освітніх програмах з географії закладів загальної середньої освіти України. На всіх картах проведено оновлення змісту за останніми статистичними даними. Географічні назви, відмітки висот, глибин, довжин річок, тощо змінені за найновішими даними відповідно останніх світових досліджень і викликів нового часу: на картах України оновлено географічні назви відповідно Закону про декомунізацію. Фотозображення замінено на більш якісні й змістовні. Видання має гриф Міністерства освіти і науки України та відповідає санітарному законодавству України.]]></description>
-<quantity_in_stock>89</quantity_in_stock>
+<quantity_in_stock>88</quantity_in_stock>
 <param name="Мова">українська</param>
 <param name="Вік">6 клас</param>
 <param name="Тип">Атлас+Контурні карти</param>
@@ -2578,7 +2578,7 @@
 <vendor>Весна</vendor>
 <description>
 <![CDATA[У посiбнику "Зошит для лабораторних і практичних робіт. Біологія 11 клас" представлені лабораторні роботи, передбачені програмою Міністерства освіти і науки України, контрольні запитання та завдання, який сприятимуть кращому закріпленню теоретичних відомостей з курсу біології. У кожній роботі детально прописані тема, мета, обладнання, реактиви і т.д., Представлені ілюстративний підказки. Правила техніки безпеки перераховані як при роботі у кабінетах, так і для кожного конкретного досвіду. Зручна таблиця допоможе крок за кроком записати свої спостереження під час робіт, а контрольні запитання - закріпити знання з теми. У зошиті поряд з питаннями також пропонуються контрольні завдання.  Зошит для лабораторних робіт розрахована на вчителів та учнів загальноосвітніх навчальних закладів.]]></description>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>82</quantity_in_stock>
 <param name="Автор">Сало Т.О. Деревинська Л.В.</param>
 <param name="Мова">українська</param>
 <param name="Вік">11 клас</param>
@@ -4815,7 +4815,7 @@
 <vendorCode>9789662842876</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/navchannia-hramoty-matematyka/chytaiemo-po-skladam/knyha-chytaiu-po-skladakh-4-5-rokiv-ula-117-rozumnykh-nalipok/</url>
 <currencyId>UAH</currencyId>
-<categoryId>94</categoryId>
+<categoryId>110</categoryId>
 <price>65</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/24277/kniga_chitayu_po_skladah_4_5_rokiv_ula_117_rozumnih_nalipok.jpg</picture>
 <vendor>УЛА</vendor>
@@ -4836,7 +4836,7 @@
 <vendorCode>9789662842227</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/knyha-hotuiemo-ruku-do-lysta-3-4-roky-ula-117-rozumnykh-nalipok/</url>
 <currencyId>UAH</currencyId>
-<categoryId>93</categoryId>
+<categoryId>110</categoryId>
 <price>65</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/24278/kniga_gotu_mo_ruku_do_lista_3_4_roki_ula_117_rozumnih_nalipok.jpg</picture>
 <vendor>УЛА</vendor>
@@ -4878,7 +4878,7 @@
 <vendorCode>9789662842258</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/knyha-dumaiu-ta-rakhuiu-4-5-rokiv-ula-117-rozumnykh-nalipok/</url>
 <currencyId>UAH</currencyId>
-<categoryId>94</categoryId>
+<categoryId>110</categoryId>
 <price>65</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/24280/kniga_dumayu_i_vvazhayu_4_5_rokiv_ula_117_rozumnih_nalipok.jpg</picture>
 <vendor>УЛА</vendor>
@@ -4899,7 +4899,7 @@
 <vendorCode>9789662842869</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/navchannia-hramoty-matematyka/chytannia/knyha-chytaiu-bukvy-sklady-ta-slova-3-4-roky-ula-117-rozumnykh-nalipok/</url>
 <currencyId>UAH</currencyId>
-<categoryId>93</categoryId>
+<categoryId>110</categoryId>
 <price>65</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/24281/kniga_chitayu_bukvi_skladi_ta_slova_3_4_roki_ula_117_rozumnih_nalipok.jpg</picture>
 <vendor>УЛА</vendor>
@@ -5833,7 +5833,7 @@
 <vendorCode>978-966-429-085-9</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/inozemni-movy-1-4-klasy/nush-anhliiski-propysy-shkola-napivdrukovanyi-shryft-fediienko/</url>
 <currencyId>UAH</currencyId>
-<categoryId>8</categoryId>
+<categoryId>103</categoryId>
 <price>50</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/24331/nush_angliyski_propisi_shkola_napivdrukovaniy_shrift_fedi_nko.jpg</picture>
 <vendor>Школа</vendor>
@@ -5857,7 +5857,7 @@
 <vendorCode>978-966-429-095-8</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/inozemni-movy-1-4-klasy/nush-anhliiski-propysy-shkola-kalihrafichnyi-shryft-fediienko/</url>
 <currencyId>UAH</currencyId>
-<categoryId>8</categoryId>
+<categoryId>103</categoryId>
 <price>50</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/24332/nush_angliyski_propisi_shkola_kaligrafichniy_shrift_fedi_nko.jpg</picture>
 <vendor>Школа</vendor>
@@ -6432,7 +6432,7 @@
 <vendorCode>9789662844153</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/kalihrafiia-dlia-doshkilniat-ula-hotuiemo-ruku-do-pysma-propysy-iz-zavdanniamy-ta-nalipkamy/</url>
 <currencyId>UAH</currencyId>
-<categoryId>95</categoryId>
+<categoryId>117</categoryId>
 <price>44</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/24366/kaligrafiya_dlya_doshkilnyat_ula_gotu_mo_ruku_do_pisma_propisi_iz_zavdannyami_ta_nalipkami.jpg</picture>
 <vendor>УЛА</vendor>
@@ -6474,7 +6474,7 @@
 <vendorCode>9789662844160</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/kalihrafiia-dlia-doshkilniat-ula-pyshemo-tsyfry-ta-hrafichni-dyktanty-propysy-iz-zavdanniamy-ta-nalipkamy/</url>
 <currencyId>UAH</currencyId>
-<categoryId>95</categoryId>
+<categoryId>117</categoryId>
 <price>44</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/24368/kaligrafiya_dlya_doshkilnyat_ula_pishemo_tsifri_ta_grafichni_diktanti_propisi_iz_zavdannyami_ta_nalipkami.jpg</picture>
 <vendor>УЛА</vendor>
@@ -6495,7 +6495,7 @@
 <vendorCode>9789662844184</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/kalihrafiia-dlia-doshkilniat-ula-uchymo-ta-pyshemo-bukvy-propysy-iz-zavdanniamy-ta-nalipkamy/</url>
 <currencyId>UAH</currencyId>
-<categoryId>95</categoryId>
+<categoryId>117</categoryId>
 <price>44</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/24369/kaligrafiya_dlya_doshkilnyat_ula_uchimo_ta_pishemo_bukvi_propisi_iz_zavdannyami_ta_nalipkami.jpg</picture>
 <vendor>УЛА</vendor>
@@ -9761,7 +9761,7 @@
 <vendorCode>9789660732506</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/navchannia-hramoty-matematyka/chytannia/vid-zvuka-do-bukvy-dnz-pidruchnyky-i-posibnyky-robochyi-zoshyt-z-navchannia-hramoty-dlia-ditei-5-6-rokiv/</url>
 <currencyId>UAH</currencyId>
-<categoryId>95</categoryId>
+<categoryId>110</categoryId>
 <price>120</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/24670/vid_zvuka_do_bukvi_dnz_pidruchniki_i_posibniki_robochiy_zoshit_z_navchannya_gramoti_dlya_ditey_5_6_rokiv.jpg</picture>
 <vendor>Пiдручники i посiбники</vendor>
@@ -9790,7 +9790,7 @@
 <vendorCode>9789662845310</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/kalihrafiia-dlia-doshkilniat-ula-pyshu-litery-ta-tsyfry-propysy-iz-zavdanniamy-ta-nalipkamy/</url>
 <currencyId>UAH</currencyId>
-<categoryId>95</categoryId>
+<categoryId>117</categoryId>
 <price>44</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/24676/kaligrafiya_dlya_doshkilnyat_ula_pishu_literi_ta_tsifri_propisi_iz_zavdannyami_ta_nalipkami.jpg</picture>
 <vendor>УЛА</vendor>
@@ -9812,7 +9812,7 @@
 <vendorCode>9789662845327</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/kalihrafiia-dlia-doshkilniat-ula-pyshu-ta-chytaiu-slova-propysy-iz-zavdanniamy-ta-nalipkamy/</url>
 <currencyId>UAH</currencyId>
-<categoryId>95</categoryId>
+<categoryId>117</categoryId>
 <price>44</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/24677/kaligrafiya_dlya_doshkilnyat_ula_pishu_ta_chitayu_slova_propisi_iz_zavdannyami_ta_nalipkami.jpg</picture>
 <vendor>УЛА</vendor>
@@ -9834,7 +9834,7 @@
 <vendorCode>9789662845334</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/kalihrafiia-dlia-doshkilniat-ula-trenuiu-dribnu-motoryku-propysy-iz-zavdanniamy-ta-nalipkamy/</url>
 <currencyId>UAH</currencyId>
-<categoryId>95</categoryId>
+<categoryId>117</categoryId>
 <price>44</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/24678/kaligrafiya_dlya_doshkilnyat_ula_trenuyu_dribnu_motoriku_propisi_iz_zavdannyami_ta_nalipkami.jpg</picture>
 <vendor>УЛА</vendor>
@@ -9856,7 +9856,7 @@
 <vendorCode>9789662845341</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/kalihrafiia-dlia-doshkilniat-ula-uchusia-pysaty-krasyvo-propysy-iz-zavdanniamy-ta-nalipkamy/</url>
 <currencyId>UAH</currencyId>
-<categoryId>95</categoryId>
+<categoryId>117</categoryId>
 <price>44</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/24679/kaligrafiya_dlya_doshkilnyat_ula_uchusya_pisati_krasivo_propisi_iz_zavdannyami_ta_nalipkami.jpg</picture>
 <vendor>УЛА</vendor>
@@ -13933,31 +13933,7 @@
 <param name="ISBN">978-966-178-963-9</param>
 <param name="Формат, розмір">200х260 мм.</param>
 <param name="Видавництво">Літера</param></offer>
-<offer id="25018" available="true" in_stock="true" selling_type="r" >
-<name>Літня читанка майбутнього другокласника</name>
-<vendorCode>9789660726505</vendorCode>
-<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/litnia-chytanka-maibutnoho-druhoklasnyka/</url>
-<currencyId>UAH</currencyId>
-<categoryId>8</categoryId>
-<price>120</price>
-<picture>https://knigovan.com/image/catalog/unixml/54/25018/litnya_chitanka_maybutnogo_drugoklasnika.jpg</picture>
-<vendor>Пiдручники i посiбники</vendor>
-<description>
-<![CDATA[Літня читанка майбутнього другокласника.     Читання містить художні твори українських та зарубіжних авторів, казки народів світу, прислів'я, загадки. Творчі завдання допоможуть дітям краще зрозуміти прочитане. Всі твори для читання та завдання до них відповідають віковим особливостям школярів і новій шкільній програмі. Щоденна робота протягом літніх канікул неодмінно поліпшить техніку читання, допоможе підготуватися до наступного навчального року. Для майбутніх другокласників, батьків, вчителів.]]></description>
-<quantity_in_stock>1</quantity_in_stock>
-<param name="Автор">Сапун Г. , Вознюк Л.</param>
-<param name="Предмет">Читання</param>
-<param name="Мова">українська</param>
-<param name="Вік">1 класс</param>
-<param name="Тип">книга</param>
-<param name="Серія">Летние каникулы</param>
-<param name="Кількість сторінок">128</param>
-<param name="Рік видання">2022</param>
-<param name="Тип паперу">офсет, кольорова</param>
-<param name="Тип обкладинки">м&apos;яка</param>
-<param name="ISBN">9789660726505</param>
-<param name="Формат, розмір">В5 (180*250 мм)</param>
-<param name="Видавництво">Підручники і посібники</param></offer>
+
 
 <offer id="25020" available="true" in_stock="true" selling_type="r" >
 <name>Літо-літечко. Зошит майбутнього четвертокласника</name>
@@ -15990,7 +15966,7 @@
 <vendorCode>9789662846218</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/navchannia-hramoty-matematyka/chytannia/knyha-pyshu-chytaiu-rakhuiu-3-4-roky-ula-280-rozumnykh-nalipok/</url>
 <currencyId>UAH</currencyId>
-<categoryId>93</categoryId>
+<categoryId>110</categoryId>
 <price>104</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/25255/kniga_pishu_chitayu_rahuyu_3_4_roki_ula_280_rozumnih_nalipok.jpg</picture>
 <vendor>УЛА</vendor>
@@ -16011,7 +15987,7 @@
 <vendorCode>9789662846225</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/navchannia-hramoty-matematyka/chytaiemo-po-skladam/knyha-pyshu-chytaiu-rakhuiu-4-5-rokiv-ula-280-rozumnykh-nalipok/</url>
 <currencyId>UAH</currencyId>
-<categoryId>94</categoryId>
+<categoryId>110</categoryId>
 <price>104</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/25256/kniga_pishu_chitayu_rahuyu_4_5_rokiv_ula_280_rozumnih_nalipok.jpg</picture>
 <vendor>УЛА</vendor>
@@ -18885,7 +18861,7 @@
 <vendorCode>9789662846843</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/navchannia-hramoty-matematyka/chytaiemo-po-skladam/2-metry-zavdan-chytaiemo-po-skladakh-mandruiemo-z-piratamy/</url>
 <currencyId>UAH</currencyId>
-<categoryId>107</categoryId>
+<categoryId>128</categoryId>
 <price>30</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/25535/2_metri_zavdan_chita_mo_po_skladah_mandru_mo_z_piratami.jpg</picture>
 <vendor>УЛА</vendor>
@@ -18907,7 +18883,7 @@
 <vendorCode>9789662846850</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/navchannia-hramoty-matematyka/chytaiemo-po-skladam/2-metry-zavdan-chytaiemo-po-skladakh-u-charivnomu-sviti-fei/</url>
 <currencyId>UAH</currencyId>
-<categoryId>107</categoryId>
+<categoryId>128</categoryId>
 <price>30</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/25536/2_metri_zavdan_chita_mo_po_skladah_u_charivnomu_sviti_fey.jpg</picture>
 <vendor>УЛА</vendor>
@@ -19574,7 +19550,7 @@
 <vendorCode>978-617-7485-82-6</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/nush-atlas-konturni-karty-orion-ya-doslidzhuiu-svit-1-2-klas-hilberh/</url>
 <currencyId>UAH</currencyId>
-<categoryId>14</categoryId>
+<categoryId>13</categoryId>
 <price>80</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/25626/nush_atlas_konturni_karti_orion_ya_doslidzhuyu_svit_1_2_klas_gilberg.jpg</picture>
 <vendor>Оріон</vendor>
@@ -25867,7 +25843,7 @@
 <vendorCode>978-966-284-855-7</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/inozemna-mova/knyzhky-z-nalipkamy-1/propysy-dlia-maliat-ula-anhliiska-mova-vid-4-rokiv/</url>
 <currencyId>UAH</currencyId>
-<categoryId>127</categoryId>
+<categoryId>104</categoryId>
 <price>45</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/26123/propisi_dlya_malyat_ula_angliyska_mova_vid_4_rokiv.jpg</picture>
 <vendor>УЛА</vendor>
@@ -27393,7 +27369,7 @@
 <vendorCode>9789662849356</vendorCode>
 <url>https://knigovan.com/dozvillia-ihry/holovolomky-krosvordy-labirynty/propysy-ta-labirynty-ula-superheroi-maliukam-vid-5-rokiv/</url>
 <currencyId>UAH</currencyId>
-<categoryId>110</categoryId>
+<categoryId>128</categoryId>
 <price>55</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/26221/propisi_ta_labirinti_ula_supergero_malyukam_vid_5_rokiv.jpg</picture>
 <vendor>УЛА</vendor>
@@ -30328,7 +30304,7 @@
 <vendorCode>9789662848915</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/virshyky-zahadky-ula-vyrushai-u-podorozh/</url>
 <currencyId>UAH</currencyId>
-<categoryId>139</categoryId>
+<categoryId>138</categoryId>
 <price>45</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/26433/virshiki_zagadki_ula_virushay_u_podorozh.jpg</picture>
 <vendor>УЛА</vendor>
@@ -30351,7 +30327,7 @@
 <vendorCode>9789662848922</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/virshyky-zahadky-ula-nahodui-tvarynok/</url>
 <currencyId>UAH</currencyId>
-<categoryId>139</categoryId>
+<categoryId>138</categoryId>
 <price>45</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/26434/virshiki_zagadki_ula_nagoduy_tvarinok.jpg</picture>
 <vendor>УЛА</vendor>
@@ -30374,7 +30350,7 @@
 <vendorCode>9789662848939</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/virshyky-zahadky-ula-upiznai-maliuka/</url>
 <currencyId>UAH</currencyId>
-<categoryId>139</categoryId>
+<categoryId>138</categoryId>
 <price>45</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/26435/virshiki_zagadki_ula_upiznay_malyuka.jpg</picture>
 <vendor>УЛА</vendor>
@@ -30942,7 +30918,7 @@
 <vendorCode>9789662849905</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/richnyi-kurs-zavdan-z-navchannia-dytyny/3-4-roky/malenkyi-rozumnyk-ula-uchymo-bukvy-3/</url>
 <currencyId>UAH</currencyId>
-<categoryId>93</categoryId>
+<categoryId>114</categoryId>
 <price>110</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/26460/malenkiy_rozumnik_ula_uchimo_bukvi_3.jpg</picture>
 <vendor>УЛА</vendor>
@@ -32481,7 +32457,7 @@
 <vendorCode>9789669399625</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-5-rokiv/propysy-torsinh-shtrykhuiemo-ta-navodymo-fisina/</url>
 <currencyId>UAH</currencyId>
-<categoryId>94</categoryId>
+<categoryId>110</categoryId>
 <price>34</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/26546/propisi_torsing_shtrihu_mo_ta_navodimo_fisina.jpg</picture>
 <vendor>Торсінг</vendor>
@@ -32505,7 +32481,7 @@
 <vendorCode>9789669399564</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-5-rokiv/propysy-torsinh-pyshemo-velyki-litery-fisina/</url>
 <currencyId>UAH</currencyId>
-<categoryId>94</categoryId>
+<categoryId>110</categoryId>
 <price>34</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/26547/propisi_torsing_pishemo_veliki_literi_fisina.jpg</picture>
 <vendor>Торсінг</vendor>
@@ -32529,7 +32505,7 @@
 <vendorCode>9789669399557</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-5-rokiv/propysy-torsinh-pyshemo-drukovani-litery-fisina/</url>
 <currencyId>UAH</currencyId>
-<categoryId>94</categoryId>
+<categoryId>110</categoryId>
 <price>34</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/26548/propisi_torsing_pishemo_drukovani_literi_fisina.jpg</picture>
 <vendor>Торсінг</vendor>
@@ -32553,7 +32529,7 @@
 <vendorCode>9789669399601</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-5-rokiv/propysy-torsinh-pyshemo-dvoma-rukamy-fisina/</url>
 <currencyId>UAH</currencyId>
-<categoryId>94</categoryId>
+<categoryId>110</categoryId>
 <price>34</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/26549/propisi_torsing_pishemo_dvoma_rukami_fisina.jpg</picture>
 <vendor>Торсінг</vendor>
@@ -32577,7 +32553,7 @@
 <vendorCode>9789669399588</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-5-rokiv/propysy-torsinh-pyshemo-v-liniiku-fisina/</url>
 <currencyId>UAH</currencyId>
-<categoryId>94</categoryId>
+<categoryId>110</categoryId>
 <price>34</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/26550/propisi_torsing_pishemo_v_liniyku_fisina.jpg</picture>
 <vendor>Торсінг</vendor>
@@ -32601,7 +32577,7 @@
 <vendorCode>9789669399595</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-5-rokiv/propysy-torsinh-pyshemo-v-klitynku-fisina/</url>
 <currencyId>UAH</currencyId>
-<categoryId>94</categoryId>
+<categoryId>110</categoryId>
 <price>34</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/26551/propisi_torsing_pishemo_v_klitinku_fisina.jpg</picture>
 <vendor>Торсінг</vendor>
@@ -33589,7 +33565,7 @@
 <vendorCode>9789669398123</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/richnyi-kurs-zavdan-z-navchannia-dytyny/4-5-rokiv/lehke-navchannia-torsinh-henii-za-5-khvylyn-4/</url>
 <currencyId>UAH</currencyId>
-<categoryId>94</categoryId>
+<categoryId>115</categoryId>
 <price>89</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/26596/legke_navchannya_torsing_geniy_za_5_hvilin_4.jpg</picture>
 <vendor>Торсінг</vendor>
@@ -33613,7 +33589,7 @@
 <vendorCode>9789669398116</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/lehke-navchannia-torsinh-henii-za-5-khvylyn-3/</url>
 <currencyId>UAH</currencyId>
-<categoryId>93</categoryId>
+<categoryId>114</categoryId>
 <price>89</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/26597/legke_navchannya_torsing_geniy_za_5_hvilin_3.jpg</picture>
 <vendor>Торсінг</vendor>
@@ -37674,7 +37650,7 @@
 <vendorCode>9789669399861</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/1-klas-1/ya-chytaiu-samostiino-torsinh-velykyi-shryft-toi-khto-boiavsia-temriavy/</url>
 <currencyId>UAH</currencyId>
-<categoryId>8</categoryId>
+<categoryId>108</categoryId>
 <price>54</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/26930/ya_chitayu_samostiyno_torsing_velikiy_shrift_toy_hto_boyavsya_temryavi.jpg</picture>
 <vendor>Торсінг</vendor>
@@ -37698,7 +37674,7 @@
 <vendorCode>9789669399892</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/1-klas-1/ya-chytaiu-samostiino-torsinh-velykyi-shryft-taiemnytsia-rozbytoho-dzerkala/</url>
 <currencyId>UAH</currencyId>
-<categoryId>8</categoryId>
+<categoryId>108</categoryId>
 <price>54</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/26931/ya_chitayu_samostiyno_torsing_velikiy_shrift_ta_mnitsya_rozbitogo_dzerkala.jpg</picture>
 <vendor>Торсінг</vendor>
@@ -37722,7 +37698,7 @@
 <vendorCode>9789669399885</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/1-klas-1/ya-chytaiu-samostiino-torsinh-velykyi-shryft-khto-vkrav-snih/</url>
 <currencyId>UAH</currencyId>
-<categoryId>8</categoryId>
+<categoryId>108</categoryId>
 <price>54</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/26932/ya_chitayu_samostiyno_torsing_velikiy_shrift_hto_vkrav_snig.jpg</picture>
 <vendor>Торсінг</vendor>
@@ -37746,7 +37722,7 @@
 <vendorCode>9789669399878</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/1-klas-1/ya-chytaiu-samostiino-torsinh-velykyi-shryft-shkola-krylatykh-pirativ/</url>
 <currencyId>UAH</currencyId>
-<categoryId>8</categoryId>
+<categoryId>108</categoryId>
 <price>54</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/26933/ya_chitayu_samostiyno_torsing_velikiy_shrift_shkola_krilatih_pirativ.jpg</picture>
 <vendor>Торсінг</vendor>
@@ -39978,7 +39954,7 @@
 <vendorCode>978-966-429-617-2</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/inozemni-movy-1-4-klasy/nush-anhliiski-propysy-shkola-ekspres-shablon-fediienko/</url>
 <currencyId>UAH</currencyId>
-<categoryId>8</categoryId>
+<categoryId>103</categoryId>
 <price>50</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/27160/nush_angliyski_propisi_shkola_ekspres_shablon_fedi_nko.jpg</picture>
 <vendor>Школа</vendor>
@@ -40002,7 +39978,7 @@
 <vendorCode>978-966-429-697-4</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/inozemni-movy-1-4-klasy/nush-anhliiski-propysy-shkola-kalihrafichnyi-shryft-ekspres-shablon-fediienko/</url>
 <currencyId>UAH</currencyId>
-<categoryId>8</categoryId>
+<categoryId>103</categoryId>
 <price>50</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/27161/nush_angliyski_propisi_shkola_kaligrafichniy_shrift_ekspres_shablon_fedi_nko.jpg</picture>
 <vendor>Школа</vendor>
@@ -40026,7 +40002,7 @@
 <vendorCode>978-966-429-564-9</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/inozemni-movy-1-4-klasy/nush-anhliiski-propysy-shkola-napivdrukovani-ta-kalihrafichni-shryfty-fediienko/</url>
 <currencyId>UAH</currencyId>
-<categoryId>8</categoryId>
+<categoryId>103</categoryId>
 <price>65</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/27162/nush_angliyski_propisi_shkola_napivdrukovani_ta_kaligrafichni_shrifti_fedi_nko.jpg</picture>
 <vendor>Школа</vendor>
@@ -42117,7 +42093,7 @@
 <vendorCode>9786175440803</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/knyha-z-nalipkamy-ula-hominka-ferma-noisy-farm-nalipky-navchalky/</url>
 <currencyId>UAH</currencyId>
-<categoryId>104</categoryId>
+<categoryId>126</categoryId>
 <price>48</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/27282/kniga_z_nalipkami_ula_gominka_ferma_noisy_farm_nalipki_navchalki.jpg</picture>
 <vendor>УЛА</vendor>
@@ -42140,7 +42116,7 @@
 <vendorCode>9786175440797</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/knyha-z-nalipkamy-ula-velyke-misto-big-city-nalipky-navchalky/</url>
 <currencyId>UAH</currencyId>
-<categoryId>104</categoryId>
+<categoryId>126</categoryId>
 <price>48</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/27283/kniga_z_nalipkami_ula_velike_misto_big_city_nalipki_navchalki.jpg</picture>
 <vendor>УЛА</vendor>
@@ -43063,7 +43039,7 @@
 <vendorCode>9786175441053</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/zavdannia-5-khvylynky-ula-propysy-5/</url>
 <currencyId>UAH</currencyId>
-<categoryId>95</categoryId>
+<categoryId>117</categoryId>
 <price>46</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/27342/zavdannya_5_hvilinki_ula_propisi_5.jpg</picture>
 <vendor>УЛА</vendor>
@@ -48171,7 +48147,7 @@
 <vendorCode>9786175441442</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/zavdannia-5-khvylynky-ula-chytannia-6/</url>
 <currencyId>UAH</currencyId>
-<categoryId>95</categoryId>
+<categoryId>117</categoryId>
 <price>46</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/27798/zavdannya_5_hvilinki_ula_chitannya_6.jpg</picture>
 <vendor>УЛА</vendor>
@@ -48195,7 +48171,7 @@
 <vendorCode>9786175441435</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/zavdannia-5-khvylynky-ula-chytannia-5/</url>
 <currencyId>UAH</currencyId>
-<categoryId>95</categoryId>
+<categoryId>117</categoryId>
 <price>46</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/27799/zavdannya_5_hvilinki_ula_chitannya_5.jpg</picture>
 <vendor>УЛА</vendor>
@@ -54946,7 +54922,7 @@
 <vendorCode>9786175241011</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-5-rokiv/propysy-torsinh-pyshemo-kazky-charivna-kvitka-fisina/</url>
 <currencyId>UAH</currencyId>
-<categoryId>94</categoryId>
+<categoryId>110</categoryId>
 <price>45</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/28296/propisi_torsing_pishemo_kazki_charivna_kvitka_fisina.jpg</picture>
 <vendor>Торсінг</vendor>
@@ -54970,7 +54946,7 @@
 <vendorCode>9786175241028</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-5-rokiv/propysy-torsinh-pyshemo-kazky-nezabarom-sviato/</url>
 <currencyId>UAH</currencyId>
-<categoryId>94</categoryId>
+<categoryId>110</categoryId>
 <price>45</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/28297/propisi_torsing_pishemo_kazki_nezabarom_svyato.jpg</picture>
 <vendor>Торсінг</vendor>
@@ -54994,7 +54970,7 @@
 <vendorCode>9786175240991</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-5-rokiv/propysy-torsinh-pyshemo-kazky-lisovi-druzi-fisina/</url>
 <currencyId>UAH</currencyId>
-<categoryId>94</categoryId>
+<categoryId>110</categoryId>
 <price>45</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/28298/propisi_torsing_pishemo_kazki_lisovi_druzi_fisina.jpg</picture>
 <vendor>Торсінг</vendor>
@@ -55018,7 +54994,7 @@
 <vendorCode>9786175241004</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-5-rokiv/propysy-torsinh-pyshemo-kazky-kazkova-pryhoda-fisina/</url>
 <currencyId>UAH</currencyId>
-<categoryId>94</categoryId>
+<categoryId>110</categoryId>
 <price>45</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/28299/propisi_torsing_pishemo_kazki_kazkova_prigoda_fisina.jpg</picture>
 <vendor>Торсінг</vendor>
@@ -60965,7 +60941,7 @@
 <vendorCode>9786175405895</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/robochyi-zoshyt-ranok-prominchyky-znan-5-intehrovani-zaniattia-dib-l-m/</url>
 <currencyId>UAH</currencyId>
-<categoryId>95</categoryId>
+<categoryId>117</categoryId>
 <price>90</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/28972/robochiy_zoshit_ranok_prominchiki_znan_5_integrovani_zanyattya_dib_l_m.jpg</picture>
 <vendor>Ранок</vendor>
@@ -67280,7 +67256,7 @@
 <vendorCode>9786177403264</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/navchannia-hramoty-matematyka/chytaiemo-po-skladam/zustrich-z-kazkoiu-belkar-knyha-kazky-chytannia-po-skladakh-prominets/</url>
 <currencyId>UAH</currencyId>
-<categoryId>107</categoryId>
+<categoryId>140</categoryId>
 <price>180</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/29719/zustrich_z_kazkoyu_belkar_kniga_kazki_chitannya_po_skladah_prominets.png</picture>
 <vendor>Белкар-книга</vendor>
@@ -67326,7 +67302,7 @@
 <vendorCode>9789661694780</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/navchannia-hramoty-matematyka/chytaiemo-po-skladam/druzi-belkar-knyha-opovidannia-chytannia-po-skladakh-prominets/</url>
 <currencyId>UAH</currencyId>
-<categoryId>107</categoryId>
+<categoryId>140</categoryId>
 <price>180</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/29721/druzi_belkar_kniga_opovidannya_chitannya_po_skladah_prominets.png</picture>
 <vendor>Белкар-книга</vendor>
@@ -76824,7 +76800,7 @@
 <vendorCode>9786175443330</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/navchannia-hramoty-matematyka/chytannia/pershoklasna-pidhotovka-do-shkoly-ula-chytannia-rechennia-ta-teksty-silich/</url>
 <currencyId>UAH</currencyId>
-<categoryId>116</categoryId>
+<categoryId>110</categoryId>
 <price>65</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/30420/pershoklasna_pidgotovka_do_shkoli_ula_chitannya_rechennya_ta_teksti_silich.jpg</picture>
 <vendor>УЛА</vendor>
@@ -76970,7 +76946,7 @@
 <vendorCode>9786175443323</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/navchannia-hramoty-matematyka/chytannia/pershoklasna-pidhotovka-do-shkoly-ula-chytannia-slovospoluchennia-ta-rechennia-silich/</url>
 <currencyId>UAH</currencyId>
-<categoryId>116</categoryId>
+<categoryId>110</categoryId>
 <price>65</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/30431/pershoklasna_pidgotovka_do_shkoli_ula_chitannya_slovospoluchennya_ta_rechennya_silich.jpg</picture>
 <vendor>УЛА</vendor>
@@ -76994,7 +76970,7 @@
 <vendorCode>9786175443316</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/navchannia-hramoty-matematyka/chytannia/pershoklasna-pidhotovka-do-shkoly-ula-chytannia-slova-ta-slovospoluchennia-silich/</url>
 <currencyId>UAH</currencyId>
-<categoryId>116</categoryId>
+<categoryId>110</categoryId>
 <price>65</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/30432/pershoklasna_pidgotovka_do_shkoli_ula_chitannya_slova_ta_slovospoluchennya_silich.jpg</picture>
 <vendor>УЛА</vendor>
@@ -77018,7 +76994,7 @@
 <vendorCode>9786175443309</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/navchannia-hramoty-matematyka/chytannia/pershoklasna-pidhotovka-do-shkoly-ula-chytannia-sklady-ta-slova-silich/</url>
 <currencyId>UAH</currencyId>
-<categoryId>116</categoryId>
+<categoryId>110</categoryId>
 <price>65</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/30433/pershoklasna_pidgotovka_do_shkoli_ula_chitannya_skladi_ta_slova_silich.jpg</picture>
 <vendor>УЛА</vendor>
@@ -79997,7 +79973,7 @@
 <vendorCode>9786175242759</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/dlia-rozumnykiv-i-rozumnyts-torsinh-zavdannia-dlia-ditei-z-nalipkamy-2-marchenko/</url>
 <currencyId>UAH</currencyId>
-<categoryId>92</categoryId>
+<categoryId>113</categoryId>
 <price>97</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/30653/dlya_rozumnikiv_i_rozumnits_torsing_zavdannya_dlya_ditey_z_nalipkami_2_marchenko.jpg</picture>
 <vendor>Торсінг</vendor>
@@ -80020,7 +79996,7 @@
 <vendorCode>9786175242766</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/dlia-rozumnykiv-i-rozumnyts-torsinh-zavdannia-dlia-ditei-z-nalipkamy-3-marchenko/</url>
 <currencyId>UAH</currencyId>
-<categoryId>93</categoryId>
+<categoryId>114</categoryId>
 <price>97</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/30654/dlya_rozumnikiv_i_rozumnits_torsing_zavdannya_dlya_ditey_z_nalipkami_3_marchenko.jpg</picture>
 <vendor>Торсінг</vendor>
@@ -80043,7 +80019,7 @@
 <vendorCode>9786175242773</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/dlia-rozumnykiv-i-rozumnyts-torsinh-zavdannia-dlia-ditei-z-nalipkamy-4-zhyhalko/</url>
 <currencyId>UAH</currencyId>
-<categoryId>94</categoryId>
+<categoryId>115</categoryId>
 <price>97</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/30655/dlya_rozumnikiv_i_rozumnits_torsing_zavdannya_dlya_ditey_z_nalipkami_4_zhigalko.jpg</picture>
 <vendor>Торсінг</vendor>
@@ -80066,7 +80042,7 @@
 <vendorCode>9786175242780</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/dlia-rozumnykiv-i-rozumnyts-torsinh-zavdannia-dlia-ditei-z-nalipkamy-5-zhyhalko/</url>
 <currencyId>UAH</currencyId>
-<categoryId>95</categoryId>
+<categoryId>116</categoryId>
 <price>97</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/30656/dlya_rozumnikiv_i_rozumnits_torsing_zavdannya_dlya_ditey_z_nalipkami_5_zhigalko.jpg</picture>
 <vendor>Торсінг</vendor>
@@ -81233,7 +81209,7 @@
 <vendorCode>9786175443477</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/navchannia-hramoty-matematyka/chytannia/chytannia-z-nalipkamy-ula-veseli-vykhidni-silich/</url>
 <currencyId>UAH</currencyId>
-<categoryId>107</categoryId>
+<categoryId>128</categoryId>
 <price>44</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/30744/chitannya_z_nalipkami_ula_veseli_vihidni_silich.jpg</picture>
 <vendor>УЛА</vendor>
@@ -81257,7 +81233,7 @@
 <vendorCode>9786175443484</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/navchannia-hramoty-matematyka/chytannia/chytannia-z-nalipkamy-ula-haida-na-maister-klas-silich/</url>
 <currencyId>UAH</currencyId>
-<categoryId>107</categoryId>
+<categoryId>128</categoryId>
 <price>44</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/30745/chitannya_z_nalipkami_ula_gayda_na_mayster_klas_silich.jpg</picture>
 <vendor>УЛА</vendor>
@@ -81281,7 +81257,7 @@
 <vendorCode>9786175443491</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/navchannia-hramoty-matematyka/chytannia/chytannia-z-nalipkamy-ula-zakhoplyvi-zmahannia-silich/</url>
 <currencyId>UAH</currencyId>
-<categoryId>107</categoryId>
+<categoryId>128</categoryId>
 <price>44</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/30746/chitannya_z_nalipkami_ula_zahoplivi_zmagannya_silich.jpg</picture>
 <vendor>УЛА</vendor>
@@ -81304,7 +81280,7 @@
 <vendorCode>9786175443507</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/navchannia-hramoty-matematyka/chytannia/chytannia-z-nalipkamy-ula-pryhody-za-mistom-silich/</url>
 <currencyId>UAH</currencyId>
-<categoryId>107</categoryId>
+<categoryId>128</categoryId>
 <price>44</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/30747/chitannya_z_nalipkami_ula_prigodi_za_mistom_silich.jpg</picture>
 <vendor>УЛА</vendor>
@@ -81376,7 +81352,7 @@
 <vendorCode>9786175443705</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/zavdannia-5-khvylynky-ula-richnyi-kurs-dlia-ditei-5-silich/</url>
 <currencyId>UAH</currencyId>
-<categoryId>117</categoryId>
+<categoryId>116</categoryId>
 <price>130</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/30750/zavdannya_5_hvilinki_ula_richniy_kurs_dlya_ditey_5_silich.jpg</picture>
 <vendor>УЛА</vendor>
@@ -81400,7 +81376,7 @@
 <vendorCode>9786175443712</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/zavdannia-5-khvylynky-ula-richnyi-kurs-dlia-ditei-6-silich/</url>
 <currencyId>UAH</currencyId>
-<categoryId>116</categoryId>
+<categoryId>117</categoryId>
 <price>130</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/30751/zavdannya_5_hvilinki_ula_richniy_kurs_dlya_ditey_6_silich.jpg</picture>
 <vendor>УЛА</vendor>
@@ -88981,7 +88957,7 @@
 <vendorCode>9786175444306</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/navchannia-hramoty-matematyka/chytannia/ya-vchusia-chytaty-5-ula-hraius-i-rozvyvaius-100-nalipok-silich-s-o/</url>
 <currencyId>UAH</currencyId>
-<categoryId>95</categoryId>
+<categoryId>128</categoryId>
 <price>40</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/31292/ya_vchusya_chitati_5_ula_grayus_i_rozvivayus_100_nalipok_silich_s_o.jpg</picture>
 <vendor>УЛА</vendor>
@@ -91166,7 +91142,7 @@
 <vendor>Торсінг</vendor>
 <description>
 <![CDATA[КОМПЛЕКТ з 6 зошитів. Тренажер для виправлення почерку + Зошит для списування Торсінг.   1. Тренажер для виправлення почерку. Правильний нахил    Книги серії  "Тренажер" являються незамінним помічником вашої дитини. Завдяки цікавим завданням і тренувальним вправам в учнів поступово  вироблятимуться навички правильного і охайного написання літер, слів та текстів. Незвичайна форма подання вправ, представлених у даному посібнику, сприяє виправленню почерку дитини, надаючи дитині задоволення під час подолання труднощів і досягненню успіхів.      Тренажер може бути використаний як у школі на уроках, так і в позаурочний час, а також удома для додаткового тренування письмової навички та розвитку дрібної моторики       2. Тренажер для виправлення почерку. Правильне з'єднання    Книги серії  "Тренажер" являються незамінним помічником вашої дитини. Завдяки цікавим завданням і тренувальним вправам в учнів поступово  вироблятимуться навички правильного і охайного написання літер, слів та текстів. Незвичайна форма подання вправ, представлених у даному посібнику, сприяє виправленню почерку дитини, надаючи дитині задоволення під час подолання труднощів і досягненню успіхів.     Тренажер може бути використаний як у школі на уроках, так і в позаурочний час, а також удома для додаткового тренування письмової навички та розвитку дрібної моторики     3. Тренажер для виправлення почерку. Широка лінійка                                               Книги серії «Тренажер» стануть незамінним помічником для вашої дитини. Цікаві завдання та тренувальні вправи сприятимуть виробленню навички правильного написання літер, слів і текстів. У посібнику подано вправи від простих до більш складних.      Тренажер може бути використаний на уроках української мови, а також для додаткової роботи з тренування навички письма та дрібної моторики вдома.      4. Тренажер для виправлення почерку. Зошит для списування слів, словосполучень і речень                                                              Книги серії «Тренажер» стануть незамінним помічником вашої дитини. Завдяки цікавим завданням і тренувальним вправам в учнів поступово вироблятимуться навички правильного і охайного написання літер, слів та текстів. Вправи подані в певній послідовності, з поступовим ускладненням. Дитина вчиться списувати і з рукописного зразка, і з друкованого шрифту.     Тренажер може бути використаний як у школі на уроках, так і в позаурочний час, а також удома для додаткового тренування письмової навички та розвитку дрібної моторики.      5. Тренажер для виправлення почерку. Зошит для списування. Речення та тексти   «Тренажер для списування речень і текстів»     Книги серії «Тренажер» стануть незамінним помічником вашої дитини. Завдяки цікавим завданням і тренувальним вправам в учнів поступово вироблятимуться навички правильного і охайного написання літер, слів та текстів. Вправи подані в певній послідовності, з поступовим ускладненням. Дитина вчиться списувати і з рукописного зразка, і з друкованого шрифту.     Тренажер може бути використаний як у школі на уроках, так і в позаурочний час, а також удома для додаткового тренування письмової навички та розвитку дрібної моторики      6. Тренажер для списування речень і текстів. Широка лінійка                                            Книги серії «Тренажер» стануть незамінними помічниками вашої дитини. Завдяки цікавим завданням і тренувальним вправам в учнів поступово вироблятимуться навички правильного і охайного написання літер, слів та текстів. Вправи подані в певній послідовності, з поступовим ускладненням. Дитина тренується списувати і з рукописного зразка, і з друкованого шрифту.      Тренажер може бути використаний як у школі на уроках, так і в позаурочний час, а також удома для додаткового тренування письмової навички та розвитку дрібної моторики.]]></description>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>99</quantity_in_stock>
 <param name="Автор">Кієнко Л.В.</param>
 <param name="Мова">українська</param>
 <param name="Вік">1 клас</param>
@@ -94077,7 +94053,7 @@
 <vendorCode>1210150</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/dodatkova-literatura-1-4-klas/komplekt-velykyi-trenazher-ula-matematyka-1-4-klasy-zadachi-tablytsia-mnozhennia-i-dilennia-dodavannia-i-vidnimannia-bahatotsyfrovykh-chysel/</url>
 <currencyId>UAH</currencyId>
-<categoryId>8</categoryId>
+<categoryId>11</categoryId>
 <price>240</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/31652/komplekt_velikiy_trenazher_ula_matematika_1_4_klasi_zadachi_tablitsya_mnozhennya_i_dilennya_dodavannya_i_vidnimannya_bagatotsifrovih_chisel.jpg</picture>
 <vendor>УЛА</vendor>
@@ -94393,35 +94369,13 @@
 <param name="Формат, розмір">70х100/16</param>
 <param name="Видавництво">Абетка</param></offer>
 
-<offer id="31671" available="true" in_stock="true" selling_type="r" >
-<name>ПАРОСТОК Ранок Математика та логіка. 4-5 років. Титаренко, Масюк КОМПЛЕКТ у 2-х частинах</name>
-<vendorCode>9786170965868, 9786170971746</vendorCode>
-<url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-4-rokiv/parostok-ranok-matematyka-ta-lohika-4-5-rokiv-tytarenko-masiuk-komplekt-u-2-kh-chastynakh/</url>
-<currencyId>UAH</currencyId>
-<categoryId>94</categoryId>
-<price>160</price>
-<picture>https://knigovan.com/image/catalog/unixml/54/31671/parostok_ranok_matematika_ta_logika_4_5_rokiv_titarenko_masyuk_komplekt_u_2_h_chastinah.jpg</picture>
-<vendor>Ранок</vendor>
-<description>
-<![CDATA[КОМПЛЕКТ: ПАРОСТОК. Математика та логіка. 4-5 років. У 2-х частинах (Титаренко, Масюк, Сінопальнікова) Робочий зошит відповідає засадам Базового компонента дошкільної освіти та чинних освітніх програм. У ньому запропоновано систему вправ на основі діяльнісного підходу, що дозволять дитині отримати початкові уявлення про властивості предметів, їхню кількість і розташування в просторі, про геометричні фігури, а також навчитися лічити в межах п’яти. Виконуючи вправи в першій частині зошита,дитина отримає уявлення про множину предметів,геометричні фігури (круг, трикутник, квадрат, овал), учитиметься орієнтуватися у просторі ("угору-вниз", "близько-далеко") та часі (пори року), ознайомиться зі складом чисел 2 і 3, з числом і цифрою 4. Виконуючи вправи в другій частині зошита, дитина отримає уявлення про число і цифру 5, склад чисел 4 і 5, учитиметься лічити й порівнювати числа в межах 5, орієнтуватися з величинами    "довгий-короткий", "широкий-вузький", "високий-низький", "товстий-тонкий", "легкий-важкий", "швидко-повільно") Уведення нових математичних понять відбувається на основі діяльнісного підходу - запропонована система вправ дозволяє малюку самостійно або за допомогою дорослих робити "відкриття". Ознайомлення дітей з числами і цифрами базується на застосуванні прийомів  образно-асоціативної методики.]]></description>
-<quantity_in_stock>2</quantity_in_stock>
-<param name="Автор">Титаренко Л.І. Масюк О.М. Сінопальнікова Н.</param>
-<param name="Вік">4-5 рокiв</param>
-<param name="Тип">Робочий зошит</param>
-<param name="Серія">ПАРОСТОК</param>
-<param name="Кількість сторінок">32+32</param>
-<param name="Рік видання">2021</param>
-<param name="Тип паперу">офсет, двоколірна</param>
-<param name="Тип обкладинки">м&apos;яка</param>
-<param name="ISBN">9786170965868, 9786170971746</param>
-<param name="Формат, розмір">200х255 мм</param>
-<param name="Видавництво">Ранок</param></offer>
+
 <offer id="31672" available="true" in_stock="true" selling_type="r" >
 <name>КОМПЛЕКТ: Річний курс завдань від 4-х років Вивчаємо математику + Вивчаємо літери АССА Нова школа для малят</name>
 <vendorCode>9786178229559, 9786178229429</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-5-rokiv/komplekt-richnyi-kurs-zavdan-vid-4-kh-rokiv-vyvchaiemo-matematyku-vyvchaiemo-litery-assa-nova-shkola-dlia-maliat/</url>
 <currencyId>UAH</currencyId>
-<categoryId>115</categoryId>
+<categoryId>110</categoryId>
 <price>170</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/31672/komplekt_richniy_kurs_zavdan_vid_4_h_rokiv_vivcha_mo_matematiku_vivcha_mo_literi_assa_nova_shkola_dlya_malyat.jpg</picture>
 <vendor>АССА</vendor>
@@ -94446,7 +94400,7 @@
 <vendorCode>1210155</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/richnyi-kurs-zavdan-z-navchannia-dytyny/5-6-rokiv/komplekt-hotuiemos-do-nush-5-6-rokiv-pidhotovka-do-pysma-pryroda-matematyka-osnovy-hramoty-mii-albom-dlia-maliuvannia/</url>
 <currencyId>UAH</currencyId>
-<categoryId>117</categoryId>
+<categoryId>116</categoryId>
 <price>470</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/31675/komplekt_gotu_mos_do_nush_5_6_rokiv_pidgotovka_do_pisma_priroda_matematika_osnovi_gramoti_miy_albom_dlya_malyuvannya.jpg</picture>
 <vendor>Основа</vendor>
@@ -94469,7 +94423,7 @@
 <vendorCode>1210156</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/richnyi-kurs-zavdan-z-navchannia-dytyny/4-5-rokiv/komplekt-hotuiemos-do-nush-4-5-rokiv-pryroda-navkolyshnii-svit-movlennia-matematyka-mii-albom-dlia-maliuvannia/</url>
 <currencyId>UAH</currencyId>
-<categoryId>94</categoryId>
+<categoryId>115</categoryId>
 <price>450</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/31676/komplekt_gotu_mos_do_nush_4_5_rokiv_priroda_navkolishniy_svit_movlennya_matematika_miy_albom_dlya_malyuvannya.jpg</picture>
 <vendor>Основа</vendor>
@@ -94491,7 +94445,7 @@
 <vendorCode>9786170042217, 9786170042996</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/richnyi-kurs-zavdan-z-navchannia-dytyny/pidhotovka-do-shkoly/komplekt-rik-do-shkoly-5-6-rokiv-hotuiemos-do-shkoly-pidhotovka-do-pysma-osnovy-hramoty-matematyka-pryroda-vchusia-chytaty/</url>
 <currencyId>UAH</currencyId>
-<categoryId>117</categoryId>
+<categoryId>116</categoryId>
 <price>320</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/31677/komplekt_rik_do_shkoli_5_6_rokiv_gotu_mos_do_shkoli_pidgotovka_do_pisma_osnovi_gramoti_matematika_priroda_vchusya_chitati.jpg</picture>
 <vendor>Основа</vendor>
@@ -94535,7 +94489,7 @@
 <vendorCode>1210158</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/richnyi-kurs-zavdan-z-navchannia-dytyny/4-5-rokiv/komplekt-uspishnyi-start-4-shkola-osobystist-dytyny-ta-sotsium-movlennia-ta-kultura-spilkuvannia-pryroda-ta-okhorona-dovkillia-matematyka-ta-elementarna-lohika-dribna-motoryka-ta-rozvytok-pervynnykh-navychok-pysma-myslennia-uvaha-ta-pam-iat/</url>
 <currencyId>UAH</currencyId>
-<categoryId>94</categoryId>
+<categoryId>115</categoryId>
 <price>600</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/31679/komplekt_uspishniy_start_4_shkola_osobistist_ditini_ta_sotsium_movlennya_ta_kultura_spilkuvannya_priroda_ta_ohorona_dovkillya_matematika_ta_elementarna_logika_dribna_motorika_ta_ro.jpg</picture>
 <vendor>Школа</vendor>
@@ -100532,7 +100486,7 @@
 <vendorCode>9786175244340</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/malenki-istorii-po-skladakh-torsinh-naikrashchyi-podarunok-tetiana-klapchuk/</url>
 <currencyId>UAH</currencyId>
-<categoryId>8</categoryId>
+<categoryId>108</categoryId>
 <price>41</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/32004/malenki_istori_po_skladah_torsing_naykrashchiy_podarunok_tetyana_klapchuk.jpg</picture>
 <vendor>Торсінг</vendor>
@@ -100556,7 +100510,7 @@
 <vendorCode>9786175244333</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/malenki-istorii-po-skladakh-torsinh-horishky-dlia-druziv-tetiana-klapchuk/</url>
 <currencyId>UAH</currencyId>
-<categoryId>8</categoryId>
+<categoryId>108</categoryId>
 <price>41</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/32005/malenki_istori_po_skladah_torsing_gorishki_dlya_druziv_tetyana_klapchuk.jpg</picture>
 <vendor>Торсінг</vendor>
@@ -100580,7 +100534,7 @@
 <vendorCode>9786175244357</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/malenki-istorii-po-skladakh-torsinh-hoidalka-dlia-druha-tetiana-klapchuk/</url>
 <currencyId>UAH</currencyId>
-<categoryId>8</categoryId>
+<categoryId>108</categoryId>
 <price>41</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/32006/malenki_istori_po_skladah_torsing_goydalka_dlya_druga_tetyana_klapchuk.jpg</picture>
 <vendor>Торсінг</vendor>
@@ -100874,7 +100828,7 @@
 <vendorCode>1210163</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/richnyi-kurs-zavdan-z-navchannia-dytyny/3-4-roky/komplekt-hotuiemos-do-nush-3-4-roky-matematyka-intehrovani-zaniattia-rozvytok-movlennia-oznaiomlennia-z-pryrodoiu-ta-navkolyshnim-svitom-mii-albom-dlia-maliuvannia/</url>
 <currencyId>UAH</currencyId>
-<categoryId>93</categoryId>
+<categoryId>114</categoryId>
 <price>285</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/32023/komplekt_gotu_mos_do_nush_3_4_roki_matematika_integrovani_zanyattya_rozvitok_movlennya_oznayomlennya_z_prirodoyu_ta_navkolishnim_svitom_miy_albom_dlya_malyuvannya.jpg</picture>
 <vendor>Основа</vendor>
@@ -101213,7 +101167,7 @@
 <vendor>Основа</vendor>
 <description>
 <![CDATA[Зимові оповідки. Анна Пашкевич. Серія: Дитяча художня література  У зимовому лісі діється магія! Дружня компанія лісових тварин разом вирушає на пошуки їжі, улаштовує ігри на снігу, робить добрі справи. Цікаві пригоди допомагають тваринам дізнатися, наскільки важливі співпраця та взаємна турбота. А ще вони готуються до майбутніх різдвяних й новорічних свят. Спільними зусиллями лісові мешканці знаходять найкрасивішу ялинку, прикрашають ліс, щоб оточити себе чарівною святковою атмосферою. Книжка сповнена гумору, доброти та важливих уроків для маленьких читачів про взаємодопомогу, взаємопідтримку та справжню дружбу.]]></description>
-<quantity_in_stock>2</quantity_in_stock>
+<quantity_in_stock>1</quantity_in_stock>
 <param name="Автор">Анна Пашкевич</param>
 <param name="Мова">українська</param>
 <param name="Вік">3+</param>
@@ -101764,7 +101718,7 @@
 <vendorCode>1210165</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/richnyi-kurs-zavdan-z-navchannia-dytyny/5-6-rokiv/komplekt-hotuiemos-do-nush-5-6-rokiv-pidhotovka-do-pysma-pryroda-matematyka-osnovy-hramoty-albomy-dlia-maliuvannia-dlia-aplikatsii-ta-liplennia/</url>
 <currencyId>UAH</currencyId>
-<categoryId>117</categoryId>
+<categoryId>116</categoryId>
 <price>580</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/32110/komplekt_gotu_mos_do_nush_5_6_rokiv_pidgotovka_do_pisma_priroda_matematika_osnovi_gramoti_albomi_dlya_malyuvannya_dlya_aplikatsi_ta_liplennya.jpg</picture>
 <vendor>Основа</vendor>
@@ -101786,7 +101740,7 @@
 <vendorCode>1210166</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/richnyi-kurs-zavdan-z-navchannia-dytyny/4-5-rokiv/komplekt-hotuiemos-do-nush-4-5-rokiv-pryroda-navkolyshnii-svit-movlennia-matematyka-albomy-dlia-maliuvannia-dlia-aplikatsii-ta-liplennia/</url>
 <currencyId>UAH</currencyId>
-<categoryId>94</categoryId>
+<categoryId>115</categoryId>
 <price>560</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/32111/komplekt_gotu_mos_do_nush_4_5_rokiv_priroda_navkolishniy_svit_movlennya_matematika_albomi_dlya_malyuvannya_dlya_aplikatsi_ta_liplennya.jpg</picture>
 <vendor>Основа</vendor>
@@ -106077,7 +106031,7 @@
 <vendorCode>9786178387556, 9786178387563</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/navchannia-hramoty-matematyka/trenazhery-ta-zoshyty/komplekt-holovna-knyha-doshkilniatka-matematyka-chytannia-vid-4-do-6-rokiv-assa-alona-puliaieva/</url>
 <currencyId>UAH</currencyId>
-<categoryId>95</categoryId>
+<categoryId>110</categoryId>
 <price>340</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/32375/komplekt_golovna_kniga_doshkilnyatka_matematika_chitannya_vid_4_do_6_rokiv_assa_alona_pulya_va.jpg</picture>
 <vendor>АССА</vendor>
@@ -107248,7 +107202,7 @@
 <vendorCode>1210203</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/kalihrafiia-dlia-doshkilniat-ula-komplekt-8-zoshytiv-propysy-iz-zavdanniamy-ta-nalipkamy/</url>
 <currencyId>UAH</currencyId>
-<categoryId>95</categoryId>
+<categoryId>117</categoryId>
 <price>352</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/32426/kaligrafiya_dlya_doshkilnyat_ula_komplekt_8_zoshitiv_propisi_iz_zavdannyami_ta_nalipkami.jpg</picture>
 <vendor>УЛА</vendor>
@@ -109331,7 +109285,7 @@
 <vendorCode>1210206</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/richnyi-kurs-zavdan-z-navchannia-dytyny/pidhotovka-do-shkoly/komplekt-zoshytiv-matematychnyi-start-dlia-ditei-5-6-rokiv-chastyny-1-4-ranok-skvortsova-onopriienko/</url>
 <currencyId>UAH</currencyId>
-<categoryId>117</categoryId>
+<categoryId>116</categoryId>
 <price>380</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/32518/komplekt_zoshitiv_matematichniy_start_dlya_ditey_5_6_rokiv_chastini_1_4_ranok_skvortsova_onopri_nko.jpg</picture>
 <vendor>Ранок</vendor>
@@ -116226,7 +116180,7 @@
 <vendorCode>9786175445662</vendorCode>
 <url>https://knigovan.com/index.php?route=product/product&amp;product_id=33085</url>
 <currencyId>UAH</currencyId>
-<categoryId>95</categoryId>
+<categoryId>117</categoryId>
 <price>150</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/33085/litnya_pidgotovka_do_shkoli_ula_velika_kniga_propisiv_188_zavdan_z_nalipkami.jpg</picture>
 <vendor>УЛА</vendor>
@@ -116249,7 +116203,7 @@
 <vendorCode>9786175445679</vendorCode>
 <url>https://knigovan.com/index.php?route=product/product&amp;product_id=33086</url>
 <currencyId>UAH</currencyId>
-<categoryId>95</categoryId>
+<categoryId>117</categoryId>
 <price>150</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/33086/litnya_pidgotovka_do_shkoli_ula_matematika_chitannya_logika_180_zavdan_z_nalipkami.jpg</picture>
 <vendor>УЛА</vendor>
@@ -116441,7 +116395,7 @@
 <vendorCode>9789666724116</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-5-rokiv/propysy-dlia-doshkilniat-ranok-iryna-tsepova-2026-rik/</url>
 <currencyId>UAH</currencyId>
-<categoryId>95</categoryId>
+<categoryId>117</categoryId>
 <price>90</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/33095/propisi_dlya_doshkilnyat_ranok_irina_tsepova_2026_rik.jpg</picture>
 <vendor>Ранок</vendor>
@@ -118809,7 +118763,7 @@
 <vendorCode>9786175445822</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/navchannia-hramoty-matematyka/trenazhery-ta-zoshyty/hrafichni-dyktanty-ula-navedy-po-chyslakh-60-nalipok-propysy/</url>
 <currencyId>UAH</currencyId>
-<categoryId>93</categoryId>
+<categoryId>110</categoryId>
 <price>50</price>
 <picture>https://knigovan.com/image/catalog/products/33215/velik-propisi-dlya-malyat-ula-3-4-roki-80-nal-pok-1.jpg</picture>
 <vendor>УЛА</vendor>
@@ -118833,7 +118787,7 @@
 <vendorCode>9786175445839</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/navchannia-hramoty-matematyka/trenazhery-ta-zoshyty/hrafichni-dyktanty-ula-proidy-za-strilochkamy-60-nalipok-propysy/</url>
 <currencyId>UAH</currencyId>
-<categoryId>93</categoryId>
+<categoryId>110</categoryId>
 <price>50</price>
 <picture>https://knigovan.com/image/catalog/products/33216/graf-chn-diktanti-ula-proydi-za-str-lochkami-60-nal-pok-propisi-1.jpg</picture>
 <vendor>УЛА</vendor>
@@ -118857,7 +118811,7 @@
 <vendorCode>9786175445846</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/navchannia-hramoty-matematyka/trenazhery-ta-zoshyty/hrafichni-dyktanty-ula-zafarbui-kvadratyky-60-nalipok-propysy/</url>
 <currencyId>UAH</currencyId>
-<categoryId>93</categoryId>
+<categoryId>110</categoryId>
 <price>50</price>
 <picture>https://knigovan.com/image/catalog/products/33217/graf-chn-diktanti-ula-zafarbuy-kvadratiki-60-nal-pok-propisi-1.jpg</picture>
 <vendor>УЛА</vendor>
@@ -118881,7 +118835,7 @@
 <vendorCode>9786175445853</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/navchannia-hramoty-matematyka/trenazhery-ta-zoshyty/hrafichni-dyktanty-ula-domaliui-polovynku-60-nalipok-propysy/</url>
 <currencyId>UAH</currencyId>
-<categoryId>93</categoryId>
+<categoryId>110</categoryId>
 <price>50</price>
 <picture>https://knigovan.com/image/catalog/products/33218/graf-chn-diktanti-ula-zafarbuy-kvadratiki-60-nal-pok-propisi-1.jpg</picture>
 <vendor>УЛА</vendor>
@@ -124196,7 +124150,7 @@
 <vendorCode>1210236</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/komplekt-zoshytiv-osnova-hotuiemos-do-nush-5-6-rokiv-matematykapidhotovka-do-pysmaosnovy-hramotypryroda/</url>
 <currencyId>UAH</currencyId>
-<categoryId>117</categoryId>
+<categoryId>116</categoryId>
 <price>360</price>
 <picture>https://knigovan.com/image/catalog/products/33523/komplekt-gotu-mos-do-nush-5-6-rok-v-p-dgotovka-do-pisma-priroda-matematika-osnovi-gramoti-m-y-albom-dlya-malyuvannya-1.jpg</picture>
 <vendor>Основа</vendor>
@@ -124219,7 +124173,7 @@
 <vendorCode>1210237</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-4-rokiv/komplekt-zoshytiv-osnova-hotuiemos-do-nush-4-5-rokiv-matematykamovlenniapryrodanavkolyshnii-svit/</url>
 <currencyId>UAH</currencyId>
-<categoryId>94</categoryId>
+<categoryId>117</categoryId>
 <price>340</price>
 <picture>https://knigovan.com/image/catalog/products/33524/komplekt-zoshit-v-osnova-gotu-mos-do-nush-4-5-rok-v-matematika-movlennya-priroda-navkolishn-y-sv-t-1.jpg</picture>
 <vendor>Основа</vendor>
@@ -126833,10 +126787,98 @@
 <param name="Формат, розмір">240х215 мм</param>
 <param name="Видавництво">Ранок</param></offer>
 
-
-
-
-
+<offer id="33719" available="true" in_stock="true" selling_type="r" >
+<name>Багаторазові прописи. Тренажер для рук. Готуємо Праву або Ліву руку Ранок/Видавнича група Кенгуру</name>
+<vendorCode>9789667513092</vendorCode>
+<url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-5-rokiv/bahatorazovi-propysy-trenazher-dlia-ruk-hotuiemo-pravu-abo-livu-ruku-vydavnycha-hrupa-kenhuru/</url>
+<currencyId>UAH</currencyId>
+<categoryId>111</categoryId>
+<price>300</price>
+<picture>https://knigovan.com/image/catalog/products/33719/bagatorazov-propisi-trenazher-dlya-ruk-gotu-mo-pravu-abo-l-vu-ruku-vidavnicha-grupa-kenguru-1.jpg</picture>
+<vendor>Ранок</vendor>
+<description>
+<![CDATA[До школи готові! Багаторазові прописи. Тренажер для рук. Готуємо Праву або Ліву руку «Тренажер для рук» містить методичні рекомендації для батьків щодо підготовки домінуючої руки дитини до письма і набір двобічних карток. Розвивальний набір містить двобічні кольорові картки. З одного боку картки цікаві вправи з наведення ліній різної конфігурації на ламінованій поверхні, що дозволить дитині багато разів писати і стирати. Із кожним разом каліграфічні навички дитини все покращуватимуться. З іншого боку картки зі звичайною поверхнею пропонуються ігри для пальчиків, які сприяють розвитку дрібної моторики. Під час гри з набором карток у дитини розвиватиметься увага, зосередженість, акуратність. Багатьох зацікавить те, що набір передбачає можливість виконувати вправи тією рукою, яка домінує в дитини. До того ж тренажер дозволяє працювати з дітьми, які мають особливі освітні потреби. Набір містить методичні рекомендації для педагогів і батьків. Формат видання: коробка 210х150х30 мм; методичні рекомендації 135х190 мм, 8 стор.; картки 166х110 мм, 31 шт.  Адаптований продукт, може використовуватися для дітей з особливими освітніми потребами.]]></description>
+<quantity_in_stock>1</quantity_in_stock>
+<param name="Мова">українська</param>
+<param name="Вік">5-6 рокiв</param>
+<param name="Тип">картки/прописи</param>
+<param name="Серія">Багаторазові прописи</param>
+<param name="Кількість сторінок">31</param>
+<param name="Рік видання">2023</param>
+<param name="Тип паперу">кольорова</param>
+<param name="Тип обкладинки">коробка</param>
+<param name="ISBN">9789667513092</param>
+<param name="Формат, розмір">135х190 мм</param>
+<param name="Видавництво">Видавнича група Кенгуру</param></offer>
+<offer id="33720" available="true" in_stock="true" selling_type="r" >
+<name>Багаторазові прописи. Цифри та числа Ранок/Видавнича група Кенгуру</name>
+<vendorCode>9789667506599</vendorCode>
+<url>https://knigovan.com/doshkilne-navchannia-nush/navchannia-hramoty-matematyka/nabory-kartok-dlia-navchannia/bahatorazovi-propysy-tsyfry-ta-chysla-vydavnycha-hrupa-kenhuru/</url>
+<currencyId>UAH</currencyId>
+<categoryId>111</categoryId>
+<price>300</price>
+<picture>https://knigovan.com/image/catalog/products/33720/bagatorazov-propisi-trenazher-dlya-ruk-gotu-mo-pravu-abo-l-vu-ruku-vidavnicha-grupa-kenguru-1.jpg</picture>
+<vendor>Ранок</vendor>
+<description>
+<![CDATA[До школи готові! Багаторазові прописи. Цифри та числа. Цікаві та яскраві багаторазові картки для вивчення цифр та тренування їх написання. Набори містять картки з цифрами і числами, цікавими завданнями, яскравими кумедними ілюстраціями. Ламіноване покриття дозволить тренуватися в написанні цифр і чисел – їх можна багато разів писати і стирати, щоразу покращуючи каліграфічні навички, готуючи руку до письма. Картки допоможуть вивчити усі цифри, числа до 20, склад числа, навчать простих математичних дій, розвинуть дрібну моторику, уяву і пам’ять! Адаптований продукт, може використовуватися для дітей з особливими освітніми потребами.]]></description>
+<quantity_in_stock>1</quantity_in_stock>
+<param name="Мова">українська</param>
+<param name="Вік">4-6 рокiв</param>
+<param name="Тип">картки/прописи</param>
+<param name="Серія">Багаторазові прописи</param>
+<param name="Кількість сторінок">31</param>
+<param name="Рік видання">2021</param>
+<param name="Тип паперу">кольорова</param>
+<param name="Тип обкладинки">коробка</param>
+<param name="ISBN">9789667506599</param>
+<param name="Формат, розмір">152х210 мм</param>
+<param name="Видавництво">Видавнича група Кенгуру</param></offer>
+<offer id="33721" available="true" in_stock="true" selling_type="r" >
+<name>Багаторазові прописи. Українська абетка. Друковані і рукописні букви Ранок/Видавнича група Кенгуру</name>
+<vendorCode>9789667495169</vendorCode>
+<url>https://knigovan.com/doshkilne-navchannia-nush/navchannia-hramoty-matematyka/nabory-kartok-dlia-navchannia/bahatorazovi-propysy-ukrainska-abetka-drukovani-i-rukopysni-bukvy-ranokvydavnycha-hrupa-kenhuru/</url>
+<currencyId>UAH</currencyId>
+<categoryId>111</categoryId>
+<price>300</price>
+<picture>https://knigovan.com/image/catalog/products/33721/bagatorazov-propisi-tsifri-ta-chisla-vidavnicha-grupa-kenguru-1.jpg</picture>
+<vendor>Ранок</vendor>
+<description>
+<![CDATA[До школи готові! Багаторазові прописи. Українська абетка. Друковані і рукописні букви. Хочете, щоб вивчення абетки було легким та веселим для дитини? Тоді не обійтися без цих наборів, що складаються з карток, на яких зазначені літери Української абетки. А ще для кращого запам’ятовування для кожної букви є кумедна різнокольорова ілюстрація та веселий віршик. Завдяки ламінованому покриттю на картках можна тренуватися писати літери, а потім їх стирати. Це допоможе покращити каліграфічні навички, підготує руку дитини до письма, розвине дрібну моторику. Вчимо друковані та рукописні літери із задоволенням!  Зверніть увагу! Маркер до комплекту не входить. Картки ламіновані лише з одного боку – де є поле для написання літер. Використовуйте лише маркери на водній основі, які можна легко витерти сухими серветками!  Розмір коробки: 210х150х30 мм; 33 картки, розміром 170х110 мм, ламінація.  Адаптований продукт, може використовуватися для дітей з особливими освітніми потребами.]]></description>
+<quantity_in_stock>1</quantity_in_stock>
+<param name="Мова">українська</param>
+<param name="Вік">4-6 рокiв</param>
+<param name="Тип">картки/прописи</param>
+<param name="Серія">Багаторазові прописи</param>
+<param name="Кількість сторінок">33</param>
+<param name="Рік видання">2019</param>
+<param name="Тип паперу">кольорова</param>
+<param name="Тип обкладинки">коробка</param>
+<param name="ISBN">9789667495169</param>
+<param name="Формат, розмір">210х150х30 мм</param>
+<param name="Видавництво">Ранок/Видавнича група Кенгуру</param></offer>
+<offer id="33722" available="true" in_stock="true" selling_type="r" >
+<name>Багаторазові прописи. Англійський алфавіт. Друковані і рукописні букви Ранок/Видавнича група Кенгуру</name>
+<vendorCode>9789667495176</vendorCode>
+<url>https://knigovan.com/doshkilne-navchannia-nush/navchannia-hramoty-matematyka/nabory-kartok-dlia-navchannia/bahatorazovi-propysy-anhliiskyi-alfavit-drukovani-i-rukopysni-bukvy-ranokvydavnycha-hrupa-kenhuru/</url>
+<currencyId>UAH</currencyId>
+<categoryId>111</categoryId>
+<price>300</price>
+<picture>https://knigovan.com/image/catalog/products/33722/bagatorazov-propisi-angl-yskiy-alfav-t-drukovan-rukopisn-bukvi-ranok-vidavnicha-grupa-kenguru-1.jpg</picture>
+<vendor>Ранок</vendor>
+<description>
+<![CDATA[До школи готові! Багаторазові прописи. Англійський алфавіт. Друковані і рукописні букви. Цікаві та яскраві багаторазові картки для вивчення літер Англійського алфавіту та тренування їх написання. Хочете, щоб вивчення алфавіту було легким та веселим для дитини? Тоді не обійтися без цих наборів, що складаються з карток, на яких зазначені літери Англійського алфавіту. А ще для кращого запам’ятовування для кожної букви є кумедна різнокольорова ілюстрація. Завдяки ламінованому покриттю на картках можна тренуватися писати літери, а потім їх стирати. Це допоможе покращити каліграфічні навички, підготує руку дитини до письма, розвине дрібну моторику. Вчимо друковані та рукописні літери із задоволенням!  Розмір коробки: 210х150х30 мм; 26 карток, розміром 170х110 мм, ламінація.   Зверніть увагу! Маркер до комплекту не входить. Картки ламіновані лише з одного боку – де є поле для написання літер. Використовуйте лише маркери на водній основі, які можна легко витерти сухими серветками! Адаптований продукт, може використовуватися для дітей з особливими освітніми потребами.]]></description>
+<quantity_in_stock>1</quantity_in_stock>
+<param name="Мова">українська</param>
+<param name="Вік">4-6 рокiв</param>
+<param name="Тип">картки/прописи</param>
+<param name="Серія">Багаторазові прописи</param>
+<param name="Кількість сторінок">26</param>
+<param name="Рік видання">2019</param>
+<param name="Тип паперу">кольорова</param>
+<param name="Тип обкладинки">коробка</param>
+<param name="ISBN">9789667495176</param>
+<param name="Формат, розмір">210х150х30 мм</param>
+<param name="Видавництво">Ранок/Видавнича група Кенгуру</param></offer>
 <offer id="33723" available="true" in_stock="true" selling_type="r" >
 <name>Я пізнаю світ Школа Динозаври та їхні сусіди Галина Дерипаско</name>
 <vendorCode>9789664298688</vendorCode>
@@ -130161,7 +130203,7 @@ Ceramic Hydro+ значно покращує зовнішній вигляд а�
                          <url>
                                     https://tenzi.ua/products/top-efekt-perfume-madame-1l
                             </url>
-            <quantity_in_stock>33</quantity_in_stock>
+            <quantity_in_stock>32</quantity_in_stock>
              <price>
                                     362
                             </price>
@@ -131382,7 +131424,7 @@ Ceramic Hydro+ значно покращує зовнішній вигляд а�
                          <url>
                                     https://tenzi.ua/products/sanit-shine-gt-1l
                             </url>
-            <quantity_in_stock>11</quantity_in_stock>
+            <quantity_in_stock>10</quantity_in_stock>
              <price>
                                     259
                             </price>
@@ -133824,7 +133866,7 @@ Ceramic Hydro+ значно покращує зовнішній вигляд а�
                          <url>
                                     https://tenzi.ua/products/sanit-lux-gt
                             </url>
-            <quantity_in_stock>24</quantity_in_stock>
+            <quantity_in_stock>23</quantity_in_stock>
              <price>
                                     362
                             </price>
@@ -137059,7 +137101,7 @@ TYTAN CYTRYNA – ваш надійний вибір для швидкого т�
                          <url>
                                     https://tenzi.ua/products/moldicide-srodek-plesniobojczy-600-ml
                             </url>
-            <quantity_in_stock>12</quantity_in_stock>
+            <quantity_in_stock>10</quantity_in_stock>
              <price>
                                     466
                             </price>
@@ -138322,145 +138364,6 @@ TopEfekt MARSEILLE підходить для широкого спектру п�
                                         <param name="Рівень pH"><![CDATA[ 7 ]]></param>
                             <param name="Виробник"><![CDATA[ Польща ]]></param>
                             <param name="Термін придатності"><![CDATA[ 36 місяців з дати виготовлення. Дата виготовлення, серія і термін придатності вказані на упаковці ]]></param>
-                            <param name="Гарантія"><![CDATA[ 14 днів ]]></param>
-                                    <param name="Доставка/Оплата">
-            Без предоплаты. Срок доставки до 3 дней</param>
-        </offer>
-<offer id="2744" available="true" selling_type="r">
-                        <name>Кислотний засіб для глибокого очищення від нальоту та іржі TENZI SANIT LUX 1L</name><name_ua>Кислотний засіб для глибокого очищення від нальоту та іржі TENZI SANIT LUX 1L</name_ua>
-                         <url>
-                                    https://tenzi.ua/products/sanit-lux-1l
-                            </url>
-            <quantity_in_stock>1</quantity_in_stock>
-             <price>
-                                    388
-                            </price>
-            <currencyId>UAH</currencyId>
-            <categoryId>a97239f2-94a9-4b04-af63-b264949bd010</categoryId>
-                            <picture>https://cdn.tenzi.ua/content/files/d/83/ce6730f2d049876ee6bc27da61f5e83d.jpeg</picture>
-                                        <vendorCode>TT551\001</vendorCode>
-                        
-            <description>Концентрований кислотний засіб для очищення сантехніки та ванних кімнат
-
-Професійна рідина для ефективного очищення керамічної плитки, сантехніки, душових кабін, швів і всіх кислотостійких поверхонь. Видаляє вапняний наліт, іржу, органічні забруднення та зміни кольору від жорсткої води. Ідеально підходить для щоденного або глибокого прибирання ванних кімнат, підлоги, стін, сантехнічної арматури.
-
-Застосування:
-
-
-	
-	Душові кабіни
-	
-	
-	Керамічна плитка, шви
-	
-	
-	Унітази, раковини, змішувачі
-	
-	
-	Підлоги та стіни у вологих зонах
-	
-
-
-Переваги:
-
-
-	
-	Потужне очищення без пошкодження поверхонь
-	
-	
-	Видаляє навіть старі відкладення накипу та іржі
-	
-	
-	Підходить для регулярного та глибокого прибирання
-	
-	
-	Економна витрата завдяки концентрованій формулі
-	
-
-
-
-Для професійного і побутового використання.</description><description_ua>Концентрований кислотний засіб для очищення сантехніки та ванних кімнат
-
-Професійна рідина для ефективного очищення керамічної плитки, сантехніки, душових кабін, швів і всіх кислотостійких поверхонь. Видаляє вапняний наліт, іржу, органічні забруднення та зміни кольору від жорсткої води. Ідеально підходить для щоденного або глибокого прибирання ванних кімнат, підлоги, стін, сантехнічної арматури.
-
-Застосування:
-
-
-	
-	Душові кабіни
-	
-	
-	Керамічна плитка, шви
-	
-	
-	Унітази, раковини, змішувачі
-	
-	
-	Підлоги та стіни у вологих зонах
-	
-
-
-Переваги:
-
-
-	
-	Потужне очищення без пошкодження поверхонь
-	
-	
-	Видаляє навіть старі відкладення накипу та іржі
-	
-	
-	Підходить для регулярного та глибокого прибирання
-	
-	
-	Економна витрата завдяки концентрованій формулі
-	
-
-
-
-Для професійного і побутового використання.</description_ua>
-                            <vendor>TENZI</vendor>
-                                        <param name=" Об&#039;єм"><![CDATA[ 1000 мл ]]></param>
-                            <param name="Концентрація"><![CDATA[ Концентрат ]]></param>
-                            <param name="Забруднення"><![CDATA[ Залишки цементу ]]></param>
-                            <param name="Забруднення"><![CDATA[ Вапняний наліт ]]></param>
-                            <param name="Забруднення"><![CDATA[ Залишки їжі ]]></param>
-                            <param name="Забруднення"><![CDATA[ Різні забруднення ]]></param>
-                            <param name="Забруднення"><![CDATA[ Іржа ]]></param>
-                            <param name="Забруднення"><![CDATA[ Стійкі забруднення і відкладення ]]></param>
-                            <param name="Забруднення"><![CDATA[ Залишки мила ]]></param>
-                            <param name="Поверхня"><![CDATA[ Нержавіюча сталь ]]></param>
-                            <param name="Поверхня"><![CDATA[ Емаль ]]></param>
-                            <param name="Поверхня"><![CDATA[ Мармур і натуральний камінь ]]></param>
-                            <param name="Поверхня"><![CDATA[ Акрил ]]></param>
-                            <param name="Поверхня"><![CDATA[ Бетон ]]></param>
-                            <param name="Поверхня"><![CDATA[ Кахель ]]></param>
-                            <param name="Поверхня"><![CDATA[ Пластик ]]></param>
-                            <param name="Поверхня"><![CDATA[ Склокераміка ]]></param>
-                            <param name="Поверхня"><![CDATA[ Хромовані й алюмінієві покриття ]]></param>
-                            <param name="Поверхня"><![CDATA[ Чавун ]]></param>
-                            <param name="Тип засобу"><![CDATA[ Рідина ]]></param>
-                            <param name="Тип засобу"><![CDATA[ Очисник ]]></param>
-                            <param name="Тип засобу"><![CDATA[ Рідкий засіб ]]></param>
-                            <param name="Особливості"><![CDATA[ Без розводів ]]></param>
-                            <param name="Особливості"><![CDATA[ Без спирту ]]></param>
-                            <param name="Особливості"><![CDATA[ Із запахом ]]></param>
-                            <param name="Склад"><![CDATA[ Кислоти ]]></param>
-                            <param name="Призначення"><![CDATA[ Для чищення поверхонь ]]></param>
-                            <param name="Призначення"><![CDATA[ Для видалення цементного пилу ]]></param>
-                            <param name="Призначення"><![CDATA[ Для очищення саун ]]></param>
-                            <param name="Призначення"><![CDATA[ Для видалення залишків цементного розчину ]]></param>
-                            <param name="Призначення"><![CDATA[ Для ванної ]]></param>
-                            <param name="Призначення"><![CDATA[ Для унітазу ]]></param>
-                            <param name="Призначення"><![CDATA[ Для раковин ]]></param>
-                            <param name="Призначення"><![CDATA[ Для підлоги ]]></param>
-                            <param name="Призначення"><![CDATA[ Універсальний ]]></param>
-                            <param name="Призначення"><![CDATA[ Для видалення різних забруднень ]]></param>
-                            <param name="Призначення"><![CDATA[ Для душової кабіни ]]></param>
-                            <param name="Призначення"><![CDATA[ Для догляду за мармуром і гранітом ]]></param>
-                                        <param name="Рівень pH"><![CDATA[ 1 ]]></param>
-                            <param name="Термін придатності"><![CDATA[ 36 місяців з дати виготовлення. Дата виготовлення, серія і термін придатності вказані на упаковці ]]></param>
-                            <param name="Виробник"><![CDATA[ Польща ]]></param>
                             <param name="Гарантія"><![CDATA[ 14 днів ]]></param>
                                     <param name="Доставка/Оплата">
             Без предоплаты. Срок доставки до 3 дней</param>
@@ -140100,84 +140003,6 @@ Tenzi Gran Diw Blue – це більше, ніж мийний засіб. Це 
                             <param name="Термін придатності"><![CDATA[ 36 місяців з дати виготовлення. Дата виготовлення, серія і термін придатності вказані на упаковці ]]></param>
                             <param name="Розхід"><![CDATA[ 1-2 мл/м2 ]]></param>
                             <param name="Рівень pH"><![CDATA[ 9 ]]></param>
-                                    <param name="Доставка/Оплата">
-            Без предоплаты. Срок доставки до 3 дней</param>
-        </offer>
-<offer id="2121" available="true" selling_type="r">
-                        <name>Засіб для очищення грилів і духовок в промисловості TENZI GRAN SMOG Extra 1L</name><name_ua>Засіб для очищення грилів і духовок в промисловості TENZI GRAN SMOG Extra 1L</name_ua>
-                         <url>
-                                    https://tenzi.ua/products/gran-smog-extra-1l
-                            </url>
-            <quantity_in_stock>1</quantity_in_stock>
-             <price>
-                                    1216
-                            </price>
-            <currencyId>UAH</currencyId>
-            <categoryId>c282c6df-9f1d-4746-9261-bba387bd6388</categoryId>
-                            <picture>https://cdn.tenzi.ua/content/files/9/21/dc66906b81e7b6a4473ae8d791150219.jpeg</picture>
-                                        <vendorCode>SP28/001</vendorCode>
-                        
-            <description>Дуже концентрований, сильнодіючий засіб для очищення грилів, духовок, печей, решіток і камінів. Рекомендується для промислового використання (пекарні, коптильні, цехи тощо).
-
-Ефективно видаляє пригорілі забруднення та застарілий, застиглий жир. Може застосовуватися для усунення димової плівки, що виникла внаслідок пожежі.
-
-Сильно піниться. Не містить фосфатів і фосфонатів.
-
-Засіб не рекомендується використовувати на алюмінієвих поверхнях.
-
-Застосування:
-
-
-	Термокамери
-	Рами
-	Грилі
-	Духові шафи.</description><description_ua>Дуже концентрований, сильнодіючий засіб для очищення грилів, духовок, печей, решіток і камінів. Рекомендується для промислового використання (пекарні, коптильні, цехи тощо).
-
-Ефективно видаляє пригорілі забруднення та застарілий, застиглий жир. Може застосовуватися для усунення димової плівки, що виникла внаслідок пожежі.
-
-Сильно піниться. Не містить фосфатів і фосфонатів.
-
-Засіб не рекомендується використовувати на алюмінієвих поверхнях.
-
-Застосування:
-
-
-	Термокамери
-	Рами
-	Грилі
-	Духові шафи.</description_ua>
-                            <vendor>TENZI</vendor>
-                                        <param name=" Об&#039;єм"><![CDATA[ 1000 мл ]]></param>
-                            <param name="Концентрація"><![CDATA[ Концентрат ]]></param>
-                            <param name="Забруднення"><![CDATA[ Масляні забруднення ]]></param>
-                            <param name="Забруднення"><![CDATA[ Залишки їжі ]]></param>
-                            <param name="Забруднення"><![CDATA[ Різні забруднення ]]></param>
-                            <param name="Забруднення"><![CDATA[ Жир ]]></param>
-                            <param name="Забруднення"><![CDATA[ Стійкі забруднення і відкладення ]]></param>
-                            <param name="Забруднення"><![CDATA[ Сажа і нагар ]]></param>
-                            <param name="Забруднення"><![CDATA[ Бруд ]]></param>
-                            <param name="Забруднення"><![CDATA[ Плями ]]></param>
-                            <param name="Поверхня"><![CDATA[ Метал ]]></param>
-                            <param name="Поверхня"><![CDATA[ Склокераміка ]]></param>
-                            <param name="Поверхня"><![CDATA[ Чавун ]]></param>
-                            <param name="Призначення"><![CDATA[ Для чищення поверхонь ]]></param>
-                            <param name="Призначення"><![CDATA[ Для будинку ]]></param>
-                            <param name="Призначення"><![CDATA[ Для видалення жиру ]]></param>
-                            <param name="Призначення"><![CDATA[ Для видалення бруду ]]></param>
-                            <param name="Призначення"><![CDATA[ Для поверхонь ]]></param>
-                            <param name="Призначення"><![CDATA[ Для видалення різних забруднень ]]></param>
-                            <param name="Призначення"><![CDATA[ Для приміщень  ]]></param>
-                            <param name="Призначення"><![CDATA[ Для видалення кіптяви ]]></param>
-                            <param name="Тип засобу"><![CDATA[ Рідина ]]></param>
-                            <param name="Тип засобу"><![CDATA[ Рідкий засіб ]]></param>
-                            <param name="Клас засобу"><![CDATA[ Безфосфатні ]]></param>
-                            <param name="Склад"><![CDATA[ Луги ]]></param>
-                                        <param name="Рекомендації"><![CDATA[ Перед використанням спіньте розчин ]]></param>
-                            <param name="Гарантія"><![CDATA[ 14 днів ]]></param>
-                            <param name="Рівень pH"><![CDATA[ 14 ]]></param>
-                            <param name="Термін придатності"><![CDATA[ 36 місяців з дати виготовлення. Дата виготовлення, серія і термін придатності вказані на упаковці
- ]]></param>
-                            <param name="Виробник"><![CDATA[ Польща ]]></param>
                                     <param name="Доставка/Оплата">
             Без предоплаты. Срок доставки до 3 дней</param>
         </offer>
