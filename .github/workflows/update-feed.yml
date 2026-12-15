@@ -22,6 +22,8 @@ jobs:
           python-version: "3.12"
 
       - name: Run filter script
+        env:
+          BASMATI_URL: ${{ secrets.BASMATI_URL }}
         run: python filter_feed.py
 
       - name: Commit and push result
