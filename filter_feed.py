@@ -129,6 +129,7 @@ BASMATI_ADD_UA_FIELDS = False      # включить, если у файла н
 BASMATI_SKIP_UNAVAILABLE = True    # не добавлять товары, которых нет в наличии
 BASMATI_MARKUP_DEFAULT = 0         # 0 = цены поставщика без изменений
 BASMATI_MARKUP_BY_CATEGORY = {}
+BASMATI_KEEP_DISCOUNTS = True      # True = оставлять скидки (price + oldprice) как у поставщика
 
 
 SUPPLIERS = [
@@ -167,6 +168,7 @@ SUPPLIERS = [
         "add_ua_fields": BASMATI_ADD_UA_FIELDS,
         "markup_default": BASMATI_MARKUP_DEFAULT,
         "markup_by_category": BASMATI_MARKUP_BY_CATEGORY,
+        "keep_discounts": BASMATI_KEEP_DISCOUNTS,
     },
 ]
 
@@ -330,10 +332,11 @@ def filter_offers(content: str, supplier: dict, parent_of: dict):
     get_markup = build_get_markup(parent_of, supplier["markup_default"], supplier["markup_by_category"])
     name_keywords_lower = [kw.lower() for kw in supplier["excluded_name_keywords"]]
     skip_unavailable = supplier.get("skip_unavailable", False)
+    keep_discounts = supplier.get("keep_discounts", False)
 
     stats = {
         "kept": 0, "removed_name": 0, "removed_category": 0, "removed_unavailable": 0,
-        "removed_no_stock": 0, "removed_invalid_price": 0, "discounts_removed": 0,
+        "removed_no_stock": 0, "removed_invalid_price": 0, "discounts_removed": 0, "discounts_kept": 0,
         "markup_applied": 0, "markup_special": 0, "ua_fields_added": 0,
     }
 
@@ -377,7 +380,9 @@ def filter_offers(content: str, supplier: dict, parent_of: dict):
 
         # 6. Убираем скидку: заменяем price на oldprice и удаляем oldprice
         old_match = oldprice_pattern.search(block)
-        if old_match:
+        if old_match and keep_discounts:
+            stats["discounts_kept"] += 1
+        elif old_match:
             old_value = old_match.group(1)
             block = price_pattern.sub(f"<price>{old_value}</price>", block, count=1)
             block = oldprice_pattern.sub("", block, count=1)
@@ -395,6 +400,11 @@ def filter_offers(content: str, supplier: dict, parent_of: dict):
                 if cur_price_match:
                     new_value = apply_markup(float(cur_price_match.group(1)), rate)
                     block = price_pattern.sub(f"<price>{new_value}</price>", block, count=1)
+                    if keep_discounts:
+                        old_cur = oldprice_pattern.search(block)
+                        if old_cur:
+                            new_old = apply_markup(float(old_cur.group(1)), rate)
+                            block = oldprice_pattern.sub(f"<oldprice>{new_old}</oldprice>", block, count=1)
                     stats["markup_applied"] += 1
                     if special:
                         stats["markup_special"] += 1
@@ -528,6 +538,7 @@ def print_stats(name: str, stats: dict):
     print(f"[{name}] Удалено (нет в наличии, quantity=0): {stats['removed_no_stock']}")
     print(f"[{name}] Удалено (некорректная цена, 0 или отсутствует): {stats['removed_invalid_price']}")
     print(f"[{name}] Скидок убрано (price <- oldprice): {stats['discounts_removed']}")
+    print(f"[{name}] Скидок сохранено: {stats['discounts_kept']}")
     print(f"[{name}] Наценка применена к товарам: {stats['markup_applied']} "
           f"(из них по своим категориям: {stats['markup_special']})")
     print(f"[{name}] Добавлены name_ua/description_ua: {stats['ua_fields_added']}")
