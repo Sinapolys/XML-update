@@ -117,6 +117,20 @@ TENZI_MARKUP_BY_CATEGORY = {}
 #             False -> такой поставщик при сбое пропускается, остальные обновятся.
 #   min_size: минимальный размер ответа в байтах; меньше — считаем заглушкой и пробуем снова.
 # =====================================================================
+# ============================================================
+# ПОСТАВЩИК 3: basmati.com.ua (одежда для животных, only=clothes)
+# ============================================================
+# Ссылка содержит токен, поэтому в коде её НЕ хранят: она берётся из
+# секрета GitHub BASMATI_URL (Settings -> Secrets and variables -> Actions).
+BASMATI_URL = os.environ.get("BASMATI_URL", "").strip()
+BASMATI_EXCLUDED_CATEGORIES = set()
+BASMATI_EXCLUDED_NAME_KEYWORDS = []
+BASMATI_ADD_UA_FIELDS = False      # включить, если у файла нет name_ua
+BASMATI_SKIP_UNAVAILABLE = True    # не добавлять товары, которых нет в наличии
+BASMATI_MARKUP_DEFAULT = 0         # 0 = цены поставщика без изменений
+BASMATI_MARKUP_BY_CATEGORY = {}
+
+
 SUPPLIERS = [
     {
         "name": "knigovan",
@@ -141,6 +155,18 @@ SUPPLIERS = [
         "add_ua_fields": TENZI_ADD_UA_FIELDS,
         "markup_default": TENZI_MARKUP_DEFAULT,
         "markup_by_category": TENZI_MARKUP_BY_CATEGORY,
+    },
+    {
+        "name": "basmati",
+        "url": BASMATI_URL,
+        "min_size": 50_000,
+        "required": True,
+        "excluded_categories": BASMATI_EXCLUDED_CATEGORIES,
+        "excluded_name_keywords": BASMATI_EXCLUDED_NAME_KEYWORDS,
+        "skip_unavailable": BASMATI_SKIP_UNAVAILABLE,
+        "add_ua_fields": BASMATI_ADD_UA_FIELDS,
+        "markup_default": BASMATI_MARKUP_DEFAULT,
+        "markup_by_category": BASMATI_MARKUP_BY_CATEGORY,
     },
 ]
 
@@ -514,8 +540,13 @@ def main():
     for supplier in SUPPLIERS:
         name = supplier["name"]
         print(f"=== Поставщик: {name} ===")
-        print(f"Скачиваю фид: {supplier['url']}")
+        print("Скачиваю фид (ссылка скрыта)...")
         try:
+            if not supplier["url"]:
+                raise RuntimeError(
+                    "ссылка на фид пуста — для basmati создайте секрет BASMATI_URL "
+                    "и передайте его в workflow (см. update-feed.yml)"
+                )
             content = fetch_source(supplier["url"], min_size=supplier.get("min_size", 1_000_000))
             print(f"Скачано {len(content)} байт")
             if len(content) < supplier.get("min_size", 1_000_000):
