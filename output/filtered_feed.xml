@@ -132331,72 +132331,6 @@ Ceramic Hydro+ значно покращує зовнішній вигляд а�
                         <param name="Доставка/Оплата">
             Без предоплаты. Срок доставки до 3 дней</param>
         </offer>
-<offer id="2325" available="true" selling_type="r">
-                        <name>Засіб для миття підлог з антиковзними властивостями TENZI TOPEFEKT DIAM 5л</name><name_ua>Засіб для миття підлог з антиковзними властивостями TENZI TOPEFEKT DIAM 5л</name_ua>
-                         <url>
-                                    https://tenzi.ua/products/topefekt-diam-5l
-                            </url>
-            <quantity_in_stock>1</quantity_in_stock>
-             <price>
-                                    1863
-                            </price>
-            <currencyId>UAH</currencyId>
-            <categoryId>8c6b87b9-9d6a-4740-af60-f022610a8c89</categoryId>
-                            <picture>https://cdn.tenzi.ua/content/files/9/9b/a265a9d784fc03abd6184d08a46839b9.png</picture>
-                                        <vendorCode>P-03/005</vendorCode>
-                        
-            <description>Концентрований засіб для миття підлог. На основі воскових емульсій.
-
-Без фосфатів і фосфонатів.
-
-Має антиковзні, антивідблискові та антистатичні властивості.
-
-Ефективно очищає забруднення і створює полімерний захист, що перешкоджає осіданню бруду.
-
-Створює глянцевий ефект.
-
-Не залишає смуг та розводів.
-
-Рекомендується для очищення підлог у спортзалах, гіпермаркетах, на заводах, мийки керамічної та клінкерної плитки, лінолеуму та інших поверхонь, де є ризик послизнутися.</description><description_ua>Концентрований засіб для миття підлог. На основі воскових емульсій.
-
-Без фосфатів і фосфонатів.
-
-Має антиковзні, антивідблискові та антистатичні властивості.
-
-Ефективно очищає забруднення і створює полімерний захист, що перешкоджає осіданню бруду.
-
-Створює глянцевий ефект.
-
-Не залишає смуг та розводів.
-
-Рекомендується для очищення підлог у спортзалах, гіпермаркетах, на заводах, мийки керамічної та клінкерної плитки, лінолеуму та інших поверхонь, де є ризик послизнутися.</description_ua>
-                            <vendor>TENZI</vendor>
-                                        <param name=" Об&#039;єм"><![CDATA[ 5000 мл ]]></param>
-                            <param name="Концентрація"><![CDATA[ Концентрат ]]></param>
-                            <param name="Забруднення"><![CDATA[ Різні забруднення ]]></param>
-                            <param name="Забруднення"><![CDATA[ Бруд ]]></param>
-                            <param name="Забруднення"><![CDATA[ Плями ]]></param>
-                            <param name="Поверхня"><![CDATA[ Лінолеум, вінілові покриття ]]></param>
-                            <param name="Поверхня"><![CDATA[ Ламінат, пробка ]]></param>
-                            <param name="Поверхня"><![CDATA[ Кахель ]]></param>
-                            <param name="Поверхня"><![CDATA[ ПВХ ]]></param>
-                            <param name="Поверхня"><![CDATA[ Пластик ]]></param>
-                            <param name="Поверхня"><![CDATA[ Дерево ]]></param>
-                            <param name="Призначення"><![CDATA[ Для підлоги ]]></param>
-                            <param name="Тип засобу"><![CDATA[ Рідина ]]></param>
-                            <param name="Тип засобу"><![CDATA[ Рідкий засіб ]]></param>
-                            <param name="Клас засобу"><![CDATA[ Безфосфатні ]]></param>
-                            <param name="Особливості"><![CDATA[ Без розводів ]]></param>
-                            <param name="Особливості"><![CDATA[ Не потребує змивання ]]></param>
-                            <param name="Особливості"><![CDATA[ Із запахом ]]></param>
-                            <param name="Склад"><![CDATA[ Нейтральні ]]></param>
-                                        <param name="Рівень pH"><![CDATA[ 8,5 ]]></param>
-                            <param name="Виробник"><![CDATA[ Польща ]]></param>
-                            <param name="Термін придатності"><![CDATA[ 36 місяців з дати виготовлення. Дата виготовлення, серія і термін придатності вказані на упаковці ]]></param>
-                            <param name="Гарантія"><![CDATA[ 14 днів ]]></param>
-                                    <param name="Доставка/Оплата">
-            Без предоплаты. Срок доставки до 3 дней</param>
-        </offer>
 <offer id="2432" available="true" selling_type="r">
                         <name>Концентрат для ручного миття посуду TENZI BOBEREX, 5 L</name><name_ua>Концентрат для ручного миття посуду TENZI BOBEREX, 5 L</name_ua>
                          <url>
@@ -133352,7 +133286,7 @@ Ceramic Hydro+ значно покращує зовнішній вигляд а�
                          <url>
                                     https://tenzi.ua/products/antystat-1l
                             </url>
-            <quantity_in_stock>284</quantity_in_stock>
+            <quantity_in_stock>283</quantity_in_stock>
              <price>
                                     388
                             </price>
