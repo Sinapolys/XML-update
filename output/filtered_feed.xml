@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE yml_catalog SYSTEM "shops.dtd"> <yml_catalog date="2026-12-17 12:00">
+<!DOCTYPE yml_catalog SYSTEM "shops.dtd"> <yml_catalog date="2026-12-18 12:00">
 <shop>
 <url>https://knigovan.com/</url>
 <name>Книгован</name>
@@ -532,9 +532,9 @@
 <param name="Видавництво">Підручники і посібники</param></offer>
 
 <offer id="23936" available="true" in_stock="true" selling_type="r" >
-<name>НУШ Тренажер з математики 1 клас</name>
+<name>НУШ Тренажер УЛА з математики 1 клас </name>
 <vendorCode>9789662847789</vendorCode>
-<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/1-klas-1/nush-trenazher-z-matematyky-1-klas/</url>
+<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/1-klas-1/nush-trenazher-ula-z-matematyky-1-klas/</url>
 <currencyId>UAH</currencyId>
 <categoryId>8</categoryId>
 <price>46</price>
@@ -555,9 +555,9 @@
 <param name="ISBN">9789662847789</param>
 <param name="Видавництво">Ула</param></offer>
 <offer id="23937" available="true" in_stock="true" selling_type="r" >
-<name>НУШ Тренажер з математики 2 клас</name>
+<name>НУШ Тренажер УЛА з математики 2 клас</name>
 <vendorCode>9789662847796</vendorCode>
-<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/2-klas-1/nush-trenazher-z-matematyky-2-klas/</url>
+<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/2-klas-1/nush-trenazher-ula-z-matematyky-2-klas/</url>
 <currencyId>UAH</currencyId>
 <categoryId>9</categoryId>
 <price>46</price>
@@ -578,9 +578,9 @@
 <param name="ISBN">9789662847796</param>
 <param name="Видавництво">Ула</param></offer>
 <offer id="23938" available="true" in_stock="true" selling_type="r" >
-<name>НУШ Тренажер з математики 3 клас</name>
+<name>НУШ Тренажер УЛА з математики 3 клас</name>
 <vendorCode>9789662847802</vendorCode>
-<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/3-klas-1/nush-trenazher-z-matematyky-3-klas/</url>
+<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/3-klas-1/nush-trenazher-ula-z-matematyky-3-klas/</url>
 <currencyId>UAH</currencyId>
 <categoryId>10</categoryId>
 <price>50</price>
@@ -601,9 +601,9 @@
 <param name="ISBN">9789662847802</param>
 <param name="Видавництво">Ула</param></offer>
 <offer id="23939" available="true" in_stock="true" selling_type="r" >
-<name>НУШ Тренажер з математики 4 клас</name>
+<name>НУШ Тренажер УЛА з математики 4 клас</name>
 <vendorCode>9789662847819</vendorCode>
-<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/4-klas-1/nush-trenazher-z-matematyky-4-klas/</url>
+<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/4-klas-1/nush-trenazher-ula-z-matematyky-4-klas/</url>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <price>50</price>
@@ -4858,9 +4858,9 @@
 <param name="Тип обкладинки">м&apos;яка</param>
 <param name="ISBN">9789662842869</param></offer>
 <offer id="24282" available="true" in_stock="true" selling_type="r" >
-<name>Книга - тренажер. Рахуємо в межах 10</name>
+<name>Книга - тренажер УЛА Рахуємо в межах 10</name>
 <vendorCode>9789662844016</vendorCode>
-<url>https://knigovan.com/doshkilne-navchannia-nush/navchannia-hramoty-matematyka/trenazhery-ta-zoshyty/knyha-trenazher-rakhuiemo-v-mezhakh-10/</url>
+<url>https://knigovan.com/doshkilne-navchannia-nush/knyha-trenazher-ula-rakhuiemo-v-mezhakh-10/</url>
 <currencyId>UAH</currencyId>
 <categoryId>110</categoryId>
 <price>22</price>
@@ -4868,7 +4868,7 @@
 <vendor>УЛА</vendor>
 <description>
 <![CDATA[Серія "Книга - тренажер" допоможе малюкам освоїти навички рахунку, додавання і віднімання в межах 10, познайомитися з квітами і формами, засвоїти базові правила дорожнього руху і етикету, навчитися орієнтуватися в часі, користуватися годинником і календарем, дізнатися багато цікавого про світ тварин. Цікаві завдання дозволять закріпити отримані знання, а гра з рухомими колами сприятиме розвитку не лише уваги, уяви і логічного мислення, а й дрібної моторики. Видання призначене для спільної роботи дорослих з дітьми дошкільного віку. Книга - тренажер "Вважаємо в межах 10" допоможе малюкам освоїти навички рахунку, додавання і віднімання в межах 10.]]></description>
-<quantity_in_stock>1</quantity_in_stock>
+<quantity_in_stock>2</quantity_in_stock>
 <param name="Автор">Смирнова К. В.</param>
 <param name="Мова">українська</param>
 <param name="Вік">дошкольный</param>
@@ -4879,9 +4879,9 @@
 <param name="Тип обкладинки">м&apos;яка</param>
 <param name="ISBN">9789662844016</param></offer>
 <offer id="24283" available="true" in_stock="true" selling_type="r" >
-<name>Тренажер з англійської мови 2 клас. Reading</name>
+<name>Тренажер з англійської мови 2 клас УЛА Reading</name>
 <vendorCode>9789662840797</vendorCode>
-<url>https://knigovan.com/pochatkova-shkola-nush/inozemni-movy-1-4-klasy/trenazher-z-anhliiskoi-movy-2-klas-reading/</url>
+<url>https://knigovan.com/pochatkova-shkola-nush/inozemni-movy-1-4-klasy/trenazher-z-anhliiskoi-movy-2-klas-ula-reading/</url>
 <currencyId>UAH</currencyId>
 <categoryId>9</categoryId>
 <price>50</price>
@@ -4900,9 +4900,9 @@
 <param name="Тип обкладинки">м&apos;яка</param>
 <param name="ISBN">9789662840797</param></offer>
 <offer id="24284" available="true" in_stock="true" selling_type="r" >
-<name>Тренажер з англійської мови 1 клас. Reading</name>
+<name>Тренажер з англійської мови 1 клас УЛА Reading</name>
 <vendorCode>9789662840780</vendorCode>
-<url>https://knigovan.com/pochatkova-shkola-nush/inozemni-movy-1-4-klasy/trenazher-z-anhliiskoi-movy-1-klas-reading/</url>
+<url>https://knigovan.com/pochatkova-shkola-nush/inozemni-movy-1-4-klasy/trenazher-z-anhliiskoi-movy-1-klas-ula-reading/</url>
 <currencyId>UAH</currencyId>
 <categoryId>8</categoryId>
 <price>50</price>
@@ -4921,9 +4921,9 @@
 <param name="Тип обкладинки">м&apos;яка</param>
 <param name="ISBN">9789662840780</param></offer>
 <offer id="24285" available="true" in_stock="true" selling_type="r" >
-<name>Тренажер з англійської мови 3 клас. Reading</name>
+<name>Тренажер з англійської мови 3 клас УЛА Reading</name>
 <vendorCode>9789662840803</vendorCode>
-<url>https://knigovan.com/pochatkova-shkola-nush/inozemni-movy-1-4-klasy/trenazher-z-anhliiskoi-movy-3-klas-reading/</url>
+<url>https://knigovan.com/pochatkova-shkola-nush/inozemni-movy-1-4-klasy/trenazher-z-anhliiskoi-movy-3-klas-ula-reading/</url>
 <currencyId>UAH</currencyId>
 <categoryId>10</categoryId>
 <price>50</price>
@@ -4942,9 +4942,9 @@
 <param name="Тип обкладинки">м&apos;яка</param>
 <param name="ISBN">9789662840803</param></offer>
 <offer id="24286" available="true" in_stock="true" selling_type="r" >
-<name>Тренажер з англійської мови 4 клас. Reading</name>
+<name>Тренажер з англійської мови 4 клас УЛА Reading</name>
 <vendorCode>9789662840810</vendorCode>
-<url>https://knigovan.com/pochatkova-shkola-nush/inozemni-movy-1-4-klasy/trenazher-z-anhliiskoi-movy-4-klas-reading/</url>
+<url>https://knigovan.com/pochatkova-shkola-nush/inozemni-movy-1-4-klasy/trenazher-z-anhliiskoi-movy-4-klas-ula-reading/</url>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <price>50</price>
@@ -6767,9 +6767,9 @@
 
 
 <offer id="24403" available="true" in_stock="true" selling_type="r" >
-<name>Англійська у віршах та наліпках. Фрукти та овочі. Fruit and vegetables</name>
+<name>Англійська у віршах з наліпками УЛА Фрукти та овочі Fruit and vegetables</name>
 <vendorCode>9789662844443</vendorCode>
-<url>https://knigovan.com/doshkilne-navchannia-nush/inozemna-mova/knyzhky-z-nalipkamy-1/anhliiska-u-virshakh-ta-nalipkakh-frukty-ta-ovochi-fruit-and-vegetables/</url>
+<url>https://knigovan.com/pochatkova-shkola-nush/anhliiska-u-virshakh-z-nalipkamy-ula-frukty-ta-ovochi-fruit-and-vegetables/</url>
 <currencyId>UAH</currencyId>
 <categoryId>104</categoryId>
 <price>28</price>
@@ -6781,16 +6781,16 @@
 <param name="Автор">Смирнова Е. В.</param>
 <param name="Мова">українська, англійська</param>
 <param name="Вік">дошкольный</param>
-<param name="Тип">Книга с наклейками</param>
-<param name="Серія">Английский в стихах и наклейках</param>
+<param name="Тип">Тематичний словничок</param>
+<param name="Серія">Англійська у віршах з наліпками</param>
 <param name="Кількість сторінок">16</param>
 <param name="Тип паперу">кольорова</param>
 <param name="Тип обкладинки">м&apos;яка</param>
 <param name="ISBN">9789662844443</param></offer>
 <offer id="24404" available="true" in_stock="true" selling_type="r" >
-<name>Англійська у віршах та наліпках. Цифри. Форми. Кольори. Numbers. Shapes. Colours</name>
+<name>Англійська у віршах з наліпками УЛА Цифри Форми Кольори Numbers Shapes Colours</name>
 <vendorCode>9789662844450</vendorCode>
-<url>https://knigovan.com/doshkilne-navchannia-nush/inozemna-mova/knyzhky-z-nalipkamy-1/anhliiska-u-virshakh-ta-nalipkakh-tsyfry-formy-kolory-numbers-shapes-colours/</url>
+<url>https://knigovan.com/pochatkova-shkola-nush/anhliiska-u-virshakh-z-nalipkamy-ula-tsyfry-formy-kolory-numbers-shapes-colours/</url>
 <currencyId>UAH</currencyId>
 <categoryId>104</categoryId>
 <price>28</price>
@@ -6802,16 +6802,16 @@
 <param name="Автор">Смирнова Е. В.</param>
 <param name="Мова">українська, англійська</param>
 <param name="Вік">дошкольный</param>
-<param name="Тип">Книга с наклейками</param>
-<param name="Серія">Английский в стихах и наклейках</param>
+<param name="Тип">Тематичний словничок</param>
+<param name="Серія">Англійська у віршах з наліпками</param>
 <param name="Кількість сторінок">16</param>
 <param name="Тип паперу">кольорова</param>
 <param name="Тип обкладинки">м&apos;яка</param>
 <param name="ISBN">9789662844450</param></offer>
 <offer id="24405" available="true" in_stock="true" selling_type="r" >
-<name>Я вчуся з наліпками. Букви</name>
+<name>Я вчуся з наліпками УЛА Букви</name>
 <vendorCode>9789662843651</vendorCode>
-<url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-3-rokiv/ya-vchusia-z-nalipkamy-bukvy/</url>
+<url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-3-rokiv/ya-vchusia-z-nalipkamy-ula-bukvy/</url>
 <currencyId>UAH</currencyId>
 <categoryId>126</categoryId>
 <price>34</price>
@@ -6824,15 +6824,15 @@
 <param name="Мова">українська</param>
 <param name="Вік">дошкольный</param>
 <param name="Тип">Книга с наклейками</param>
-<param name="Серія">Я учусь с наклейками</param>
+<param name="Серія">Я вчуся з наліпками</param>
 <param name="Кількість сторінок">16</param>
 <param name="Тип паперу">кольорова</param>
 <param name="Тип обкладинки">м&apos;яка</param>
 <param name="ISBN">9789662843651</param></offer>
 <offer id="24406" available="true" in_stock="true" selling_type="r" >
-<name>Я вчуся з наліпками. Доповни малюнок</name>
+<name>Я вчуся з наліпками УЛА Доповни малюнок</name>
 <vendorCode>9789662843781</vendorCode>
-<url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-3-rokiv/ya-vchusia-z-nalipkamy-dopovny-maliunok/</url>
+<url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-3-rokiv/ya-vchusia-z-nalipkamy-ula-dopovny-maliunok/</url>
 <currencyId>UAH</currencyId>
 <categoryId>126</categoryId>
 <price>34</price>
@@ -6845,15 +6845,15 @@
 <param name="Мова">українська</param>
 <param name="Вік">дошкольный</param>
 <param name="Тип">Книга с наклейками</param>
-<param name="Серія">Я учусь с наклейками</param>
+<param name="Серія">Я вчуся з наліпками</param>
 <param name="Кількість сторінок">16</param>
 <param name="Тип паперу">кольорова</param>
 <param name="Тип обкладинки">м&apos;яка</param>
 <param name="ISBN">9789662843781</param></offer>
 <offer id="24407" available="true" in_stock="true" selling_type="r" >
-<name>Я вчуся з наліпками. Логіка</name>
+<name>Я вчуся з наліпками УЛА Логіка</name>
 <vendorCode>9789662843675</vendorCode>
-<url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-3-rokiv/ya-vchusia-z-nalipkamy-lohika/</url>
+<url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-3-rokiv/ya-vchusia-z-nalipkamy-ula-lohika/</url>
 <currencyId>UAH</currencyId>
 <categoryId>126</categoryId>
 <price>34</price>
@@ -6866,15 +6866,15 @@
 <param name="Мова">українська</param>
 <param name="Вік">дошкольный</param>
 <param name="Тип">Книга с наклейками</param>
-<param name="Серія">Я учусь с наклейками</param>
+<param name="Серія">Я вчуся з наліпками</param>
 <param name="Кількість сторінок">16</param>
 <param name="Тип паперу">кольорова</param>
 <param name="Тип обкладинки">м&apos;яка</param>
 <param name="ISBN">9789662843675</param></offer>
 <offer id="24408" available="true" in_stock="true" selling_type="r" >
-<name>Я вчуся з наліпками. Кольори</name>
+<name>Я вчуся з наліпками УЛА Кольори</name>
 <vendorCode>9789662843798</vendorCode>
-<url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-3-rokiv/ya-vchusia-z-nalipkamy-kolory/</url>
+<url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-3-rokiv/ya-vchusia-z-nalipkamy-ula-kolory/</url>
 <currencyId>UAH</currencyId>
 <categoryId>126</categoryId>
 <price>34</price>
@@ -6887,15 +6887,15 @@
 <param name="Мова">українська</param>
 <param name="Вік">дошкольный</param>
 <param name="Тип">Книга с наклейками</param>
-<param name="Серія">Я учусь с наклейками</param>
+<param name="Серія">Я вчуся з наліпками</param>
 <param name="Кількість сторінок">16</param>
 <param name="Тип паперу">кольорова</param>
 <param name="Тип обкладинки">м&apos;яка</param>
 <param name="ISBN">9789662843798</param></offer>
 <offer id="24409" available="true" in_stock="true" selling_type="r" >
-<name>Я вчуся з наліпками. Лічба</name>
+<name>Я вчуся з наліпками УЛА Лічба</name>
 <vendorCode>9789662843668</vendorCode>
-<url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-3-rokiv/ya-vchusia-z-nalipkamy-lichba/</url>
+<url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-3-rokiv/ya-vchusia-z-nalipkamy-ula-lichba/</url>
 <currencyId>UAH</currencyId>
 <categoryId>126</categoryId>
 <price>34</price>
@@ -6908,15 +6908,15 @@
 <param name="Мова">українська</param>
 <param name="Вік">дошкольный</param>
 <param name="Тип">Книга с наклейками</param>
-<param name="Серія">Я учусь с наклейками</param>
+<param name="Серія">Я вчуся з наліпками</param>
 <param name="Кількість сторінок">16</param>
 <param name="Тип паперу">кольорова</param>
 <param name="Тип обкладинки">м&apos;яка</param>
 <param name="ISBN">9789662843668</param></offer>
 <offer id="24410" available="true" in_stock="true" selling_type="r" >
-<name>Я вчуся з наліпками. Мозаїка</name>
+<name>Я вчуся з наліпками УЛА Мозаїка</name>
 <vendorCode>9789662843682</vendorCode>
-<url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-3-rokiv/ya-vchusia-z-nalipkamy-mozaika/</url>
+<url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-3-rokiv/ya-vchusia-z-nalipkamy-ula-mozaika/</url>
 <currencyId>UAH</currencyId>
 <categoryId>126</categoryId>
 <price>34</price>
@@ -6929,15 +6929,15 @@
 <param name="Мова">українська</param>
 <param name="Вік">дошкольный</param>
 <param name="Тип">Книга с наклейками</param>
-<param name="Серія">Я учусь с наклейками</param>
+<param name="Серія">Я вчуся з наліпками</param>
 <param name="Кількість сторінок">16</param>
 <param name="Тип паперу">кольорова</param>
 <param name="Тип обкладинки">м&apos;яка</param>
 <param name="ISBN">9789662843682</param></offer>
 <offer id="24411" available="true" in_stock="true" selling_type="r" >
-<name>Я вчуся з наліпками. Пам´ять та увага</name>
+<name>Я вчуся з наліпками УЛА Пам´ять та увага</name>
 <vendorCode>9789662843804</vendorCode>
-<url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-3-rokiv/ya-vchusia-z-nalipkamy-pam-iat-ta-uvaha/</url>
+<url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-3-rokiv/ya-vchusia-z-nalipkamy-ula-pam-iat-ta-uvaha/</url>
 <currencyId>UAH</currencyId>
 <categoryId>126</categoryId>
 <price>34</price>
@@ -6950,15 +6950,15 @@
 <param name="Мова">українська</param>
 <param name="Вік">дошкольный</param>
 <param name="Тип">Книга с наклейками</param>
-<param name="Серія">Я учусь с наклейками</param>
+<param name="Серія">Я вчуся з наліпками</param>
 <param name="Кількість сторінок">16</param>
 <param name="Тип паперу">кольорова</param>
 <param name="Тип обкладинки">м&apos;яка</param>
 <param name="ISBN">9789662843804</param></offer>
 <offer id="24412" available="true" in_stock="true" selling_type="r" >
-<name>Я вчуся з наліпками. Форми</name>
+<name>Я вчуся з наліпками УЛА Форми</name>
 <vendorCode>9789662843811</vendorCode>
-<url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-3-rokiv/ya-vchusia-z-nalipkamy-formy/</url>
+<url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-3-rokiv/ya-vchusia-z-nalipkamy-ula-formy/</url>
 <currencyId>UAH</currencyId>
 <categoryId>126</categoryId>
 <price>34</price>
@@ -6971,7 +6971,7 @@
 <param name="Мова">українська</param>
 <param name="Вік">дошкольный</param>
 <param name="Тип">Книга с наклейками</param>
-<param name="Серія">Я учусь с наклейками</param>
+<param name="Серія">Я вчуся з наліпками</param>
 <param name="Кількість сторінок">16</param>
 <param name="Тип паперу">кольорова</param>
 <param name="Тип обкладинки">м&apos;яка</param>
@@ -7001,9 +7001,9 @@
 <param name="Тип обкладинки">м&apos;яка</param>
 <param name="ISBN">9789662841541</param></offer>
 <offer id="24418" available="true" in_stock="true" selling_type="r" >
-<name>Пам’ятка молодшому школярику</name>
+<name>Довідник віяло УЛА Пам’ятка молодшому школяру</name>
 <vendorCode>9786177576067</vendorCode>
-<url>https://knigovan.com/pochatkova-shkola-nush/pam-iatka-molodshomu-shkoliaryku/</url>
+<url>https://knigovan.com/pochatkova-shkola-nush/dovidnyk-viialo-ula-pam-iatka-molodshomu-shkoliaru/</url>
 <currencyId>UAH</currencyId>
 <categoryId>8</categoryId>
 <price>25</price>
@@ -7015,15 +7015,55 @@
 <param name="Автор">Столяренко А. В.</param>
 <param name="Мова">українська</param>
 <param name="Вік">начальная школа</param>
-<param name="Тип">Экспресс-словарь</param>
-<param name="Серія">Все базовые правила</param>
+<param name="Тип">Довідник-віяло</param>
+<param name="Серія">Пам’ятка для початкової школи</param>
 <param name="Кількість сторінок">10</param>
 <param name="Тип паперу">кольорова</param>
 <param name="ISBN">9786177576067</param></offer>
 
 
-
-
+<offer id="24421" available="true" in_stock="true" selling_type="r" >
+<name>Книга - тренажер УЛА  Вивчаємо підводний світ</name>
+<vendorCode>9789662844542</vendorCode>
+<url>https://knigovan.com/doshkilne-navchannia-nush/knyha-trenazher-ula-vyvchaiemo-pidvodnyi-svit/</url>
+<currencyId>UAH</currencyId>
+<categoryId>110</categoryId>
+<price>22</price>
+<picture>https://knigovan.com/image/catalog/unixml/54/24421/kniga_trenazher_vivcha_mo_pidvodniy_svit.jpg</picture>
+<vendor>УЛА</vendor>
+<description>
+<![CDATA[Серія "Книга - тренажер" допоможе малюкам освоїти навички рахунку, додавання і віднімання в межах 10, вивчити базові форми та кольори, засвоїти базові правила дорожнього руху і етикету, навчитися орієнтуватися в часі, користуватися годинником і календарем, дізнатися багато цікавого про світ тварин. Завдяки цим виданням дітлахи:* вивчать цифри, числа й математичні знаки;* засвоять правила безпечної поведінки на дорозі, познайомляться з дорожніми знаками;* дістануть уявлення про гарні манери та ввічливе спілкування;* потренуються визначати час за допомогою годинника, користуватися календарем, розрізняти частини доби й пори року;* вивчать англійські букви та слова;* засвоять українську абетку. Цікаві завдання допоможуть закріпити здобуті знання, а гра з рухомими кругами дозволить розвинути мислення й мовлення, крім уваги, уяви та логічного мислення, ще й дрібну моторику. Книжки для дошкільнят серії "Книга - тренажер" призначені для спільної роботи батьків з малюками. Книга - тренажер "Вивчаємо підводний світ" допоможе малюкам дізнатися багато цікавого про підводний світ.]]></description>
+<quantity_in_stock>2</quantity_in_stock>
+<param name="Автор">Смирнова Е. В.</param>
+<param name="Мова">українська</param>
+<param name="Вік">дошкольный</param>
+<param name="Тип">Тренажер</param>
+<param name="Серія">Книга-тренажер</param>
+<param name="Кількість сторінок">6</param>
+<param name="Тип паперу">кольорова</param>
+<param name="Тип обкладинки">м&apos;яка</param>
+<param name="ISBN">9789662844542</param></offer>
+<offer id="24422" available="true" in_stock="true" selling_type="r" >
+<name>Книга - тренажер УЛА Ідемо до зоопарку</name>
+<vendorCode>9789662844566</vendorCode>
+<url>https://knigovan.com/doshkilne-navchannia-nush/knyha-trenazher-ula-idemo-do-zooparku/</url>
+<currencyId>UAH</currencyId>
+<categoryId>110</categoryId>
+<price>22</price>
+<picture>https://knigovan.com/image/catalog/unixml/54/24422/kniga_trenazher_idemo_do_zooparku.jpg</picture>
+<vendor>УЛА</vendor>
+<description>
+<![CDATA[Серія "Книга - тренажер" допоможе малюкам освоїти навички рахунку, додавання і віднімання в межах 10, вивчити базові форми та кольори, засвоїти базові правила дорожнього руху і етикету, навчитися орієнтуватися в часі, користуватися годинником і календарем, дізнатися багато цікавого про світ тварин. Завдяки цим виданням дітлахи:* вивчать цифри, числа й математичні знаки;* засвоять правила безпечної поведінки на дорозі, познайомляться з дорожніми знаками;* дістануть уявлення про гарні манери та ввічливе спілкування;* потренуються визначати час за допомогою годинника, користуватися календарем, розрізняти частини доби й пори року;* вивчать англійські букви та слова;* засвоять українську абетку. Цікаві завдання допоможуть закріпити здобуті знання, а гра з рухомими кругами дозволить розвинути мислення й мовлення, крім уваги, уяви та логічного мислення, ще й дрібну моторику. Книжки для дошкільнят серії "Книга - тренажер" призначені для спільної роботи батьків з малюками. Книга - тренажер "Ідемо до зоопарку" допоможе малюкам дізнатися багато цікавого про світ тварин.]]></description>
+<quantity_in_stock>2</quantity_in_stock>
+<param name="Автор">Смирнова Е. В.</param>
+<param name="Мова">українська</param>
+<param name="Вік">дошкольный</param>
+<param name="Тип">Тренажер</param>
+<param name="Серія">Книга-тренажер</param>
+<param name="Кількість сторінок">6</param>
+<param name="Тип паперу">кольорова</param>
+<param name="Тип обкладинки">м&apos;яка</param>
+<param name="ISBN">9789662844566</param></offer>
 
 
 
@@ -7054,9 +7094,9 @@
 <param name="Формат, розмір">260*200 мм.</param>
 <param name="Видавництво">Торсiнг</param></offer>
 <offer id="24429" available="true" in_stock="true" selling_type="r" >
-<name>Книга з наліпками для малюків УЛА Аплікації Бджілка</name>
+<name>Книга з наліпками для малюків УЛА Наліпки Аплікації  Бджілка</name>
 <vendorCode>9789662844726</vendorCode>
-<url>https://knigovan.com/dozvillia-ihry/knyha-z-nalipkamy-dlia-maliukiv-ula-aplikatsii-bdzhilka/</url>
+<url>https://knigovan.com/dozvillia-ihry/knyha-z-nalipkamy-dlia-maliukiv-ula-nalipky-aplikatsii-bdzhilka/</url>
 <currencyId>UAH</currencyId>
 <categoryId>125</categoryId>
 <price>55</price>
@@ -8289,26 +8329,7 @@
 
 
 
-<offer id="24539" available="true" in_stock="true" selling_type="r" >
-<name>Книга Великодні наліпки УЛА Писанка 250 наліпок</name>
-<vendorCode>9789662844825</vendorCode>
-<url>https://knigovan.com/dozvillia-ihry/knyzhky-z-nalipkamy/knyha-velykodni-nalipky-ula-pysanka-250-nalipok/</url>
-<currencyId>UAH</currencyId>
-<categoryId>127</categoryId>
-<price>41</price>
-<picture>https://knigovan.com/image/catalog/unixml/54/24539/kniga_velikodni_nalipki_ula_pisanka_250_nalipok.jpg</picture>
-<vendor>УЛА</vendor>
-<description>
-<![CDATA[Книга «Великодні наліпки» створена для веселого дитячого дозвілля! До набору входять кольорові наліпки із зображеннями писанок та крашанок, святкових пасок, весняних квітів. Також тут є інші тематичні наліпки, наприклад, свічки, вербові гілочки, курчата та зайченята! За бажання дитина може прикрасити наліпками великодній кошик, «поклавши» до нього паски та писанки, а також оформити вітальну листівку до свята. Книга допомагає розвинути увагу, творчі здібності та вміння фантазувати, а також будуть корисними для покращення дрібної моторики пальців.  Великий асортимент наліпок в нашому інтернет магазині, можна придбати за ціной видавництва.]]></description>
-<quantity_in_stock>100</quantity_in_stock>
-<param name="Мова">українська</param>
-<param name="Вік">1-6 лет</param>
-<param name="Тип">для дітей</param>
-<param name="Серія">250 наліпок</param>
-<param name="Кількість сторінок">4</param>
-<param name="Тип паперу">кольорова</param>
-<param name="Тип обкладинки">м&apos;яка</param>
-<param name="ISBN">9789662844825</param></offer>
+
 <offer id="24540" available="true" in_stock="true" selling_type="r" >
 <name>Книга Великодні наліпки УЛА Паска 250 наліпок</name>
 <vendorCode>9789662844818</vendorCode>
@@ -8330,9 +8351,9 @@
 <param name="Тип обкладинки">м&apos;яка</param>
 <param name="ISBN">9789662844818</param></offer>
 <offer id="24541" available="true" in_stock="true" selling_type="r" >
-<name>Чарівна книга для дівчат</name>
+<name>Книжкова скарбничка УЛА Чарівна книга для дівчат</name>
 <vendorCode>9789662843965</vendorCode>
-<url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/entsyklopedii/charivna-knyha-dlia-divchat/</url>
+<url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/entsyklopedii/knyzhkova-skarbnychka-ula-charivna-knyha-dlia-divchat/</url>
 <currencyId>UAH</currencyId>
 <categoryId>144</categoryId>
 <price>250</price>
@@ -8344,8 +8365,8 @@
 <param name="Автор">Смирнова К. В.</param>
 <param name="Мова">українська</param>
 <param name="Вік">6-16 років</param>
-<param name="Тип">книга для чтения</param>
-<param name="Серія">пізнавальне</param>
+<param name="Тип">Пізнавальна книга</param>
+<param name="Серія">Книжкова скарбничка</param>
 <param name="Кількість сторінок">60</param>
 <param name="Тип паперу">офсет, кольорова</param>
 <param name="Тип обкладинки">тверда</param>
@@ -8801,9 +8822,9 @@
 <param name="Тип обкладинки">м&apos;яка, ламінована</param>
 <param name="ISBN">2005000000430</param></offer>
 <offer id="24585" available="true" in_stock="true" selling_type="r" >
-<name>Найшвидший спосіб вивчити 50 англійських слів</name>
+<name>Найшвидший спосіб УЛА Вивчити 50 англійських слів</name>
 <vendorCode>9789662844894</vendorCode>
-<url>https://knigovan.com/doshkilne-navchannia-nush/inozemna-mova/knyzhky-z-nalipkamy-1/naishvydshyi-sposib-vyvchyty-50-anhliiskykh-sliv/</url>
+<url>https://knigovan.com/doshkilne-navchannia-nush/inozemna-mova/knyzhky-z-nalipkamy-1/naishvydshyi-sposib-ula-vyvchyty-50-anhliiskykh-sliv/</url>
 <currencyId>UAH</currencyId>
 <categoryId>103</categoryId>
 <price>24</price>
@@ -8823,9 +8844,9 @@
 <param name="ISBN">9789662844894</param>
 <param name="Видавництво">Ула</param></offer>
 <offer id="24586" available="true" in_stock="true" selling_type="r" >
-<name>Найшвидший спосіб вивчити англійський алфавіт</name>
+<name>Найшвидший спосіб УЛА  Вивчити англійський алфавіт</name>
 <vendorCode>9789662844917</vendorCode>
-<url>https://knigovan.com/doshkilne-navchannia-nush/inozemna-mova/knyzhky-z-nalipkamy-1/naishvydshyi-sposib-vyvchyty-anhliiskyi-alfavit/</url>
+<url>https://knigovan.com/doshkilne-navchannia-nush/inozemna-mova/knyzhky-z-nalipkamy-1/naishvydshyi-sposib-ula-vyvchyty-anhliiskyi-alfavit/</url>
 <currencyId>UAH</currencyId>
 <categoryId>103</categoryId>
 <price>24</price>
@@ -8845,9 +8866,9 @@
 <param name="ISBN">9789662844917</param>
 <param name="Видавництво">Ула</param></offer>
 <offer id="24587" available="true" in_stock="true" selling_type="r" >
-<name>Найшвидший спосіб вивчити алфавіт</name>
+<name>Найшвидший спосіб УЛА  Вивчити алфавіт</name>
 <vendorCode>9789662844900</vendorCode>
-<url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/naishvydshyi-sposib-vyvchyty-alfavit/</url>
+<url>https://knigovan.com/doshkilne-navchannia-nush/naishvydshyi-sposib-ula-vyvchyty-alfavit/</url>
 <currencyId>UAH</currencyId>
 <categoryId>95</categoryId>
 <price>24</price>
@@ -8867,9 +8888,9 @@
 <param name="ISBN">9789662844900</param>
 <param name="Видавництво">Ула</param></offer>
 <offer id="24588" available="true" in_stock="true" selling_type="r" >
-<name>Найшвидший спосіб вивчити цифри</name>
+<name>Найшвидший спосіб УЛА Вивчити цифри</name>
 <vendorCode>9789662844931</vendorCode>
-<url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/naishvydshyi-sposib-vyvchyty-tsyfry/</url>
+<url>https://knigovan.com/doshkilne-navchannia-nush/naishvydshyi-sposib-ula-vyvchyty-tsyfry/</url>
 <currencyId>UAH</currencyId>
 <categoryId>95</categoryId>
 <price>24</price>
@@ -8889,9 +8910,9 @@
 <param name="ISBN">9789662844931</param>
 <param name="Видавництво">Ула</param></offer>
 <offer id="24589" available="true" in_stock="true" selling_type="r" >
-<name>Найшвидший спосіб вивчити форми та кольори</name>
+<name>Найшвидший спосіб УЛА Вивчити форми та кольори</name>
 <vendorCode>9789662844924</vendorCode>
-<url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/naishvydshyi-sposib-vyvchyty-formy-ta-kolory/</url>
+<url>https://knigovan.com/doshkilne-navchannia-nush/naishvydshyi-sposib-ula-vyvchyty-formy-ta-kolory/</url>
 <currencyId>UAH</currencyId>
 <categoryId>95</categoryId>
 <price>24</price>
@@ -8911,9 +8932,9 @@
 <param name="ISBN">9789662844924</param>
 <param name="Видавництво">Ула</param></offer>
 <offer id="24590" available="true" in_stock="true" selling_type="r" >
-<name>Найшвидший спосіб рахуємо в межах 10</name>
+<name>Найшвидший спосіб УЛА Рахуємо в межах 10</name>
 <vendorCode>9789662844948</vendorCode>
-<url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/naishvydshyi-sposib-rakhuiemo-v-mezhakh-10/</url>
+<url>https://knigovan.com/doshkilne-navchannia-nush/naishvydshyi-sposib-ula-rakhuiemo-v-mezhakh-10/</url>
 <currencyId>UAH</currencyId>
 <categoryId>95</categoryId>
 <price>24</price>
@@ -8934,9 +8955,9 @@
 <param name="Видавництво">Ула</param></offer>
 
 <offer id="24592" available="true" in_stock="true" selling_type="r" >
-<name>Українська мова 3 клас. Довідник школяра</name>
+<name>Пам’ятка для початкової школи УЛА Українська мова 3 клас</name>
 <vendorCode>9789662845167</vendorCode>
-<url>https://knigovan.com/pochatkova-shkola-nush/dovidnyky/ukrainska-mova-3-klas-dovidnyk-shkoliara/</url>
+<url>https://knigovan.com/pochatkova-shkola-nush/dovidnyky/pam-iatka-dlia-pochatkovoi-shkoly-ula-ukrainska-mova-3-klas/</url>
 <currencyId>UAH</currencyId>
 <categoryId>10</categoryId>
 <price>17</price>
@@ -8956,9 +8977,9 @@
 <param name="ISBN">9789662845167</param>
 <param name="Видавництво">Ула</param></offer>
 <offer id="24593" available="true" in_stock="true" selling_type="r" >
-<name>Українська мова 4 клас. Довідник школяра</name>
+<name>Пам’ятка для початкової школи УЛА  Українська мова 4 клас</name>
 <vendorCode>9789662845174</vendorCode>
-<url>https://knigovan.com/pochatkova-shkola-nush/dovidnyky/ukrainska-mova-4-klas-dovidnyk-shkoliara/</url>
+<url>https://knigovan.com/pochatkova-shkola-nush/dovidnyky/pam-iatka-dlia-pochatkovoi-shkoly-ula-ukrainska-mova-4-klas/</url>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <price>17</price>
@@ -8978,9 +8999,9 @@
 <param name="ISBN">9789662845174</param>
 <param name="Видавництво">Ула</param></offer>
 <offer id="24594" available="true" in_stock="true" selling_type="r" >
-<name>Англійська мова. Алфавіт та прописи 1-2 класи. Довідник школяра</name>
+<name>Пам’ятка для початкової школи УЛА  Англійська мова Алфавіт та прописи 1-2 класи </name>
 <vendorCode>9789662845129</vendorCode>
-<url>https://knigovan.com/pochatkova-shkola-nush/anhliiska-mova-alfavit-ta-propysy-1-2-klasy-dovidnyk-shkoliara/</url>
+<url>https://knigovan.com/pochatkova-shkola-nush/pam-iatka-dlia-pochatkovoi-shkoly-ula-anhliiska-mova-alfavit-ta-propysy-1-2-klasy/</url>
 <currencyId>UAH</currencyId>
 <categoryId>8</categoryId>
 <price>17</price>
@@ -9000,9 +9021,9 @@
 <param name="ISBN">9789662845129</param>
 <param name="Видавництво">Ула</param></offer>
 <offer id="24595" available="true" in_stock="true" selling_type="r" >
-<name>Англійська мова. Базова лексика 1-4 класи. Довідник школяра</name>
+<name>Пам’ятка для початкової школи УЛА  Англійська мова Базова лексика 1-4 класи</name>
 <vendorCode>9789662845136</vendorCode>
-<url>https://knigovan.com/pochatkova-shkola-nush/anhliiska-mova-bazova-leksyka-1-4-klasy-dovidnyk-shkoliara/</url>
+<url>https://knigovan.com/pochatkova-shkola-nush/pam-iatka-dlia-pochatkovoi-shkoly-ula-anhliiska-mova-bazova-leksyka-1-4-klasy/</url>
 <currencyId>UAH</currencyId>
 <categoryId>33</categoryId>
 <price>17</price>
@@ -9022,9 +9043,9 @@
 <param name="ISBN">9789662845136</param>
 <param name="Видавництво">Ула</param></offer>
 <offer id="24596" available="true" in_stock="true" selling_type="r" >
-<name>Англійська мова. Розмовні теми та діалоги 2-4 класи. Довідник школяра</name>
+<name>Пам’ятка для початкової школи УЛА  Англійська мова Розмовні теми та діалоги 2-4 класи</name>
 <vendorCode>9789662845143</vendorCode>
-<url>https://knigovan.com/pochatkova-shkola-nush/anhliiska-mova-rozmovni-temy-ta-dialohy-2-4-klasy-dovidnyk-shkoliara/</url>
+<url>https://knigovan.com/pochatkova-shkola-nush/pam-iatka-dlia-pochatkovoi-shkoly-ula-anhliiska-mova-rozmovni-temy-ta-dialohy-2-4-klasy/</url>
 <currencyId>UAH</currencyId>
 <categoryId>33</categoryId>
 <price>17</price>
@@ -9157,9 +9178,9 @@
 
 
 <offer id="24639" available="true" in_stock="true" selling_type="r" >
-<name>Українська мова. Усі види розборів 1-4 класи. Довідник школяра</name>
+<name>Пам’ятка для початкової школи УЛА  Українська мова Усі види розборів 1-4 класи </name>
 <vendorCode>9789662845303</vendorCode>
-<url>https://knigovan.com/pochatkova-shkola-nush/ukrainska-mova-usi-vydy-rozboriv-1-4-klasy-dovidnyk-shkoliara/</url>
+<url>https://knigovan.com/pochatkova-shkola-nush/pam-iatka-dlia-pochatkovoi-shkoly-ula-ukrainska-mova-usi-vydy-rozboriv-1-4-klasy/</url>
 <currencyId>UAH</currencyId>
 <categoryId>33</categoryId>
 <price>17</price>
@@ -9180,9 +9201,9 @@
 <param name="Формат, розмір">21×20 см.</param>
 <param name="Видавництво">Ула</param></offer>
 <offer id="24640" available="true" in_stock="true" selling_type="r" >
-<name>Українська мова. Тести 1 клас</name>
+<name>Я відмінник УЛА Українська мова Тести 1 клас</name>
 <vendorCode>9789662845044</vendorCode>
-<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/1-klas-1/ukrainska-mova-testy-1-klas/</url>
+<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/1-klas-1/ya-vidminnyk-ula-ukrainska-mova-testy-1-klas/</url>
 <currencyId>UAH</currencyId>
 <categoryId>8</categoryId>
 <price>40</price>
@@ -9202,9 +9223,9 @@
 <param name="ISBN">9789662845044</param>
 <param name="Формат, розмір">16,5×21,5 см.</param></offer>
 <offer id="24641" available="true" in_stock="true" selling_type="r" >
-<name>Українська мова. Тести 2 клас</name>
+<name>Я відмінник УЛА Українська мова Тести 2 клас</name>
 <vendorCode>9789662845051</vendorCode>
-<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/2-klas-1/ukrainska-mova-testy-2-klas/</url>
+<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/2-klas-1/ya-vidminnyk-ula-ukrainska-mova-testy-2-klas/</url>
 <currencyId>UAH</currencyId>
 <categoryId>9</categoryId>
 <price>50</price>
@@ -9224,9 +9245,9 @@
 <param name="ISBN">9789662845051</param>
 <param name="Формат, розмір">16,5×21,5 см.</param></offer>
 <offer id="24642" available="true" in_stock="true" selling_type="r" >
-<name>Українська мова. Тести 3 клас</name>
+<name>Я відмінник УЛА  Українська мова Тести 3 клас</name>
 <vendorCode>9789662845068</vendorCode>
-<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/3-klas-1/ukrainska-mova-testy-3-klas/</url>
+<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/3-klas-1/ya-vidminnyk-ula-ukrainska-mova-testy-3-klas/</url>
 <currencyId>UAH</currencyId>
 <categoryId>10</categoryId>
 <price>50</price>
@@ -9246,9 +9267,9 @@
 <param name="ISBN">9789662845068</param>
 <param name="Формат, розмір">16,5×21,5 см.</param></offer>
 <offer id="24643" available="true" in_stock="true" selling_type="r" >
-<name>Українська мова. Тести 4 клас</name>
+<name>Я відмінник УЛА  Українська мова Тести 4 клас</name>
 <vendorCode>9789662845075</vendorCode>
-<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/4-klas-1/ukrainska-mova-testy-4-klas/</url>
+<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/4-klas-1/ya-vidminnyk-ula-ukrainska-mova-testy-4-klas/</url>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <price>50</price>
@@ -9268,9 +9289,9 @@
 <param name="ISBN">9789662845075</param>
 <param name="Формат, розмір">16,5×21,5 см.</param></offer>
 <offer id="24644" available="true" in_stock="true" selling_type="r" >
-<name>Прописи. Чистописання 1 клас</name>
+<name>Я відмінник УЛА Прописи Чистописання 1 клас</name>
 <vendorCode>9789662845266</vendorCode>
-<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/1-klas-1/propysy-chystopysannia-1-klas/</url>
+<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/1-klas-1/ya-vidminnyk-ula-propysy-chystopysannia-1-klas/</url>
 <currencyId>UAH</currencyId>
 <categoryId>8</categoryId>
 <price>30</price>
@@ -9290,9 +9311,9 @@
 <param name="ISBN">9789662845266</param>
 <param name="Формат, розмір">16,5×21,5 см.</param></offer>
 <offer id="24645" available="true" in_stock="true" selling_type="r" >
-<name>Прописи. Чистописання 2 клас</name>
+<name>Я відмінник УЛА Прописи Чистописання 2 клас</name>
 <vendorCode>9789662845273</vendorCode>
-<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/2-klas-1/propysy-chystopysannia-2-klas/</url>
+<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/2-klas-1/ya-vidminnyk-ula-propysy-chystopysannia-2-klas/</url>
 <currencyId>UAH</currencyId>
 <categoryId>9</categoryId>
 <price>30</price>
@@ -9312,9 +9333,9 @@
 <param name="ISBN">9789662845273</param>
 <param name="Формат, розмір">16,5×21,5 см.</param></offer>
 <offer id="24646" available="true" in_stock="true" selling_type="r" >
-<name>Техніка читання. Читаємо швидко по складах. 1 клас</name>
+<name>Я відмінник УЛА  Техніка читання Читаємо швидко по складах 1 клас</name>
 <vendorCode>9789662845112</vendorCode>
-<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/1-klas-1/tekhnika-chytannia-chytaiemo-shvydko-po-skladakh-1-klas/</url>
+<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/1-klas-1/ya-vidminnyk-ula-tekhnika-chytannia-chytaiemo-shvydko-po-skladakh-1-klas/</url>
 <currencyId>UAH</currencyId>
 <categoryId>8</categoryId>
 <price>40</price>
@@ -9326,7 +9347,7 @@
 <param name="Автор">Таровита І. О.</param>
 <param name="Мова">українська</param>
 <param name="Вік">1 клас</param>
-<param name="Тип">контроль знань</param>
+<param name="Тип">Техніка читання</param>
 <param name="Серія">Я відмінник!</param>
 <param name="Кількість сторінок">48</param>
 <param name="Тип паперу">офсет, двоколірна</param>
@@ -9334,9 +9355,9 @@
 <param name="ISBN">9789662845112</param>
 <param name="Формат, розмір">16,5×21,5 см.</param></offer>
 <offer id="24647" available="true" in_stock="true" selling_type="r" >
-<name>Техніка читання. Читаємо швидко й правильно. 2 клас</name>
+<name>Я відмінник УЛА  Техніка читання Читаємо швидко й правильно 2 клас</name>
 <vendorCode>9789662845105</vendorCode>
-<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/2-klas-1/tekhnika-chytannia-chytaiemo-shvydko-y-pravylno-2-klas/</url>
+<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/2-klas-1/ya-vidminnyk-ula-tekhnika-chytannia-chytaiemo-shvydko-y-pravylno-2-klas/</url>
 <currencyId>UAH</currencyId>
 <categoryId>9</categoryId>
 <price>40</price>
@@ -9348,7 +9369,7 @@
 <param name="Автор">Таровита І. О.</param>
 <param name="Мова">українська</param>
 <param name="Вік">2 клас</param>
-<param name="Тип">контроль знань</param>
+<param name="Тип">Техніка читання</param>
 <param name="Серія">Я відмінник!</param>
 <param name="Кількість сторінок">48</param>
 <param name="Тип паперу">офсет, двоколірна</param>
@@ -9356,9 +9377,9 @@
 <param name="ISBN">9789662845105</param>
 <param name="Формат, розмір">16,5×21,5 см.</param></offer>
 <offer id="24648" available="true" in_stock="true" selling_type="r" >
-<name>Техніка читання. Читаємо швидко й аналізуємо. 3-4 класи</name>
+<name>Я відмінник УЛА  Техніка читання Читаємо швидко й аналізуємо 3-4 класи</name>
 <vendorCode>9789662845082</vendorCode>
-<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/3-klas-1/tekhnika-chytannia-chytaiemo-shvydko-y-analizuiemo-3-4-klasy/</url>
+<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/3-klas-1/ya-vidminnyk-ula-tekhnika-chytannia-chytaiemo-shvydko-y-analizuiemo-3-4-klasy/</url>
 <currencyId>UAH</currencyId>
 <categoryId>10</categoryId>
 <price>40</price>
@@ -9370,7 +9391,7 @@
 <param name="Автор">Таровита І. О.</param>
 <param name="Мова">українська</param>
 <param name="Вік">3-4 клас</param>
-<param name="Тип">контроль знань</param>
+<param name="Тип">Техніка читання</param>
 <param name="Серія">Я відмінник!</param>
 <param name="Кількість сторінок">48</param>
 <param name="Тип паперу">офсет, двоколірна</param>
@@ -9378,9 +9399,9 @@
 <param name="ISBN">9789662845082</param>
 <param name="Формат, розмір">16,5×21,5 см.</param></offer>
 <offer id="24649" available="true" in_stock="true" selling_type="r" >
-<name>Техніка читання. Читаємо швидко й осмислено. 3-4 класи</name>
+<name>Я відмінник УЛА  Техніка читання Читаємо швидко й осмислено 3-4 класи</name>
 <vendorCode>9789662845099</vendorCode>
-<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/3-klas-1/tekhnika-chytannia-chytaiemo-shvydko-y-osmysleno-3-4-klasy/</url>
+<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/3-klas-1/ya-vidminnyk-ula-tekhnika-chytannia-chytaiemo-shvydko-y-osmysleno-3-4-klasy/</url>
 <currencyId>UAH</currencyId>
 <categoryId>10</categoryId>
 <price>40</price>
@@ -9392,7 +9413,7 @@
 <param name="Автор">Таровита І. О.</param>
 <param name="Мова">українська</param>
 <param name="Вік">3-4 клас</param>
-<param name="Тип">контроль знань</param>
+<param name="Тип">Техніка читання</param>
 <param name="Серія">Я відмінник!</param>
 <param name="Кількість сторінок">48</param>
 <param name="Тип паперу">офсет, двоколірна</param>
@@ -9404,9 +9425,9 @@
 
 
 <offer id="24654" available="true" in_stock="true" selling_type="r" >
-<name>Енциклопедія з наліпками. Тварини світу</name>
+<name>Енциклопедія з наліпками УЛА Тварини світу</name>
 <vendorCode>9789662845037</vendorCode>
-<url>https://knigovan.com/dozvillia-ihry/entsyklopediia-z-nalipkamy-tvaryny-svitu/</url>
+<url>https://knigovan.com/dozvillia-ihry/entsyklopediia-z-nalipkamy-ula-tvaryny-svitu/</url>
 <currencyId>UAH</currencyId>
 <categoryId>127</categoryId>
 <price>70</price>
@@ -9425,9 +9446,9 @@
 <param name="ISBN">9789662845037</param>
 <param name="Формат, розмір">21×29 см.</param></offer>
 <offer id="24655" available="true" in_stock="true" selling_type="r" >
-<name>Енциклопедія з наліпками. Лісові тварини та рослини</name>
+<name>Енциклопедія з наліпками УЛА Лісові тварини та рослини</name>
 <vendorCode>9789662845006</vendorCode>
-<url>https://knigovan.com/dozvillia-ihry/entsyklopediia-z-nalipkamy-lisovi-tvaryny-ta-roslyny/</url>
+<url>https://knigovan.com/dozvillia-ihry/entsyklopediia-z-nalipkamy-ula-lisovi-tvaryny-ta-roslyny/</url>
 <currencyId>UAH</currencyId>
 <categoryId>127</categoryId>
 <price>70</price>
@@ -9446,9 +9467,9 @@
 <param name="ISBN">9789662845006</param>
 <param name="Формат, розмір">21×29 см.</param></offer>
 <offer id="24656" available="true" in_stock="true" selling_type="r" >
-<name>Енциклопедія з наліпками. Мешканці морів та океанів</name>
+<name>Енциклопедія з наліпками УЛА Мешканці морів та океанів</name>
 <vendorCode>9789662845013</vendorCode>
-<url>https://knigovan.com/dozvillia-ihry/entsyklopediia-z-nalipkamy-meshkantsi-moriv-ta-okeaniv/</url>
+<url>https://knigovan.com/dozvillia-ihry/entsyklopediia-z-nalipkamy-ula-meshkantsi-moriv-ta-okeaniv/</url>
 <currencyId>UAH</currencyId>
 <categoryId>127</categoryId>
 <price>70</price>
@@ -9467,9 +9488,9 @@
 <param name="ISBN">9789662845013</param>
 <param name="Формат, розмір">21×29 см.</param></offer>
 <offer id="24657" available="true" in_stock="true" selling_type="r" >
-<name>Енциклопедія з наліпками. Свійські тварини</name>
+<name>Енциклопедія з наліпками УЛА Свійські тварини</name>
 <vendorCode>9789662845020</vendorCode>
-<url>https://knigovan.com/dozvillia-ihry/entsyklopediia-z-nalipkamy-sviiski-tvaryny/</url>
+<url>https://knigovan.com/dozvillia-ihry/entsyklopediia-z-nalipkamy-ula-sviiski-tvaryny/</url>
 <currencyId>UAH</currencyId>
 <categoryId>127</categoryId>
 <price>70</price>
@@ -9490,9 +9511,9 @@
 
 
 <offer id="24660" available="true" in_stock="true" selling_type="r" >
-<name>Прописи для дошкільнят. Білочка</name>
+<name>Пишу. Малюю. Навчаюсь УЛА Прописи для дошкільнят Білочка</name>
 <vendorCode>9789662845181</vendorCode>
-<url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-3-rokiv/propysy-dlia-doshkilniat-bilochka/</url>
+<url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-3-rokiv/pyshu-maliuiu-navchaius-ula-propysy-dlia-doshkilniat-bilochka/</url>
 <currencyId>UAH</currencyId>
 <categoryId>93</categoryId>
 <price>40</price>
@@ -9511,9 +9532,9 @@
 <param name="ISBN">9789662845181</param>
 <param name="Формат, розмір">16,5×21,5 см.</param></offer>
 <offer id="24661" available="true" in_stock="true" selling_type="r" >
-<name>Прописи для дошкільнят. Дельфінчик</name>
+<name>Пишу. Малюю. Навчаюсь УЛА Прописи для дошкільнят Дельфінчик</name>
 <vendorCode>9789662845198</vendorCode>
-<url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-3-rokiv/propysy-dlia-doshkilniat-delfinchyk/</url>
+<url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-3-rokiv/pyshu-maliuiu-navchaius-ula-propysy-dlia-doshkilniat-delfinchyk/</url>
 <currencyId>UAH</currencyId>
 <categoryId>93</categoryId>
 <price>40</price>
@@ -9532,9 +9553,9 @@
 <param name="ISBN">9789662845198</param>
 <param name="Формат, розмір">16,5×21,5 см.</param></offer>
 <offer id="24662" available="true" in_stock="true" selling_type="r" >
-<name>Прописи для дошкільнят. Жабеня</name>
+<name>Пишу. Малюю. Навчаюсь УЛА Прописи для дошкільнят Жабеня</name>
 <vendorCode>9789662845204</vendorCode>
-<url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-3-rokiv/propysy-dlia-doshkilniat-zhabenia/</url>
+<url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-3-rokiv/pyshu-maliuiu-navchaius-ula-propysy-dlia-doshkilniat-zhabenia/</url>
 <currencyId>UAH</currencyId>
 <categoryId>93</categoryId>
 <price>40</price>
@@ -9553,9 +9574,9 @@
 <param name="ISBN">9789662845204</param>
 <param name="Формат, розмір">16,5×21,5 см.</param></offer>
 <offer id="24663" available="true" in_stock="true" selling_type="r" >
-<name>Прописи для дошкільнят. Жирафчик</name>
+<name>Пишу. Малюю. Навчаюсь УЛА Прописи для дошкільнят Жирафчик</name>
 <vendorCode>9789662845211</vendorCode>
-<url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-3-rokiv/propysy-dlia-doshkilniat-zhyrafchyk/</url>
+<url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-3-rokiv/pyshu-maliuiu-navchaius-ula-propysy-dlia-doshkilniat-zhyrafchyk/</url>
 <currencyId>UAH</currencyId>
 <categoryId>93</categoryId>
 <price>40</price>
@@ -9574,9 +9595,9 @@
 <param name="ISBN">9789662845211</param>
 <param name="Формат, розмір">16,5×21,5 см.</param></offer>
 <offer id="24664" available="true" in_stock="true" selling_type="r" >
-<name>Прописи для дошкільнят. Лисичка</name>
+<name>Пишу. Малюю. Навчаюсь УЛА Прописи для дошкільнят Лисичка</name>
 <vendorCode>9789662845228</vendorCode>
-<url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-3-rokiv/propysy-dlia-doshkilniat-lysychka/</url>
+<url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-3-rokiv/pyshu-maliuiu-navchaius-ula-propysy-dlia-doshkilniat-lysychka/</url>
 <currencyId>UAH</currencyId>
 <categoryId>93</categoryId>
 <price>40</price>
@@ -9595,9 +9616,9 @@
 <param name="ISBN">9789662845228</param>
 <param name="Формат, розмір">16,5×21,5 см.</param></offer>
 <offer id="24665" available="true" in_stock="true" selling_type="r" >
-<name>Прописи для дошкільнят. Мавпочка</name>
+<name>Пишу. Малюю. Навчаюсь УЛА Прописи для дошкільнят Мавпочка</name>
 <vendorCode>9789662845235</vendorCode>
-<url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-3-rokiv/propysy-dlia-doshkilniat-mavpochka/</url>
+<url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-3-rokiv/pyshu-maliuiu-navchaius-ula-propysy-dlia-doshkilniat-mavpochka/</url>
 <currencyId>UAH</currencyId>
 <categoryId>93</categoryId>
 <price>40</price>
@@ -9616,9 +9637,9 @@
 <param name="ISBN">9789662845235</param>
 <param name="Формат, розмір">16,5×21,5 см.</param></offer>
 <offer id="24666" available="true" in_stock="true" selling_type="r" >
-<name>Прописи для дошкільнят. Слоненя</name>
+<name>Пишу. Малюю. Навчаюсь УЛА Прописи для дошкільнят Слоненя</name>
 <vendorCode>9789662845242</vendorCode>
-<url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-3-rokiv/propysy-dlia-doshkilniat-slonenia/</url>
+<url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-3-rokiv/pyshu-maliuiu-navchaius-ula-propysy-dlia-doshkilniat-slonenia/</url>
 <currencyId>UAH</currencyId>
 <categoryId>93</categoryId>
 <price>40</price>
@@ -9637,9 +9658,9 @@
 <param name="ISBN">9789662845242</param>
 <param name="Формат, розмір">16,5×21,5 см.</param></offer>
 <offer id="24667" available="true" in_stock="true" selling_type="r" >
-<name>Прописи для дошкільнят. Тигреня</name>
+<name>Пишу. Малюю. Навчаюсь УЛА Прописи для дошкільнят Тигреня</name>
 <vendorCode>9789662845259</vendorCode>
-<url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-3-rokiv/propysy-dlia-doshkilniat-tyhrenia/</url>
+<url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-3-rokiv/pyshu-maliuiu-navchaius-ula-propysy-dlia-doshkilniat-tyhrenia/</url>
 <currencyId>UAH</currencyId>
 <categoryId>93</categoryId>
 <price>40</price>
@@ -9733,7 +9754,7 @@
 <param name="ISBN">9789662845327</param>
 <param name="Формат, розмір">16,5×21,5 см.</param></offer>
 <offer id="24678" available="true" in_stock="true" selling_type="r" >
-<name>Каліграфія для дошкільнят Ула Треную дрібну моторику. Прописи із завданнями та наліпками</name>
+<name>Каліграфія для дошкільнят Ула Треную дрібну моторику Прописи із завданнями та наліпками</name>
 <vendorCode>9789662845334</vendorCode>
 <url>https://knigovan.com/doshkilne-navchannia-nush/kalihrafiia-dlia-doshkilniat-ula-trenuiu-dribnu-motoryku-propysy-iz-zavdanniamy-ta-nalipkamy/</url>
 <currencyId>UAH</currencyId>
@@ -10121,9 +10142,9 @@
 <param name="Видавництво">Підручники і посібники</param></offer>
 
 <offer id="24719" available="true" in_stock="true" selling_type="r" >
-<name>Шпаргалка старшокласника: Алгебра Геометрія Фізика Хімія</name>
+<name>Шпаргалка старшокласника УЛА Алгебра Геометрія Фізика Хімія</name>
 <vendorCode>9789662844405</vendorCode>
-<url>https://knigovan.com/serednia-ta-starsha-shkola-nush/shparhalka-starshoklasnyka-alhebra-heometriia-fizyka-khimiia/</url>
+<url>https://knigovan.com/serednia-ta-starsha-shkola-nush/shparhalka-starshoklasnyka-ula-alhebra-heometriia-fizyka-khimiia/</url>
 <currencyId>UAH</currencyId>
 <categoryId>73</categoryId>
 <price>35</price>
@@ -10139,11 +10160,12 @@
 <param name="Кількість сторінок">40</param>
 <param name="Тип паперу">офсет</param>
 <param name="ISBN">9789662844405</param>
-<param name="Формат, розмір">10×12,5 см</param></offer>
+<param name="Формат, розмір">10×12,5 см</param>
+<param name="Видавництво">Ула</param></offer>
 <offer id="24720" available="true" in_stock="true" selling_type="r" >
-<name>Шпаргалка старшокласника: Українська мова Англійська мова Історія України</name>
+<name>Шпаргалка старшокласника УЛА Українська мова Англійська мова Історія України</name>
 <vendorCode>9789662844412</vendorCode>
-<url>https://knigovan.com/serednia-ta-starsha-shkola-nush/shparhalka-starshoklasnyka-ukrainska-mova-anhliiska-mova-istoriia-ukrainy/</url>
+<url>https://knigovan.com/serednia-ta-starsha-shkola-nush/shparhalka-starshoklasnyka-ula-ukrainska-mova-anhliiska-mova-istoriia-ukrainy/</url>
 <currencyId>UAH</currencyId>
 <categoryId>73</categoryId>
 <price>35</price>
@@ -10159,7 +10181,8 @@
 <param name="Кількість сторінок">40</param>
 <param name="Тип паперу">офсет</param>
 <param name="ISBN">9789662844412</param>
-<param name="Формат, розмір">10×12,5 см</param></offer>
+<param name="Формат, розмір">10×12,5 см</param>
+<param name="Видавництво">Ула</param></offer>
 <offer id="24721" available="true" in_stock="true" selling_type="r" >
 <name>Малятко Школа Цікава математика Високий рівень Робочий зошит 5-6 років</name>
 <vendorCode>978-966-429-458-1</vendorCode>
@@ -11301,9 +11324,9 @@
 <param name="Видавництво">Оріон</param></offer>
 
 <offer id="24787" available="true" in_stock="true" selling_type="r" >
-<name>Англійська мова. Тести 1 клас</name>
+<name>Я відмінник УЛА Англійська мова Тести 1 клас</name>
 <vendorCode>9789662845358</vendorCode>
-<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/1-klas-1/anhliiska-mova-testy-1-klas/</url>
+<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/ya-vidminnyk-ula-anhliiska-mova-testy-1-klas/</url>
 <currencyId>UAH</currencyId>
 <categoryId>8</categoryId>
 <price>40</price>
@@ -11313,18 +11336,19 @@
 <![CDATA[Продовжують серію "Я ВІДМІННИК!" видання з англійської мови. Вони містять довідковий матеріал до кожної теми, підготовчі вправи (завдання з відкритою формою відповіді та творчі завдання), а також тематичні тести. Видання допоможуть учням успішно підготуватися до тестових підсумкових завдань з англійської мови в молодшій школі.     Ця книга " Англійська мова. Тести 1 клас " допоможе учням 1 класу успішно підготуватися до тестових підсумкових завдань з англійської мови в молодшій школі. У виданні міститься довідковий матеріал до кожної теми, підготовчі вправи (завдання з відкритою формою відповіді та творчі завдання), а також тематичні тести. Кожен розділ упорядковано відповідно до нової програми Міністерства освіти і науки України.]]></description>
 <quantity_in_stock>100</quantity_in_stock>
 <param name="Автор">Чіміріс Ю. В.</param>
+<param name="Предмет">Англійська мова</param>
 <param name="Мова">українська, англійська</param>
 <param name="Вік">1 клас</param>
-<param name="Серія">Нова українська школа</param>
+<param name="Серія">Я відмінник!</param>
 <param name="Кількість сторінок">48</param>
 <param name="Тип паперу">кольорова</param>
 <param name="ISBN">9789662845358</param>
 <param name="Формат, розмір">16,5×21,5 см</param>
 <param name="Видавництво">Ула</param></offer>
 <offer id="24788" available="true" in_stock="true" selling_type="r" >
-<name>Англійська мова. Тести 2 клас</name>
+<name>Я відмінник УЛА Англійська мова Тести 2 клас</name>
 <vendorCode>9789662845365</vendorCode>
-<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/2-klas-1/anhliiska-mova-testy-2-klas/</url>
+<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/ya-vidminnyk-ula-anhliiska-mova-testy-2-klas/</url>
 <currencyId>UAH</currencyId>
 <categoryId>9</categoryId>
 <price>40</price>
@@ -11334,18 +11358,19 @@
 <![CDATA[Продовжують серію "Я ВІДМІННИК!" видання з англійської мови. Вони містять довідковий матеріал до кожної теми, підготовчі вправи (завдання з відкритою формою відповіді та творчі завдання), а також тематичні тести. Видання допоможуть учням успішно підготуватися до тестових підсумкових завдань з англійської мови в молодшій школі.     Ця книга " Англійська мова. Тести 2 клас " допоможе учням 2 класу успішно підготуватися до тестових підсумкових завдань з англійської мови в молодшій школі. У виданні міститься довідковий матеріал до кожної теми, підготовчі вправи (завдання з відкритою формою відповіді та творчі завдання), а також тематичні тести. Кожен розділ упорядковано відповідно до нової програми Міністерства освіти і науки України.]]></description>
 <quantity_in_stock>100</quantity_in_stock>
 <param name="Автор">Чіміріс Ю. В.</param>
+<param name="Предмет">Англійська мова</param>
 <param name="Мова">українська, англійська</param>
 <param name="Вік">2 клас</param>
-<param name="Серія">Нова українська школа</param>
+<param name="Серія">Я відмінник!</param>
 <param name="Кількість сторінок">48</param>
 <param name="Тип паперу">кольорова</param>
 <param name="ISBN">9789662845365</param>
 <param name="Формат, розмір">16,5×21,5 см</param>
 <param name="Видавництво">Ула</param></offer>
 <offer id="24789" available="true" in_stock="true" selling_type="r" >
-<name>Англійська мова. Тести 3 клас</name>
+<name>Я відмінник УЛА Англійська мова Тести 3 клас</name>
 <vendorCode>9789662845372</vendorCode>
-<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/3-klas-1/anhliiska-mova-testy-3-klas/</url>
+<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/ya-vidminnyk-ula-anhliiska-mova-testy-3-klas/</url>
 <currencyId>UAH</currencyId>
 <categoryId>10</categoryId>
 <price>40</price>
@@ -11355,18 +11380,19 @@
 <![CDATA[Продовжують серію "Я ВІДМІННИК!" видання з англійської мови. Вони містять довідковий матеріал до кожної теми, підготовчі вправи (завдання з відкритою формою відповіді та творчі завдання), а також тематичні тести. Видання допоможуть учням успішно підготуватися до тестових підсумкових завдань з англійської мови в молодшій школі.     Ця книга " Англійська мова. Тести 3 клас " допоможе учням 3 класу успішно підготуватися до тестових підсумкових завдань з англійської мови в молодшій школі. У виданні міститься довідковий матеріал до кожної теми, підготовчі вправи (завдання з відкритою формою відповіді та творчі завдання), а також тематичні тести. Кожен розділ упорядковано відповідно до нової програми Міністерства освіти і науки України.]]></description>
 <quantity_in_stock>100</quantity_in_stock>
 <param name="Автор">Чіміріс Ю. В.</param>
+<param name="Предмет">Англійська мова</param>
 <param name="Мова">українська, англійська</param>
 <param name="Вік">2 клас</param>
-<param name="Серія">Нова українська школа</param>
+<param name="Серія">Я відмінник!</param>
 <param name="Кількість сторінок">48</param>
 <param name="Тип паперу">кольорова</param>
 <param name="ISBN">9789662845372</param>
 <param name="Формат, розмір">16,5×21,5 см</param>
 <param name="Видавництво">Ула</param></offer>
 <offer id="24790" available="true" in_stock="true" selling_type="r" >
-<name>Англійська мова. Тести 4 клас</name>
+<name>Я відмінник УЛА Англійська мова Тести 4 клас</name>
 <vendorCode>9789662845389</vendorCode>
-<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/4-klas-1/anhliiska-mova-testy-4-klas/</url>
+<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/ya-vidminnyk-ula-anhliiska-mova-testy-4-klas/</url>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <price>40</price>
@@ -11376,18 +11402,19 @@
 <![CDATA[Продовжують серію "Я ВІДМІННИК!" видання з англійської мови. Вони містять довідковий матеріал до кожної теми, підготовчі вправи (завдання з відкритою формою відповіді та творчі завдання), а також тематичні тести. Видання допоможуть учням успішно підготуватися до тестових підсумкових завдань з англійської мови в молодшій школі.     Ця книга " Англійська мова. Тести 4 клас " допоможе учням 4 класу успішно підготуватися до тестових підсумкових завдань з англійської мови в молодшій школі. У виданні міститься довідковий матеріал до кожної теми, підготовчі вправи (завдання з відкритою формою відповіді та творчі завдання), а також тематичні тести. Кожен розділ упорядковано відповідно до нової програми Міністерства освіти і науки України.]]></description>
 <quantity_in_stock>99</quantity_in_stock>
 <param name="Автор">Чіміріс Ю. В.</param>
+<param name="Предмет">Англійська мова</param>
 <param name="Мова">українська, англійська</param>
 <param name="Вік">2 клас</param>
-<param name="Серія">Нова українська школа</param>
+<param name="Серія">Я відмінник!</param>
 <param name="Кількість сторінок">48</param>
 <param name="Тип паперу">кольорова</param>
 <param name="ISBN">9789662845389</param>
 <param name="Формат, розмір">16,5×21,5 см</param>
 <param name="Видавництво">Ула</param></offer>
 <offer id="24791" available="true" in_stock="true" selling_type="r" >
-<name>Картинки з мозаїки: Збираю ліс</name>
+<name>Картинки з мозаїки УЛА Збираю ліс</name>
 <vendorCode>9789662845402</vendorCode>
-<url>https://knigovan.com/dozvillia-ihry/kartynky-z-mozaiky-zbyraiu-lis/</url>
+<url>https://knigovan.com/dozvillia-ihry/kartynky-z-mozaiky-ula-zbyraiu-lis/</url>
 <currencyId>UAH</currencyId>
 <categoryId>127</categoryId>
 <price>65</price>
@@ -11407,9 +11434,9 @@
 <param name="Видавництво">Ула</param></offer>
 
 <offer id="24793" available="true" in_stock="true" selling_type="r" >
-<name>Картинки з мозаїки: Збираю ферму</name>
+<name>Картинки з мозаїки УЛА Збираю ферму</name>
 <vendorCode>9789662845419</vendorCode>
-<url>https://knigovan.com/dozvillia-ihry/kartynky-z-mozaiky-zbyraiu-fermu/</url>
+<url>https://knigovan.com/dozvillia-ihry/kartynky-z-mozaiky-ula-zbyraiu-fermu/</url>
 <currencyId>UAH</currencyId>
 <categoryId>127</categoryId>
 <price>65</price>
@@ -11428,9 +11455,9 @@
 <param name="Формат, розмір">20×28 см</param>
 <param name="Видавництво">Ула</param></offer>
 <offer id="24794" available="true" in_stock="true" selling_type="r" >
-<name>Картинки з мозаїки: Створюю свято</name>
+<name>Картинки з мозаїки УЛА Створюю свято</name>
 <vendorCode>9789662845426</vendorCode>
-<url>https://knigovan.com/dozvillia-ihry/kartynky-z-mozaiky-stvoriuiu-sviato/</url>
+<url>https://knigovan.com/dozvillia-ihry/kartynky-z-mozaiky-ula-stvoriuiu-sviato/</url>
 <currencyId>UAH</currencyId>
 <categoryId>127</categoryId>
 <price>65</price>
@@ -11552,9 +11579,9 @@
 
 
 <offer id="24809" available="true" in_stock="true" selling_type="r" >
-<name>Математика 3 клас. Довідник школяра</name>
+<name>Пам&apos;ятка для початкової школи УЛА Математика 3 клас</name>
 <vendorCode>9789662845440</vendorCode>
-<url>https://knigovan.com/pochatkova-shkola-nush/matematyka-3-klas-dovidnyk-shkoliara/</url>
+<url>https://knigovan.com/pochatkova-shkola-nush/pamiatka-dlia-pochatkovoi-shkoly-ula-matematyka-3-klas/</url>
 <currencyId>UAH</currencyId>
 <categoryId>10</categoryId>
 <price>17</price>
@@ -11745,9 +11772,9 @@
 
 
 <offer id="24832" available="true" in_stock="true" selling_type="r" >
-<name>Найшвидший спосіб вивчити назви тварин</name>
+<name>Найшвидший спосіб УЛА Вивчити назви тварин</name>
 <vendorCode>9789662845464</vendorCode>
-<url>https://knigovan.com/doshkilne-navchannia-nush/naishvydshyi-sposib-vyvchyty-nazvy-tvaryn/</url>
+<url>https://knigovan.com/doshkilne-navchannia-nush/naishvydshyi-sposib-ula-vyvchyty-nazvy-tvaryn/</url>
 <currencyId>UAH</currencyId>
 <categoryId>95</categoryId>
 <price>24</price>
@@ -11768,9 +11795,9 @@
 <param name="Формат, розмір">11×23 см.</param>
 <param name="Видавництво">Ула</param></offer>
 <offer id="24833" available="true" in_stock="true" selling_type="r" >
-<name>Найшвидший спосіб вивчити цифри, форми, кольори англійською мовою</name>
+<name>Найшвидший спосіб УЛА Вивчити цифри, форми, кольори англійською мовою</name>
 <vendorCode>9789662845471</vendorCode>
-<url>https://knigovan.com/doshkilne-navchannia-nush/inozemna-mova/knyzhky-z-nalipkamy-1/naishvydshyi-sposib-vyvchyty-tsyfry-formy-kolory-anhliiskoiu-movoiu/</url>
+<url>https://knigovan.com/doshkilne-navchannia-nush/inozemna-mova/knyzhky-z-nalipkamy-1/naishvydshyi-sposib-ula-vyvchyty-tsyfry-formy-kolory-anhliiskoiu-movoiu/</url>
 <currencyId>UAH</currencyId>
 <categoryId>103</categoryId>
 <price>24</price>
@@ -11791,9 +11818,9 @@
 <param name="Формат, розмір">11×23 см.</param>
 <param name="Видавництво">Ула</param></offer>
 <offer id="24834" available="true" in_stock="true" selling_type="r" >
-<name>Найшвидший спосіб навчитися додавати та віднімати</name>
+<name>Найшвидший спосіб УЛА Навчитися додавати та віднімати</name>
 <vendorCode>9789662845488</vendorCode>
-<url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/naishvydshyi-sposib-navchytysia-dodavaty-ta-vidnimaty/</url>
+<url>https://knigovan.com/doshkilne-navchannia-nush/naishvydshyi-sposib-ula-navchytysia-dodavaty-ta-vidnimaty/</url>
 <currencyId>UAH</currencyId>
 <categoryId>95</categoryId>
 <price>24</price>
@@ -11814,9 +11841,9 @@
 <param name="Формат, розмір">11×23 см.</param>
 <param name="Видавництво">Ула</param></offer>
 <offer id="24835" available="true" in_stock="true" selling_type="r" >
-<name>Найшвидший спосіб навчитися читати по складах</name>
+<name>Найшвидший спосіб УЛА Навчитися читати по складах</name>
 <vendorCode>9789662845495</vendorCode>
-<url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/naishvydshyi-sposib-navchytysia-chytaty-po-skladakh/</url>
+<url>https://knigovan.com/doshkilne-navchannia-nush/naishvydshyi-sposib-ula-navchytysia-chytaty-po-skladakh/</url>
 <currencyId>UAH</currencyId>
 <categoryId>95</categoryId>
 <price>24</price>
@@ -11837,9 +11864,9 @@
 <param name="Формат, розмір">11×23 см.</param>
 <param name="Видавництво">Ула</param></offer>
 <offer id="24836" available="true" in_stock="true" selling_type="r" >
-<name>Найшвидший спосіб розвинути логічне мислення</name>
+<name>Найшвидший спосіб УЛА Розвинути логічне мислення</name>
 <vendorCode>9789662845501</vendorCode>
-<url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/naishvydshyi-sposib-rozvynuty-lohichne-myslennia/</url>
+<url>https://knigovan.com/doshkilne-navchannia-nush/naishvydshyi-sposib-ula-rozvynuty-lohichne-myslennia/</url>
 <currencyId>UAH</currencyId>
 <categoryId>95</categoryId>
 <price>24</price>
@@ -11860,9 +11887,9 @@
 <param name="Формат, розмір">11×23 см.</param>
 <param name="Видавництво">Ула</param></offer>
 <offer id="24837" available="true" in_stock="true" selling_type="r" >
-<name>Найшвидший спосіб розвинути мовлення</name>
+<name>Найшвидший спосіб УЛА Розвинути мовлення</name>
 <vendorCode>9789662845518</vendorCode>
-<url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/naishvydshyi-sposib-rozvynuty-movlennia/</url>
+<url>https://knigovan.com/doshkilne-navchannia-nush/naishvydshyi-sposib-ula-rozvynuty-movlennia/</url>
 <currencyId>UAH</currencyId>
 <categoryId>95</categoryId>
 <price>24</price>
@@ -16340,7 +16367,7 @@
 <vendor>Пiдручники i посiбники</vendor>
 <description>
 <![CDATA[Книжка "Літературне джерельце: книжка для читання. 2 клас  " містить науково-пізнавальні, художні твори українських та зарубіжних авторів, казки, приказки, прислів’я, загадки на теми для додаткового читання, які відповідають вимогам Державного стандарту початкової освіти, Типовій освітній програмі з читання за редакцією О. Я. Савченко та Типовій освітній програмі для початкової школи за редакцією Р. Б. Шияна. Творчі й логічні завдання в кінці кожної теми допоможуть дітям краще зрозуміти прочитане.      Для учнів, учителів, батьків, вихователів, усіх, хто цікавиться питанням навчання, виховання і розвитку дітей.]]></description>
-<quantity_in_stock>3</quantity_in_stock>
+<quantity_in_stock>2</quantity_in_stock>
 <param name="Автор">Кордуба Н.</param>
 <param name="Мова">українська</param>
 <param name="Вік">2 клас</param>
@@ -19436,7 +19463,7 @@
 <vendor>Оріон</vendor>
 <description>
 <![CDATA["НУШ. Атлас + контурні карти. Оріон Я досліджую світ 1-2 клас  " -  є диний в Україні навчальний картографічний посібник для нової української школи з курсу “Я досліджую світ”. Частина навчально-методичного, комплекту разом з підручником і зошитом, за темою “Я досліджую світ”.   Головні особливості атласу:      наявність карт «Моя Україна», «Рослини України», «Тварини України», «Перелітні птахи», «Збереження природи України», «Мій рідний край»;   наявність схеми «Як природні тіла перетворюються на рукотворні»;   наявність на тематичних картах України рельєфу, що зображений художнім способом;   відповідність чинним навчальним програмам;   наявність позапрограмного матеріалу;   наявність карт, створених за актуальними даними міжнародних організацій: Міжнародного фонду дикої природи, Міжнародного союзу охорони природи, Національного аерокосмічного агентства США, Центральної геофізичної обсерваторії України, Міністерства екології України та інших.      Атлас створено з любов’ю креативною командою картографів та дизайнерів, що є батьками дітей молодшого шкільного віку з гаслом «Найкраще та найцікавіше для дітей».   Атлас має відповідний гриф Міністерства освіти і науки України та санітарний висновок Державної служби України з питань безпечності харчових продуктів та захисту споживачів.]]></description>
-<quantity_in_stock>2</quantity_in_stock>
+<quantity_in_stock>1</quantity_in_stock>
 <param name="Автор">Гільберг Т. Г.</param>
 <param name="Предмет">Я досліджую світ</param>
 <param name="Мова">українська</param>
@@ -24589,28 +24616,7 @@
 <param name="Формат, розмір">В5 (180*250 мм)</param>
 <param name="Видавництво">Підручники і посібники</param></offer>
 
-<offer id="26049" available="true" in_stock="true" selling_type="r" >
-<name>Цікавинки з наліпками УЛА  Казкові пригоди</name>
-<vendorCode>978-617-7576-86-9</vendorCode>
-<url>https://knigovan.com/dozvillia-ihry/knyzhky-z-nalipkamy/vid-3-rokiv-2/tsikavynky-z-nalipkamy-ula-kazkovi-pryhody/</url>
-<currencyId>UAH</currencyId>
-<categoryId>126</categoryId>
-<price>21</price>
-<picture>https://knigovan.com/image/catalog/unixml/54/26049/tsikavinki_z_nalipkami_ula_kazkovi_prigodi.jpg</picture>
-<vendor>УЛА</vendor>
-<description>
-<![CDATA[Цікавинки з наліпками УЛА  Казкові пригоди.  Із цим виданням так легко створити власні казкові пригоди. Усередині міститься 100 яскравих наліпок, за допомогою яких дитина зможе доповнити малюнок різними чарівними предметами та казковими персонажами, а також вигадати свої цікаві історії та поринути в захопливі пригоди!]]></description>
-<quantity_in_stock>2</quantity_in_stock>
-<param name="Мова">українська</param>
-<param name="Вік">3-5 років</param>
-<param name="Тип">Книга з наліпками</param>
-<param name="Серія">Цікавинки з наліпками</param>
-<param name="Кількість сторінок">2</param>
-<param name="Тип паперу">крейдований, кольорова</param>
-<param name="Тип обкладинки">м&apos;яка</param>
-<param name="ISBN">978-617-7576-86-9</param>
-<param name="Формат, розмір">15×20,5 см</param>
-<param name="Видавництво">Ула</param></offer>
+
 <offer id="26050" available="true" in_stock="true" selling_type="r" >
 <name>Цікавинки з наліпками УЛА Крамничка солодощів</name>
 <vendorCode>978-617-7576-87-6</vendorCode>
@@ -24622,7 +24628,7 @@
 <vendor>УЛА</vendor>
 <description>
 <![CDATA[Цікавинки з наліпками УЛА Крамничка солодощів.   Із цим виданням так легко створити власну іграшкову крамничку солодощів. Усередині міститься 100 яскравих наліпок, за допомогою яких дитина зможе доповнити малюнок різними ласощами й десертами, а також вигадати свої цікаві історії та поринути в захопливі пригоди!]]></description>
-<quantity_in_stock>3</quantity_in_stock>
+<quantity_in_stock>2</quantity_in_stock>
 <param name="Мова">українська</param>
 <param name="Вік">3-5 років</param>
 <param name="Тип">Книга з наліпками</param>
@@ -27108,7 +27114,7 @@
 <param name="Формат, розмір">А5 (150*210 мм)</param>
 <param name="Видавництво">Основа</param></offer>
 <offer id="26216" available="true" in_stock="true" selling_type="r" >
-<name>НУШ Тренажер з української мови 4 клас</name>
+<name>НУШ Тренажер УЛА з української мови 4 клас</name>
 <vendorCode>9789662849325</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/4-klas-1/nush-trenazher-z-ukrainskoi-movy-4-klas/</url>
 <currencyId>UAH</currencyId>
@@ -27131,9 +27137,9 @@
 <param name="ISBN">9789662849325</param>
 <param name="Видавництво">Ула</param></offer>
 <offer id="26217" available="true" in_stock="true" selling_type="r" >
-<name>НУШ Тренажер з української мови 3 клас</name>
+<name>НУШ Тренажер УЛА  з української мови 3 клас</name>
 <vendorCode>9789662849318</vendorCode>
-<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/3-klas-1/nush-trenazher-z-ukrainskoi-movy-3-klas-1/</url>
+<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/3-klas-1/nush-trenazher-ula-z-ukrainskoi-movy-3-klas/</url>
 <currencyId>UAH</currencyId>
 <categoryId>10</categoryId>
 <price>50</price>
@@ -27154,9 +27160,9 @@
 <param name="ISBN">9789662849318</param>
 <param name="Видавництво">Ула</param></offer>
 <offer id="26218" available="true" in_stock="true" selling_type="r" >
-<name>НУШ Тренажер з української мови 2 клас</name>
+<name>НУШ Тренажер УЛА з української мови 2 клас</name>
 <vendorCode>9789662849301</vendorCode>
-<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/2-klas-1/nush-trenazher-z-ukrainskoi-movy-2-klas-1/</url>
+<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/2-klas-1/nush-trenazher-ula-z-ukrainskoi-movy-2-klas/</url>
 <currencyId>UAH</currencyId>
 <categoryId>9</categoryId>
 <price>46</price>
@@ -27177,9 +27183,9 @@
 <param name="ISBN">9789662849301</param>
 <param name="Видавництво">Ула</param></offer>
 <offer id="26219" available="true" in_stock="true" selling_type="r" >
-<name>НУШ Тренажер з української мови 1 клас</name>
+<name>НУШ Тренажер УЛА з української мови 1 клас</name>
 <vendorCode>9789662849295</vendorCode>
-<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/1-klas-1/nush-trenazher-z-ukrainskoi-movy-1-klas/</url>
+<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/1-klas-1/nush-trenazher-ula-z-ukrainskoi-movy-1-klas/</url>
 <currencyId>UAH</currencyId>
 <categoryId>8</categoryId>
 <price>46</price>
@@ -29790,30 +29796,7 @@
 <param name="ISBN">9789662849479</param>
 <param name="Формат, розмір">17×23,5 см</param>
 <param name="Видавництво">Ула</param></offer>
-<offer id="26413" available="true" in_stock="true" selling_type="r" >
-<name>Мої перші наліпки УЛА Багато -мало 2+</name>
-<vendorCode>9789662849066</vendorCode>
-<url>https://knigovan.com/dozvillia-ihry/moi-pershi-nalipky-ula-bahato-malo-2/</url>
-<currencyId>UAH</currencyId>
-<categoryId>125</categoryId>
-<price>28</price>
-<picture>https://knigovan.com/image/catalog/unixml/54/26413/mo_pershi_nalipki_ula_bagato_malo_2.jpg</picture>
-<vendor>УЛА</vendor>
-<description>
-<![CDATA[Мої перші наліпки – Багато–мало. 2+   Видання «Багато – мало. 2+» відкриє малюку привабливий світ книжок: дитина розгляне великі ілюстрації, познайомиться з поняттями «багато» й «мало», а також зможе доповнити кожну сторінку яскравими наліпками.  Разом із цією книжкою малюк залюбки буде вчитися пізнавати щось нове.]]></description>
-<quantity_in_stock>1</quantity_in_stock>
-<param name="Автор">Смирнова К. В.</param>
-<param name="Мова">українська</param>
-<param name="Вік">2+</param>
-<param name="Тип">Ігри з наліпками</param>
-<param name="Серія">Мої перші наліпки</param>
-<param name="Кількість сторінок">8</param>
-<param name="Рік видання">2021</param>
-<param name="Тип паперу">кольорова</param>
-<param name="Тип обкладинки">м&apos;яка</param>
-<param name="ISBN">9789662849066</param>
-<param name="Формат, розмір">16,5×23 см</param>
-<param name="Видавництво">Ула</param></offer>
+
 
 <offer id="26415" available="true" in_stock="true" selling_type="r" >
 <name>Мої перші наліпки УЛА Зоопарк 0+</name>
@@ -29826,7 +29809,7 @@
 <vendor>УЛА</vendor>
 <description>
 <![CDATA[Мої перші наліпки – Зоопарк. 0+.   Видання «Зоопарк. 0+» відкриє малюку привабливий світ книжок: дитина розгляне великі ілюстрації, дізнається назви диких тварин, а також зможе доповнити кожну сторінку яскравими наліпками.  Разом із цією книжкою малюк залюбки буде вчитися пізнавати щось нове.]]></description>
-<quantity_in_stock>6</quantity_in_stock>
+<quantity_in_stock>5</quantity_in_stock>
 <param name="Автор">Смирнова К. В.</param>
 <param name="Мова">українська</param>
 <param name="Вік">0+</param>
@@ -29850,7 +29833,7 @@
 <vendor>УЛА</vendor>
 <description>
 <![CDATA[Мої перші наліпки – Хто що їст 3+.   Видання «Хто що їсть. 3+» відкриє малюку привабливий світ книжок: дитина розгляне великі ілюстрації, дізнається, які ласощі люблять різні тварини, а також зможе доповнити кожну сторінку яскравими наліпками.  Разом із цією книжкою малюк залюбки буде вчитися пізнавати щось нове.]]></description>
-<quantity_in_stock>1</quantity_in_stock>
+<quantity_in_stock>5</quantity_in_stock>
 <param name="Автор">Смирнова К. В.</param>
 <param name="Мова">українська</param>
 <param name="Вік">3+</param>
@@ -29888,30 +29871,7 @@
 <param name="ISBN">9789662849035</param>
 <param name="Формат, розмір">16,5×23 см</param>
 <param name="Видавництво">Ула</param></offer>
-<offer id="26419" available="true" in_stock="true" selling_type="r" >
-<name>Мої перші наліпки УЛА Протилежності 3+</name>
-<vendorCode>9789662849127</vendorCode>
-<url>https://knigovan.com/dozvillia-ihry/moi-pershi-nalipky-ula-protylezhnosti-3/</url>
-<currencyId>UAH</currencyId>
-<categoryId>126</categoryId>
-<price>28</price>
-<picture>https://knigovan.com/image/catalog/unixml/54/26419/mo_pershi_nalipki_ula_protilezhnosti_3.jpg</picture>
-<vendor>УЛА</vendor>
-<description>
-<![CDATA[Мої перші наліпки – Протилежності 3+.   Видання «Протилежності. 3+» відкриє малюку привабливий світ книжок. Дитина розгляне великі ілюстрації, познайомиться з протилежними поняттями: «великий» – «маленький», «довгий» – «короткий» та іншими. Також малюк зможе доповнити кожну сторінку яскравими наліпками.  Разом із цією книжкою дитина залюбки буде вчитися пізнавати щось нове.]]></description>
-<quantity_in_stock>1</quantity_in_stock>
-<param name="Автор">Смирнова К. В.</param>
-<param name="Мова">українська</param>
-<param name="Вік">3+</param>
-<param name="Тип">Ігри з наліпками</param>
-<param name="Серія">Мої перші наліпки</param>
-<param name="Кількість сторінок">8</param>
-<param name="Рік видання">2021</param>
-<param name="Тип паперу">кольорова</param>
-<param name="Тип обкладинки">м&apos;яка</param>
-<param name="ISBN">9789662849127</param>
-<param name="Формат, розмір">16,5×23 см</param>
-<param name="Видавництво">Ула</param></offer>
+
 <offer id="26420" available="true" in_stock="true" selling_type="r" >
 <name>Мої перші наліпки УЛА Рахуємо до 5 2+</name>
 <vendorCode>9789662849080</vendorCode>
@@ -29973,7 +29933,7 @@
 <vendor>УЛА</vendor>
 <description>
 <![CDATA[Мої перші наліпки – Ферма 0+.   Видання «Ферма. 0+» відкриє малюку привабливий світ книжок: дитина розгляне великі ілюстрації, дізнається назви тварин та як вони «говорять», а також зможе доповнити кожну сторінку яскравими наліпками.  Разом із цією книжкою малюк залюбки буде вчитися пізнавати щось нове.]]></description>
-<quantity_in_stock>5</quantity_in_stock>
+<quantity_in_stock>1</quantity_in_stock>
 <param name="Автор">Смирнова К. В.</param>
 <param name="Мова">українська</param>
 <param name="Вік">0+</param>
@@ -29997,7 +29957,7 @@
 <vendor>УЛА</vendor>
 <description>
 <![CDATA[Мої перші наліпки – Кольори 1+.   Видання «Кольори. 1+» відкриє малюку привабливий світ книжок: дитина розгляне великі ілюстрації, познайомиться з кольорами веселки, а також зможе доповнити кожну сторінку яскравими наліпками.  Разом із цією книжкою малюк залюбки буде вчитися пізнавати щось нове.]]></description>
-<quantity_in_stock>4</quantity_in_stock>
+<quantity_in_stock>5</quantity_in_stock>
 <param name="Автор">Смирнова К. В.</param>
 <param name="Мова">українська</param>
 <param name="Вік">1+</param>
@@ -30045,7 +30005,7 @@
 <vendor>УЛА</vendor>
 <description>
 <![CDATA[Мої перші наліпки – Машинки 3+.   Видання «Машинки. 3+» відкриє малюку привабливий світ книжок: дитина розгляне великі ілюстрації, познайомиться з різними машинами, а також зможе доповнити кожну сторінку яскравими наліпками.  Разом із цією книжкою малюк залюбки буде вчитися пізнавати щось нове.]]></description>
-<quantity_in_stock>3</quantity_in_stock>
+<quantity_in_stock>5</quantity_in_stock>
 <param name="Автор">Смирнова К. В.</param>
 <param name="Мова">українська</param>
 <param name="Вік">3+</param>
@@ -30069,7 +30029,7 @@
 <vendor>УЛА</vendor>
 <description>
 <![CDATA[Мої перші наліпки – Фрукти. 1+   Видання «Фрукти. 1+» відкриє малюку привабливий світ книжок: дитина розгляне великі ілюстрації, дізнається назви фруктів, а також зможе доповнити кожну сторінку яскравими наліпками.  Разом із цією книжкою малюк залюбки буде вчитися пізнавати щось нове.]]></description>
-<quantity_in_stock>1</quantity_in_stock>
+<quantity_in_stock>3</quantity_in_stock>
 <param name="Автор">Смирнова К. В.</param>
 <param name="Мова">українська</param>
 <param name="Вік">1+</param>
@@ -47113,7 +47073,29 @@
 <param name="Тип обкладинки">м&apos;яка</param>
 <param name="ISBN">978-966-991-155-1</param>
 <param name="Видавництво">Оріон</param></offer>
-
+<offer id="27753" available="true" in_stock="true" selling_type="r" >
+<name>НУШ Атлас інтегрований курс Оріон Вступ історії України та громадянської освіти 5 клас</name>
+<vendorCode>978-966-991-209-1</vendorCode>
+<url>https://knigovan.com/serednia-ta-starsha-shkola-nush/robochi-zoshyty-ta-posibnyky/nush-atlas-intehrovanyi-kurs-orion-vstup-istorii-ukrainy-ta-hromadianskoi-osvity-5-klas/</url>
+<currencyId>UAH</currencyId>
+<categoryId>47</categoryId>
+<price>100</price>
+<picture>https://knigovan.com/image/catalog/unixml/54/27753/nush_atlas_integrovaniy_kurs_orion_vstup_istori_ukra_ni_ta_gromadyansko_osviti_5_klas.jpg</picture>
+<vendor>Оріон</vendor>
+<description>
+<![CDATA[Вступ історії України та громадянської освіти НУШ 5 клас. Атлас інтегрований курс   Атлас створено відповідно до модельної навчальної програми «Вступ до історії України та громадянської освіти. 5 клас» для закладів загальної середньої освіти (автори: Бурлака О. В., Власова Н. С., Желіба О. В., Майорський В. В., Піскарьова І. О., Щупак І. Я.). У ньому реалізовано вимоги Державного стандарту базової середньої освіти (2020 р.) і втілено ідеї Нової української школи.   Підручник ознайомлює учнів з основами історії як науки про минуле людства. Він також має на меті зацікавити та розвинути інтерес до навчального курсу, сприяти осмисленню школярами подій минулого в контексті його зв’язків із сьогоденням, формуванню обрисів майбутнього. Підручник реалізує засади компетентнісно орієнтованого навчання та формує наскрізні вміння. Навчальні тексти та методичний апарат забезпечують розвиток історико-хронологічного, геопросторового, критичного і системного мислення, творчих здібностей, а також сприяють усвідомленню власних прав і гідності, формуванню поваги до прав і гідності інших людей.]]></description>
+<quantity_in_stock>30</quantity_in_stock>
+<param name="Мова">українська</param>
+<param name="Вік">5 клас</param>
+<param name="Тип">Атлас</param>
+<param name="Серія">Нова українська школа (НУШ)</param>
+<param name="Кількість сторінок">16 + вкладка 4 с; кількість карт: 25</param>
+<param name="Рік видання">2022</param>
+<param name="Тип паперу">офсет, кольорова</param>
+<param name="Тип обкладинки">м&apos;яка</param>
+<param name="ISBN">978-966-991-209-1</param>
+<param name="Формат, розмір">205х300 мм</param>
+<param name="Видавництво">Оріон</param></offer>
 
 <offer id="27755" available="true" in_stock="true" selling_type="r" >
 <name>НУШ Прописи Підручники і посібники Робочий зошит для формування навичок письма в широку лінію 3 клас Сапун Г.</name>
@@ -47755,7 +47737,7 @@
 <vendor>Оріон</vendor>
 <description>
 <![CDATA[НУШ Атлас з контурними картами Оріон Пізнаємо природу 5 клас   Атлас видавництва Оріон складено за програмою загальноосвітніх навчальних закладів України для курсу історії України за 5 клас. Атлас включає в себе карти, схеми, кольорові ілюстрації, контурні карти, а також багато корисної навчальної інформації.]]></description>
-<quantity_in_stock>5</quantity_in_stock>
+<quantity_in_stock>1</quantity_in_stock>
 <param name="Мова">українська</param>
 <param name="Вік">5 клас</param>
 <param name="Тип">Атлас</param>
@@ -65424,7 +65406,29 @@
 
 
 
-
+<offer id="29649" available="true" in_stock="true" selling_type="r" >
+<name>Книга-тренажер УЛА Вивчаємо професії Смирнова</name>
+<vendorCode>9789662844559</vendorCode>
+<url>https://knigovan.com/doshkilne-navchannia-nush/navchannia-hramoty-matematyka/trenazhery-ta-zoshyty/knyha-trenazher-ula-vyvchaiemo-profesii-smyrnova/</url>
+<currencyId>UAH</currencyId>
+<categoryId>110</categoryId>
+<price>22</price>
+<picture>https://knigovan.com/image/catalog/unixml/54/29649/kniga_trenazher_ula_vivcha_mo_profesi_smirnova.jpg</picture>
+<vendor>УЛА</vendor>
+<description>
+<![CDATA[Книга-тренажер - Вивчаємо професії. Смирнова К. В.  За допомогою цього видання видання дитина познайомиться з назвами різноманітних професій та дізнається більше про їхніх представників. Малюк дізнається, які майстри виготовляють, наприклад, одяг чи продукти харчування, а ще - які інструменти чи машини їм у цьому допомагають. Захопливі завдання дозволять закріпити здобуті знання, а гра з рухомими кругами сприятиме розвитку дрібної моторики.]]></description>
+<quantity_in_stock>2</quantity_in_stock>
+<param name="Автор">Смирнова К. В.</param>
+<param name="Мова">українська</param>
+<param name="Вік">дошкiльний</param>
+<param name="Тип">книга</param>
+<param name="Серія">Книга-тренажер</param>
+<param name="Кількість сторінок">6</param>
+<param name="Тип паперу">кольорова</param>
+<param name="Тип обкладинки">м&apos;яка</param>
+<param name="ISBN">978-966-284-455-9</param>
+<param name="Формат, розмір">165х235 мм</param>
+<param name="Видавництво">Ула</param></offer>
 
 <offer id="29652" available="true" in_stock="true" selling_type="r" >
 <name>Енциклопедія для чомучок Белкар-книга Книга 2 Світ навколо тебе Біляєв, Кириленко</name>
@@ -66012,7 +66016,7 @@
 <vendor>Белкар-книга</vendor>
 <description>
 <![CDATA[Урок доброти. Оповідання Гуріна В. Серія: Читаю сам  Ця книга - для дітей, які роблять перші кроки в самостійному читанні. Маленький читач познайомиться з гарними вчинками своїх ровесників. На прикладах таких дівчаток і хлопчиків діти навчаться ввічливості, доброті, працелюбності, любити своїх близьких і друзів, а також тварин. Зустрінуться і з прикладами поганих вчинків — то ж хай вони і їх пізнають і осудять.    Для дошкільнят і дітей молодшого шкільного віку.]]></description>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>99</quantity_in_stock>
 <param name="Автор">Гуріна В. В.</param>
 <param name="Мова">українська</param>
 <param name="Вік">5-8 рокiв</param>
@@ -106769,7 +106773,7 @@
 <vendor>УЛА</vendor>
 <description>
 <![CDATA[Комплект 8 зошитів Пишу. Малюю. Навчаюсь – Прописи для дошкільнят  1. Пишу. Малюю. Навчаюсь — Прописи для дошкільнят. Тигреня  Це видання спрямоване безпосередньо на розвиток навичок письма: спочатку по клітинках, а потім — на косій лінії. Працюючи із зошитом, малюк потренується писати цифри, друковані й рукописні літери. Видання сприятиме формуванню в дитини гарного, чіткого й охайного почерку, а також розвитку дрібної моторики. Книга призначена для старших дошкільників та першокласників.  2. Пишу. Малюю. Навчаюсь — Прописи для дошкільнят. Слоненя  Це видання ретельно й поступово підготує руку дитини до письма, познайомить її з друкованими літерами та надасть змогу навчитися чітко й красиво писати їх по клітинках, а також потренуватися рахувати в межах 10.  Книга призначена для старших дошкільників та першокласників.  3. Пишу. Малюю. Навчаюсь — Прописи для дошкільнят. Мавпочка  Це видання спрямоване безпосередньо на розвиток й удосконалення навичок письма: спочатку по клітинках, а потім — на косій лінії. Працюючи із зошитом, малюк потренується писати друковані й рукописні літери, склади, слова та речення, а також вивчить основні правила правопису. Видання сприятиме формуванню в дитини гарного, чіткого й охайного почерку, а також розвитку дрібної моторики й грамотності. Книга призначена для старших дошкільників та першокласників.  4. Пишу. Малюю. Навчаюсь — Прописи для дошкільнят. Лисичка  Це видання ретельно й поступово підготує руку дитини до письма, познайомить малюка з друкованими літерами та надасть змогу навчитися чітко й красиво писати їх по клітинках, а також допоможе розвинути логічні, математичні й творчі навички. Книга призначена для старших дошкільників та першокласників.  5. Пишу. Малюю. Навчаюсь — Прописи для дошкільнят. Жирафчик  Це видання познайомить дитину з літерами українського алфавіту та цифрами, а також допоможе навчитися писати їх по клітинках. Працюючи із зошитом, малюк легко засвоїть навички письма та лічби, розвине дрібну моторику й привчиться писати охайно та чітко. Книга призначена для старших дошкільників та першокласників.  6. Пишу. Малюю. Навчаюсь — Прописи для дошкільнят. Жабеня  Це видання спрямоване на розвиток дрібної моторики та математичних навичок: дитина навчиться писати цифри, вивчить назви геометричних фігур, познайомиться з поняттями «форма» та «розмір», а також потренується додавати та віднімати в межах 10. Книга призначена для старших дошкільників та першокласників.  7. Пишу. Малюю. Навчаюсь — Прописи для дошкільнят. Дельфінчик  Це видання створене для маленьких розумників, які прагнуть вивчити англійську мову. Зошит допоможе дитині навчитися писати англійські літери, а також вивчити алфавіт та свої перші англійські слова, потренуватися читати англійською мовою та перекладати.  Книга призначена для старших дошкільників та першокласників.  8. Пишу. Малюю. Навчаюсь — Прописи для дошкільнят. Білочка  Це видання допоможе дитині ретельно підготувати руку до письма, а також розвинути логічні та математичні навички. Працюючи із зошитом, малюк потренується малювати різноманітні лінії та штрихувати, навчиться знаходити спільне та відмінне, порівнювати числа й лічити до 10, розвине увагу, пам’ять та дрібну моторику. Книга призначена для старших дошкільників та першокласників.]]></description>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>99</quantity_in_stock>
 <param name="Автор">Столяренко А. В., Леонова Н. С.</param>
 <param name="Мова">українська</param>
 <param name="Вік">дошкiльний, молодший шкільний</param>
@@ -114598,7 +114602,7 @@
 <vendor>Основа</vendor>
 <description>
 <![CDATA[НУШ Комплект зошитів 2 клас Веселий тренажер Українська мова + Математика 5000 завдань У складі комплекту:    1. Математика. 5000 завдань. 2 клас   Посібник стане у пригоді для самостійної роботи вдома, а також на уроках математики у школі, сприяючи розвитку логічного мислення, уваги та швидкості обчислень. Усередині на другокласників чекають:     зразки різних способів обчислень; алгоритми розв*язання задач; вправи на відпрацювання правил знаходження невідомих компонентів.    Завдання відповідають програмним вимогам НУШ та структуровані за рівнем складності, що дає змогу учням поступово удосконалювати свої математичні вміння. Всього у посібнику 5000 завдань   2. Українська мова. 2 клас. 5000 завдань   Посібник стане у пригоді для самостійної роботи вдома, а також на уроках української мови у школі, сприяючи формуванню та вдосконаленню базових умінь молодших школярів. Усередині на школярів чекають:     основні правила орфографії та пунктуації з простими поясненнями, різноманітні завдання для відпрацювання.    Робота над мовним матеріалом посібника дає змогу вдосконалити практичні навички дітей із правопису.  Завдання відповідають програмовим вимогам НУШ та перевірені досвідом педагогів-практиків. Всього у посібнику 5000 завдань]]></description>
-<quantity_in_stock>96</quantity_in_stock>
+<quantity_in_stock>94</quantity_in_stock>
 <param name="Автор">Т.В. Чернова, Умущенко О. Л.</param>
 <param name="Мова">українська</param>
 <param name="Вік">2 клас</param>
@@ -124180,7 +124184,7 @@
 <vendor>Оріон</vendor>
 <description>
 <![CDATA[ДПА 2027 Комплект Збірник підсумкових робіт Українська мова та читання + Математика 4 клас.  1. Математика 4 клас НУШ. Збірник підсумкових робіт ДПА 2027.  Відповідає методичним рекомендаціям щодо оцінювання результатів навчання учнів початкової школи НУШ.  2. Збірник підсумкових інтегрованих робіт з української мови та читання 4 клас НУШ ДПА 2027.  Відповідає методичним рекомендаціям щодо оцінювання результатів навчання учнів початкової школи НУШ.]]></description>
-<quantity_in_stock>2</quantity_in_stock>
+<quantity_in_stock>5</quantity_in_stock>
 <param name="Автор">Катерина Пономарьова, Любов Гайова; Наталія Листопад, Софія Степаненко</param>
 <param name="Предмет">Математика, Українська мова та читання</param>
 <param name="Мова">українська</param>
@@ -125459,7 +125463,7 @@
 <![CDATA[НУШ Зошит-практикум Здоров'я, безпека та добробут 9 клас Воронцова Т. Робочий зошит «Здоров’я, безпека та добробут» створено відповідно до Державного стандарту базової середньої освіти та авторської модельної навчальної програми «Здоров’я, безпека та добробут. 7–9 класи (інтегрований курс)». Зошит є частиною авторського навчально-методичного комплекту, до якого також входять: підручник, навчальна програма, орієнтовне календарне планування, методичний посібник.]]></description>
 <quantity_in_stock>5</quantity_in_stock>
 <param name="Автор">Тетяна Воронцова</param>
-<param name="Предмет">Основи здоровʼя</param>
+<param name="Предмет">Основи здоров&apos;я</param>
 <param name="Мова">українська</param>
 <param name="Вік">9 клас</param>
 <param name="Тип">Робочий зошит</param>
@@ -127663,7 +127667,7 @@
 <vendor>Весна</vendor>
 <description>
 <![CDATA[Позакласне читання 2 клас + електроний щоденник читача  Навчальний посібник, укладений Тамарою Маркотенко та Оленою Ємельяненко, спрямований на розвиток читацьких навичок, формування інтересу до літератури та розширення світогляду другокласників. До видання увійшли художні твори різних жанрів: казки, оповідання, байки, вірші та уривки з дитячих книжок. Тексти об’єднані в тематичні розділи, які знайомлять дітей із навколишнім світом, родинними цінностями, народною мудрістю та красою рідної природи. Тематичні розділи посібника  Моя професія — школяр Осінь збирає друзів Шукаємо мудрість у казках Книга — твій друг Моя сім’я — моя сила Хочеш бути щасливим — не будь лінивим Це моя Україна Розкрий таємниці зими-чарівниці Чи можна розумом силу побороти? Весняні дива навколо нас Найкращий лікар — сміх Літні пригоди  Особливу увагу приділено формуванню навичок роботи з книжкою: ознайомленню з її будовою, змістом, передмовою та умовними графічними позначками, пошуку потрібних творів. Запитання й творчі завдання до текстів сприяють усвідомленому читанню, розвитку уяви та вмінню висловлювати власні думки. Додаткові навчальні матеріали та «Щоденник читача» доступні за QR-кодом або посиланням, розміщеним у виданні. Посібник рекомендований для організації позакласного читання у школі та самостійних занять удома.]]></description>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>98</quantity_in_stock>
 <param name="Автор">Ємельяненко О.В., Маркотенко Т.С.</param>
 <param name="Мова">українська</param>
 <param name="Вік">2 клас</param>
@@ -127771,6 +127775,22 @@
 <param name="ISBN">978-617-686-806-4, 978-617-686-802-6, 978-617-686-815-6, 978-617-686-807-1, 978-617-686-801-9, 978-617-686-806-4, 978-617-686-805-7, 978-617-686-804-0, 978-617-686-857-6, 978-617-686-856-9, 978-617-686-860-6, 978-617-686-834-7</param>
 <param name="Формат, розмір">110х145 мм</param>
 <param name="Видавництво">Весна</param></offer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -128767,7 +128787,7 @@ Top Fresh &quot;Лаванда&quot; – це більше, ніж просто 
                          <url>
                                     https://tenzi.ua/products/odor-off-nano-600-ml
                             </url>
-            <quantity_in_stock>9</quantity_in_stock>
+            <quantity_in_stock>8</quantity_in_stock>
              <price>
                                     983
                             </price>
@@ -129063,7 +129083,7 @@ Top Fresh &quot;Лаванда&quot; – це більше, ніж просто 
                          <url>
                                     https://tenzi.ua/products/top-efekt-perfume-amore-10l
                             </url>
-            <quantity_in_stock>2</quantity_in_stock>
+            <quantity_in_stock>1</quantity_in_stock>
              <price>
                                     2588
                             </price>
@@ -130209,7 +130229,7 @@ Top Fresh &quot;Лаванда&quot; – це більше, ніж просто 
                          <url>
                                     https://tenzi.ua/products/microfiber-towel-blue-250g-size-4040cm-15-pcs-in-one-package
                             </url>
-            <quantity_in_stock>9</quantity_in_stock>
+            <quantity_in_stock>10</quantity_in_stock>
              <price>
                                     414
                             </price>
@@ -130933,7 +130953,7 @@ Ceramic Hydro+ значно покращує зовнішній вигляд а�
                          <url>
                                     https://tenzi.ua/products/copper-cleaner-600-ml
                             </url>
-            <quantity_in_stock>157</quantity_in_stock>
+            <quantity_in_stock>155</quantity_in_stock>
              <price>
                                     430
                             </price>
@@ -131041,7 +131061,7 @@ Ceramic Hydro+ значно покращує зовнішній вигляд а�
                          <url>
                                     https://tenzi.ua/products/wc-toalex-chlor-gel-750-ml
                             </url>
-            <quantity_in_stock>2</quantity_in_stock>
+            <quantity_in_stock>1</quantity_in_stock>
              <price>
                                     259
                             </price>
@@ -132884,7 +132904,7 @@ Ceramic Hydro+ значно покращує зовнішній вигляд а�
                          <url>
                                     https://tenzi.ua/products/top-efekt-perfume-alure-yellow-1l
                             </url>
-            <quantity_in_stock>33</quantity_in_stock>
+            <quantity_in_stock>32</quantity_in_stock>
              <price>
                                     336
                             </price>
@@ -134189,7 +134209,7 @@ Ceramic Hydro+ значно покращує зовнішній вигляд а�
                          <url>
                                     https://tenzi.ua/products/sanit-lux-gt
                             </url>
-            <quantity_in_stock>19</quantity_in_stock>
+            <quantity_in_stock>17</quantity_in_stock>
              <price>
                                     362
                             </price>
@@ -135074,7 +135094,7 @@ Boberex®Max Lemon  сертифікований Національним ін�
                          <url>
                                     https://tenzi.ua/products/top-fresh-gt-green-tea-600-ml
                             </url>
-            <quantity_in_stock>5</quantity_in_stock>
+            <quantity_in_stock>4</quantity_in_stock>
              <price>
                                     463
                             </price>
@@ -137165,7 +137185,7 @@ TYTAN CYTRYNA – ваш надійний вибір для швидкого т�
                          <url>
                                     https://tenzi.ua/products/topefekt-diam-1l
                             </url>
-            <quantity_in_stock>4</quantity_in_stock>
+            <quantity_in_stock>2</quantity_in_stock>
              <price>
                                     476
                             </price>
@@ -137267,6 +137287,66 @@ TYTAN CYTRYNA – ваш надійний вибір для швидкого т�
                             <param name="Виробник"><![CDATA[ Польща ]]></param>
                             <param name="Термін придатності"><![CDATA[ 36 місяців з дати виготовлення. Дата виготовлення, серія і термін придатності вказані на упаковці ]]></param>
                             <param name="Гарантія"><![CDATA[ 14 днів ]]></param>
+                                    <param name="Доставка/Оплата">
+            Без предоплаты. Срок доставки до 3 дней</param>
+        </offer>
+<offer id="2650" available="true" selling_type="r">
+                        <name>Засіб для видалення плісняви TENZI Srodek Plesniobojczy 600 ml</name><name_ua>Засіб для видалення плісняви TENZI Srodek Plesniobojczy 600 ml</name_ua>
+                         <url>
+                                    https://tenzi.ua/products/moldicide-srodek-plesniobojczy-600-ml
+                            </url>
+            <quantity_in_stock>1</quantity_in_stock>
+             <price>
+                                    466
+                            </price>
+            <currencyId>UAH</currencyId>
+            <categoryId>d4cfbc4e-b105-4f6b-8c6e-447e227a9bb2</categoryId>
+                            <picture>https://cdn.tenzi.ua/content/files/e/e4/82f08a629455823b8ceabfd14dc74e4e.jpeg</picture>
+                                        <vendorCode>Н-35/600</vendorCode>
+                        
+            <description>Високоефективний засіб для видалення плісняви в приміщеннях з підвищеною вологістю (кухні, санвузли, пральні, горища, підвали).Не містить фосфатів.
+
+Усуває темні нальоти на трубах, стінах, плитці, вікнах та інших, навіть важкодоступних місцях. Видаляє 99,9% грибків, плісняви, водоростей і моху.
+
+Флакон оснащений спеціальним спринклером з вентиляційним отвором для безпечного зберігання і транспортування.
+
+Засіб має знебарвлюючі властивості!</description><description_ua>Високоефективний засіб для видалення плісняви в приміщеннях з підвищеною вологістю (кухні, санвузли, пральні, горища, підвали).Не містить фосфатів.
+
+Усуває темні нальоти на трубах, стінах, плитці, вікнах та інших, навіть важкодоступних місцях. Видаляє 99,9% грибків, плісняви, водоростей і моху.
+
+Флакон оснащений спеціальним спринклером з вентиляційним отвором для безпечного зберігання і транспортування.
+
+Засіб має знебарвлюючі властивості!</description_ua>
+                            <vendor>TENZI</vendor>
+                                        <param name="Концентрація"><![CDATA[ Готовий до використання ]]></param>
+                            <param name=" Об&#039;єм"><![CDATA[ 600 мл ]]></param>
+                            <param name="Забруднення"><![CDATA[ Грибок ]]></param>
+                            <param name="Забруднення"><![CDATA[ Цвіль ]]></param>
+                            <param name="Поверхня"><![CDATA[ Лінолеум, вінілові покриття ]]></param>
+                            <param name="Поверхня"><![CDATA[ Бетон ]]></param>
+                            <param name="Поверхня"><![CDATA[ Кахель ]]></param>
+                            <param name="Поверхня"><![CDATA[ Пластик ]]></param>
+                            <param name="Поверхня"><![CDATA[ Шпалери ]]></param>
+                            <param name="Тип засобу"><![CDATA[ Спрей ]]></param>
+                            <param name="Клас засобу"><![CDATA[ Безфосфатні ]]></param>
+                            <param name="Призначення"><![CDATA[ Для ванної ]]></param>
+                            <param name="Призначення"><![CDATA[ Для оштукатурених поверхонь ]]></param>
+                            <param name="Призначення"><![CDATA[ Для поверхонь ]]></param>
+                            <param name="Призначення"><![CDATA[ Для стін ]]></param>
+                            <param name="Призначення"><![CDATA[ Для душової кабіни ]]></param>
+                            <param name="Призначення"><![CDATA[ Для приміщень  ]]></param>
+                            <param name="Призначення"><![CDATA[ Для плитки ]]></param>
+                            <param name="Склад"><![CDATA[ Луги ]]></param>
+                            <param name="Тип засобу"><![CDATA[ Рідина ]]></param>
+                            <param name="Тип засобу"><![CDATA[ Рідкий засіб ]]></param>
+                                        <param name="Розхід"><![CDATA[ 100 мл х 1 м2  ]]></param>
+                            <param name="Гарантія"><![CDATA[ 14 днів ]]></param>
+                            <param name="Термін придатності"><![CDATA[ 36 місяців від дати виготовлення. Дата виготовлення, серія і термін придатності вказані на упаковці ]]></param>
+                            <param name="Рівень pH"><![CDATA[ 13 ]]></param>
+                            <param name="Виробник"><![CDATA[ Польща ]]></param>
+                            <param name="Рекомендації"><![CDATA[ Зберігайте засіб у сухому приміщенні, щільно закритим, при температурі +5-+35°С з ефективною вентиляцією. Оберігайте від сонячних променів і спеки.
+
+Не використовуйте засіб з іншими продуктами! Може виділяти небезпечні гази (хлор)! ]]></param>
                                     <param name="Доставка/Оплата">
             Без предоплаты. Срок доставки до 3 дней</param>
         </offer>
