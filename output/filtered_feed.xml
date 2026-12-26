@@ -225,7 +225,6 @@
 <category id="4bb7b0d1-98c9-4995-a5c5-8ae1d06ade33"  parentId="78bb8bf1-99b6-4d56-80c7-fa01f3888ab7" >Екстер&#039;єр</category>
 <category id="e1dc6c29-6152-45ea-b122-0839afab2f65"  parentId="4bb7b0d1-98c9-4995-a5c5-8ae1d06ade33" >Двигун</category>
 <category id="ad902d7a-093e-45dc-ae80-048bf4178166"  parentId="4bb7b0d1-98c9-4995-a5c5-8ae1d06ade33" >Пластик</category>
-<category id="513b56e2-f811-4778-94f3-0c9410e89f06"  parentId="4bb7b0d1-98c9-4995-a5c5-8ae1d06ade33" >Диски</category>
 <category id="a18201f5-4307-4b5f-b3a4-c98fd77a8e39"  parentId="4bb7b0d1-98c9-4995-a5c5-8ae1d06ade33" >Скло</category>
 <category id="40fd52e6-81e1-4e26-9f2f-48971543c16a"  parentId="4bb7b0d1-98c9-4995-a5c5-8ae1d06ade33" >Складні забруднення</category>
 <category id="93a257a2-a0f7-4776-8ca3-d21d7e1f5671"  parentId="4bb7b0d1-98c9-4995-a5c5-8ae1d06ade33" >Знежирювачі</category>
@@ -146988,7 +146987,7 @@ Ceramic Hydro+ значно покращує зовнішній вигляд а�
                          <url>
                                     https://tenzi.ua/products/top-efekt-perfume-madame-1l
                             </url>
-            <quantity_in_stock>26</quantity_in_stock>
+            <quantity_in_stock>25</quantity_in_stock>
              <price>
                                     362
                             </price>
@@ -148754,7 +148753,7 @@ Ceramic Hydro+ значно покращує зовнішній вигляд а�
                          <url>
                                     https://tenzi.ua/products/leather-wash-care-700-ml
                             </url>
-            <quantity_in_stock>4</quantity_in_stock>
+            <quantity_in_stock>3</quantity_in_stock>
              <price>
                                     832
                             </price>
@@ -148894,7 +148893,7 @@ Ceramic Hydro+ значно покращує зовнішній вигляд а�
                          <url>
                                     https://tenzi.ua/products/car-shine-700-ml
                             </url>
-            <quantity_in_stock>3</quantity_in_stock>
+            <quantity_in_stock>2</quantity_in_stock>
              <price>
                                     598
                             </price>
@@ -149011,7 +149010,7 @@ Ceramic Hydro+ значно покращує зовнішній вигляд а�
                          <url>
                                     https://tenzi.ua/products/top-efekt-perfume-alure-yellow-1l
                             </url>
-            <quantity_in_stock>29</quantity_in_stock>
+            <quantity_in_stock>28</quantity_in_stock>
              <price>
                                     336
                             </price>
@@ -149662,7 +149661,7 @@ Ceramic Hydro+ значно покращує зовнішній вигляд а�
                          <url>
                                     https://tenzi.ua/products/gx-glass-50-ml
                             </url>
-            <quantity_in_stock>6</quantity_in_stock>
+            <quantity_in_stock>5</quantity_in_stock>
              <price>
                                     1967
                             </price>
@@ -150585,51 +150584,6 @@ TopEfekt MARSEILLE підходить для широкого спектру п�
                                         <param name="Рівень pH"><![CDATA[ 7 ]]></param>
                             <param name="Гарантія"><![CDATA[ 14 днів ]]></param>
                             <param name="Виробник"><![CDATA[ Польща ]]></param>
-                            <param name="Термін придатності"><![CDATA[ 36 місяців з дати виготовлення. Дата виготовлення, серія і термін придатності вказані на упаковці ]]></param>
-                                    <param name="Доставка/Оплата">
-            Без предоплаты. Срок доставки до 3 дней</param>
-        </offer>
-<offer id="1995" available="true" selling_type="r">
-                        <name>Очищувач дисків з індикатором кольору Tenzi ProDetailing Prix 700 ml</name><name_ua>Очищувач дисків з індикатором кольору Tenzi ProDetailing Prix 700 ml</name_ua>
-                         <url>
-                                    https://tenzi.ua/products/prix-700-ml
-                            </url>
-            <quantity_in_stock>1</quantity_in_stock>
-             <price>
-                                    884
-                            </price>
-            <currencyId>UAH</currencyId>
-            <categoryId>513b56e2-f811-4778-94f3-0c9410e89f06</categoryId>
-                            <picture>https://cdn.tenzi.ua/content/files/4/f5/eda29bdf58d73da65158a9d6ce354f54.png</picture>
-                                        <vendorCode>DP-15/700</vendorCode>
-                        
-            <description>Очищувач колісних дисків і лакофарбового покриття автомобіля з індикатором кольору.
-
-Ефективно видаляє корозійні окислення, гальмівний пил, іржу та металеву стружку.
-
-Завдяки гелевій структурі довше залишається на поверхні, що сприяє максимально якісному очищенню.
-
-Оснащений механізмом зміни кольору із прозорого на червоний. Це означає, що частинки заліза розчинилися та можуть змиватися.
-
-Препарат рН-нейтральний і може безпечно використовуватися на алюмінієвих, хромованих та полірованих дисках, а також на всіх типах ЛФП.</description><description_ua>Очищувач колісних дисків і лакофарбового покриття автомобіля з індикатором кольору.
-
-Ефективно видаляє корозійні окислення, гальмівний пил, іржу та металеву стружку.
-
-Завдяки гелевій структурі довше залишається на поверхні, що сприяє максимально якісному очищенню.
-
-Оснащений механізмом зміни кольору із прозорого на червоний. Це означає, що частинки заліза розчинилися та можуть змиватися.
-
-Препарат рН-нейтральний і може безпечно використовуватися на алюмінієвих, хромованих та полірованих дисках, а також на всіх типах ЛФП.</description_ua>
-                            <vendor>Tenzi ProDetailing</vendor>
-                                        <param name=" Об&#039;єм"><![CDATA[ 700 мл ]]></param>
-                            <param name="Концентрація"><![CDATA[ Готовий до використання ]]></param>
-                            <param name="Забруднення"><![CDATA[ Іржа ]]></param>
-                            <param name="Тип засобу"><![CDATA[ Гель ]]></param>
-                            <param name="Склад"><![CDATA[ Нейтральні ]]></param>
-                                        <param name="Гарантія"><![CDATA[ 14 днів ]]></param>
-                            <param name="Рівень pH"><![CDATA[ 7 ]]></param>
-                            <param name="Виробник"><![CDATA[ EU ]]></param>
-                            <param name="Рекомендації"><![CDATA[ Якщо &quot;кривавого&quot; ефекту немає, а поверхня все ще брудна, це означає, що на ній немає металевих забруднень. В такому разі скористайтеся APC Out ]]></param>
                             <param name="Термін придатності"><![CDATA[ 36 місяців з дати виготовлення. Дата виготовлення, серія і термін придатності вказані на упаковці ]]></param>
                                     <param name="Доставка/Оплата">
             Без предоплаты. Срок доставки до 3 дней</param>
@@ -153446,7 +153400,7 @@ TYTAN CYTRYNA – ваш надійний вибір для швидкого т�
                          <url>
                                     https://tenzi.ua/products/topefekt-diam-1l
                             </url>
-            <quantity_in_stock>2</quantity_in_stock>
+            <quantity_in_stock>1</quantity_in_stock>
              <price>
                                     476
                             </price>
@@ -153985,7 +153939,7 @@ TYTAN CYTRYNA – ваш надійний вибір для швидкого т�
                          <url>
                                     https://tenzi.ua/products/topefekt-normal-1l
                             </url>
-            <quantity_in_stock>5</quantity_in_stock>
+            <quantity_in_stock>4</quantity_in_stock>
              <price>
                                     336
                             </price>
@@ -154656,7 +154610,7 @@ TYTAN CYTRYNA – ваш надійний вибір для швидкого т�
                          <url>
                                     https://tenzi.ua/products/topefekt-marseille-1l
                             </url>
-            <quantity_in_stock>9</quantity_in_stock>
+            <quantity_in_stock>8</quantity_in_stock>
              <price>
                                     342
                             </price>
