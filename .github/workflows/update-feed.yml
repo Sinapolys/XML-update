@@ -24,6 +24,7 @@ jobs:
       - name: Run filter script
         env:
           BASMATI_URL: ${{ secrets.BASMATI_URL }}
+          DROPOFFICE_URL: ${{ secrets.DROPOFFICE_URL }}
         run: python filter_feed.py
 
       - name: Commit and push result
