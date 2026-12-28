@@ -193,6 +193,7 @@ SUPPLIERS = [
         "markup_default": BASMATI_MARKUP_DEFAULT,
         "markup_by_category": BASMATI_MARKUP_BY_CATEGORY,
         "keep_discounts": BASMATI_KEEP_DISCOUNTS,
+        "category_prefix": "bas_",  # чтобы ID категорий не пересекались с другими поставщиками
     },
     {
         "name": "dropoffice",
@@ -206,6 +207,7 @@ SUPPLIERS = [
         "markup_default": DROPOFFICE_MARKUP_DEFAULT,
         "markup_by_category": DROPOFFICE_MARKUP_BY_CATEGORY,
         "keep_discounts": DROPOFFICE_KEEP_DISCOUNTS,
+        "category_prefix": "drop_",  # чтобы ID категорий не пересекались с другими поставщиками
     },
 ]
 
@@ -459,6 +461,28 @@ def filter_offers(content: str, supplier: dict, parent_of: dict):
     return new_content, stats
 
 
+def prefix_categories(content: str, prefix: str) -> str:
+    """Добавляет префикс ко всем ID категорий поставщика (id, parentId, categoryId),
+    чтобы они не пересекались с ID категорий других поставщиков.
+    Вызывается ПОСЛЕ фильтрации — фильтры работают с оригинальными ID."""
+    if not prefix:
+        return content
+
+    def fix_category(m):
+        attrs = m.group(1)
+        attrs = re.sub(r'\bid="([^"]+)"', lambda x: f'id="{prefix}{x.group(1)}"', attrs)
+        attrs = re.sub(r'\bparentId="([^"]+)"', lambda x: f'parentId="{prefix}{x.group(1)}"', attrs)
+        return "<category" + attrs + ">"
+
+    content = re.sub(r"<category\b([^>]*)>", fix_category, content)
+    content = re.sub(
+        r"<categoryId>\s*([^<\s]+)\s*</categoryId>",
+        lambda m: f"<categoryId>{prefix}{m.group(1)}</categoryId>",
+        content,
+    )
+    return content
+
+
 def merge_supplier(base: str, supplier_content: str, supplier_name: str):
     """Добавляет в итоговый документ base товары и нужные категории другого поставщика.
     Категории переносятся только те, что реально используются оставшимися товарами
@@ -619,6 +643,7 @@ def main():
         if result is None:
             result = filtered
         else:
+            filtered = prefix_categories(filtered, supplier.get("category_prefix", ""))
             result, added, skipped = merge_supplier(result, filtered, name)
             print(f"[{name}] Добавлено в итоговый фид: {added} (дублей ID пропущено: {skipped})")
         total_kept += stats["kept"]
