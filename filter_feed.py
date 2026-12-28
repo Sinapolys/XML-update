@@ -142,6 +142,20 @@ BASMATI_MARKUP_BY_CATEGORY = {}
 BASMATI_KEEP_DISCOUNTS = True      # True = оставлять скидки (price + oldprice) как у поставщика
 
 
+# ============================================================
+# ПОСТАВЩИК 4: dropoffice (kabinet.dropoffice.com.ua)
+# ============================================================
+# В ссылке есть персональный ключ, поэтому в коде её НЕ хранят: она берётся
+# из секрета GitHub DROPOFFICE_URL.
+DROPOFFICE_URL = os.environ.get("DROPOFFICE_URL", "").strip()
+DROPOFFICE_EXCLUDED_CATEGORIES = set()
+DROPOFFICE_EXCLUDED_NAME_KEYWORDS = []
+DROPOFFICE_ADD_UA_FIELDS = False       # включить, если у файла нет name_ua
+DROPOFFICE_SKIP_UNAVAILABLE = True     # не добавлять товары, которых нет в наличии
+DROPOFFICE_MARKUP_DEFAULT = 0          # без наценки, цены поставщика как есть
+DROPOFFICE_MARKUP_BY_CATEGORY = {}
+DROPOFFICE_KEEP_DISCOUNTS = True       # скидки (price + oldprice) оставляем
+
 SUPPLIERS = [
     {
         "name": "knigovan",
@@ -179,6 +193,19 @@ SUPPLIERS = [
         "markup_default": BASMATI_MARKUP_DEFAULT,
         "markup_by_category": BASMATI_MARKUP_BY_CATEGORY,
         "keep_discounts": BASMATI_KEEP_DISCOUNTS,
+    },
+    {
+        "name": "dropoffice",
+        "url": DROPOFFICE_URL,
+        "min_size": 10_000,
+        "required": True,
+        "excluded_categories": DROPOFFICE_EXCLUDED_CATEGORIES,
+        "excluded_name_keywords": DROPOFFICE_EXCLUDED_NAME_KEYWORDS,
+        "skip_unavailable": DROPOFFICE_SKIP_UNAVAILABLE,
+        "add_ua_fields": DROPOFFICE_ADD_UA_FIELDS,
+        "markup_default": DROPOFFICE_MARKUP_DEFAULT,
+        "markup_by_category": DROPOFFICE_MARKUP_BY_CATEGORY,
+        "keep_discounts": DROPOFFICE_KEEP_DISCOUNTS,
     },
 ]
 
@@ -565,7 +592,7 @@ def main():
         try:
             if not supplier["url"]:
                 raise RuntimeError(
-                    "ссылка на фид пуста — для basmati создайте секрет BASMATI_URL "
+                    "ссылка на фид пуста — создайте секрет (BASMATI_URL / DROPOFFICE_URL) "
                     "и передайте его в workflow (см. update-feed.yml)"
                 )
             content = fetch_source(supplier["url"], min_size=supplier.get("min_size", 1_000_000))
